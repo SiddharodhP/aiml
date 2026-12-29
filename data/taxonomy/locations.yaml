@@ -1,0 +1,40 @@
+# RVCE campus location tree: campus > place > floor (from the campus map).
+# Every building has a ground floor and four floors above it. Small single-storey places
+# (canteens, bank, temple, security cabin, green house) have only a ground floor, and outdoor
+# places have one "Open area". items.csv `location` uses the path joined with " > ",
+# e.g. "Library > Ground floor".
+Campus:
+  # Buildings: ground floor + 4 floors
+  Admin Block: &floors [Ground floor, First floor, Second floor, Third floor, Fourth floor]
+  Design Thinking Huddle: *floors
+  Mechanical Dept: *floors
+  Civil Dept: *floors
+  EEE Dept: *floors
+  ECE Dept: *floors
+  CSE Dept: *floors
+  Health Centre: *floors
+  "PE & Sports Dept": *floors
+  IEM Auditorium: *floors
+  Kriyakalpa: *floors
+  RV University: *floors
+  "Chem Engg & Physics Dept": *floors
+  Telecommunication Dept: *floors
+  Library: *floors
+  ISE and Aerospace Dept: *floors
+  Mathematics Dept: *floors
+  Krishna Hostel: *floors
+  Cauvery Boys Hostel: *floors
+  # Small single-storey places
+  Thoda Aur Canteen: [Ground floor]
+  Mingos Canteen: [Ground floor]
+  Kotak Mahindra Bank: [Ground floor]
+  Temple: [Ground floor]
+  Security Cabin: [Ground floor]
+  Green House: [Ground floor]
+  # Outdoor places
+  Main Entrance: [Open area]
+  Parking: [Open area]
+  "Football & Cricket Ground": [Open area]
+  Biotech Quadrangle: [Open area]
+  Founder Statue: [Open area]
+  Gardens: [Open area]

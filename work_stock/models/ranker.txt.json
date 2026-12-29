@@ -1,0 +1,1 @@
+{"features": ["text_image_sim", "tis_gap", "tis_rank", "category_dist", "location_dist", "time_gap_h", "colour_match"]}

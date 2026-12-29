@@ -1,0 +1,50 @@
+# Category tree (handover section 6). Root "All" so every pair has a common ancestor.
+# Leaf names are what items.csv uses in the `category` column (e.g. "Water bottles").
+All:
+  Electronics:
+    - Phones
+    - Chargers & cables
+    - Earphones & headphones
+    - Power banks
+    - Laptops & tablets
+    - Smartwatches
+    - USB drives
+    - Calculators
+  Bottles & containers:
+    - Water bottles
+    - Flasks
+    - Lunch boxes
+  Bags:
+    - Backpacks
+    - Handbags
+    - Pouches & pencil cases
+    - Laptop sleeves
+  Documents & cards:
+    - ID cards
+    - Bank cards
+    - Licences
+    - Notebooks
+    - Books
+    - Certificates
+  Accessories:
+    - Spectacles
+    - Watches
+    - Jewellery
+    - Wallets
+    - Keys & keychains
+    - Umbrellas
+  Clothing:
+    - Jackets & hoodies
+    - Caps
+    - Scarves
+    - Shoes
+  Stationery & lab:
+    - Pens
+    - Geometry boxes
+    - Lab coats
+    - Drafters
+  Sports & misc.:
+    - Rackets
+    - Balls
+    - Helmets
+    - Others

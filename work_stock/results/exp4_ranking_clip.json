@@ -1,0 +1,98 @@
+{
+ "rows": {
+  "Cosine only": {
+   "R@1": 0.7931034482758621,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR": 0.8936781609195401,
+   "nDCG@5": 0.9213832291256213,
+   "n_queries": 58
+  },
+  "Hand-set weights (DBMS)": {
+   "R@1": 0.9655172413793104,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR": 0.9827586206896551,
+   "nDCG@5": 0.9872734397783262,
+   "n_queries": 58
+  },
+  "Logistic regression": {
+   "R@1": 0.9655172413793104,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR": 0.9827586206896551,
+   "nDCG@5": 0.9872734397783262,
+   "n_queries": 58
+  },
+  "LambdaRank (as the app ranks)": {
+   "R@1": 1.0,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR": 1.0,
+   "nDCG@5": 1.0,
+   "n_queries": 58
+  },
+  "LambdaRank alone (ties count as misses)": {
+   "R@1": 1.0,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR": 1.0,
+   "nDCG@5": 1.0,
+   "n_queries": 58
+  }
+ },
+ "ablation": {
+  "LambdaRank - location": {
+   "R@1": 1.0,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR": 1.0,
+   "nDCG@5": 1.0,
+   "n_queries": 58
+  },
+  "LambdaRank - category": {
+   "R@1": 1.0,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR": 1.0,
+   "nDCG@5": 1.0,
+   "n_queries": 58
+  },
+  "LambdaRank - time": {
+   "R@1": 0.9827586206896551,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR": 0.9913793103448276,
+   "nDCG@5": 0.993636719889163,
+   "n_queries": 58
+  },
+  "LambdaRank - colour": {
+   "R@1": 1.0,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR": 1.0,
+   "nDCG@5": 1.0,
+   "n_queries": 58
+  },
+  "LambdaRank - all context (description only)": {
+   "R@1": 0.7931034482758621,
+   "R@5": 1.0,
+   "R@10": 1.0,
+   "MRR": 0.8936781609195401,
+   "nDCG@5": 0.9213832291256213,
+   "n_queries": 58
+  }
+ },
+ "importance": {
+  "text_image_sim": 0.0864636514631422,
+  "tis_gap": 0.5688967002808174,
+  "tis_rank": 0.16450834463237146,
+  "category_dist": 0.07146832632171442,
+  "location_dist": 0.08476359342745937,
+  "time_gap_h": 0.020247349609203383,
+  "colour_match": 0.0036520342652917423
+ },
+ "latency_s": 0.042119503021240234,
+ "trained_on": "train",
+ "encoder": "openai/clip-vit-base-patch32"
+}

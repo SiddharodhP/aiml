@@ -1,0 +1,100 @@
+item_id,title,category,location,found_at,group,finder_note,hidden_question,hidden_answer
+S001,blue hiking backpack,Backpacks,Library > Ground floor,2026-09-19T11:00,,found a blue hiking backpack at Library,What colour are the tags hanging from the top?,white and red
+S002,grey anti-theft backpack,Backpacks,CSE Dept > First floor,2026-10-06T15:00,,found a grey anti-theft backpack at CSE Dept,What colour is the clip on the top handle?,yellow
+S003,red and grey backpack,Backpacks,Thoda Aur Canteen > Ground floor,2026-10-06T04:00,,found a red and grey backpack at Thoda Aur Canteen,What colour are the zip pullers?,white
+S004,blue sling bag,Backpacks,Admin Block > Second floor,2026-09-20T17:00,,found a blue sling bag at Admin Block,What colour is the shoulder strap?,grey
+S005,black slim backpack,Backpacks,Admin Block > First floor,2026-10-03T16:00,dark_backpack,found a black slim backpack at Admin Block,What brand logo is on the front?,Arcteryx
+S006,dark blue backpack,Backpacks,Library > Ground floor,2026-10-07T05:00,dark_backpack,found a dark blue backpack at Library,What brand is the front label?,Eastpak
+S007,grey and brown backpack,Backpacks,Library > First floor,2026-09-27T10:00,dark_backpack,found a grey and brown backpack at Library,What brand name is on the bottom part?,Quechua
+S008,dark grey backpack,Backpacks,Admin Block > First floor,2026-09-24T20:00,dark_backpack,found a dark grey backpack at Admin Block,What colour is the padding on the back?,orange with dots
+S009,black buckled backpack,Backpacks,Admin Block > Second floor,2026-10-01T12:00,dark_backpack,found a black buckled backpack at Admin Block,What brand name is printed on the front pocket?,YOUMIAN
+S010,clear plastic bottle,Water bottles,Library > First floor,2026-09-14T23:00,,found a clear plastic bottle at Library,What colour is the flip cap on the lid?,blue
+S011,black steel bottle,Water bottles,Library > Ground floor,2026-09-09T12:00,,found a black steel bottle at Library,What colour is the lid?,silver steel
+S012,black sports bottle,Water bottles,Admin Block > Second floor,2026-09-12T03:00,,found a black sports bottle at Admin Block,What word is on the round sticker?,NIKSUN
+S013,blue steel bottle,Water bottles,Library > Ground floor,2026-09-23T09:00,,found a blue steel bottle at Library,What colour is the lid?,grey
+S014,old cloth-covered canteen,Flasks,CSE Dept > Ground floor,2026-09-10T03:00,,found a old cloth-covered canteen at CSE Dept,What is the cover made of?,corduroy cloth
+S015,grey scientific calculator,Calculators,Admin Block > First floor,2026-09-22T19:00,scientific_calculator,found a grey scientific calculator at Admin Block,What brand is the calculator?,Sharp
+S016,black calculator with orange sides,Calculators,Admin Block > Ground floor,2026-09-28T12:00,scientific_calculator,found a black calculator with orange sides at Admin Block,What colour is the ON key?,red
+S017,dark blue scientific calculator,Calculators,CSE Dept > Ground floor,2026-09-16T01:00,scientific_calculator,found a dark blue scientific calculator at CSE Dept,What brand is the calculator?,Casio
+S018,silver vintage calculator,Calculators,Admin Block > Second floor,2026-09-29T05:00,scientific_calculator,found a silver vintage calculator at Admin Block,What model name is written on top?,fx-100
+S019,plaid cap,Caps,Library > Ground floor,2026-10-03T02:00,,found a plaid cap at Library,What flag is embroidered on the side?,American flag
+S020,light blue cap,Caps,PE & Sports Dept > Ground floor,2026-09-01T23:00,,found a light blue cap at PE & Sports Dept,Is there any logo on it?,no logo
+S021,white logo cap,Caps,Admin Block > Second floor,2026-09-24T14:00,,found a white logo cap at Admin Block,What logo is on the front?,LibreOffice
+S022,plain grey cap,Caps,CSE Dept > First floor,2026-09-09T04:00,dark_cap,found a plain grey cap at CSE Dept,Is there any logo on it?,no logo
+S023,black cap with orange letters,Caps,Admin Block > First floor,2026-09-09T12:00,dark_cap,found a black cap with orange letters at Admin Block,What word is written on the side?,paracord
+S024,black slogan cap,Caps,CSE Dept > Ground floor,2026-09-21T18:00,dark_cap,found a black slogan cap at CSE Dept,What slogan is written on it?,Know the Unknown
+S025,yellow and black cap,Caps,Mingos Canteen > Ground floor,2026-09-11T22:00,dark_cap,found a yellow and black cap at Mingos Canteen,What is stuck on the brim?,white paper label
+S026,black adapter with cable,Chargers & cables,PE & Sports Dept > Ground floor,2026-09-14T07:00,,found a black adapter with cable at PE & Sports Dept,What kind of plug is at the end of the cable?,round barrel pin
+S027,black UK plug adapter,Chargers & cables,Admin Block > Second floor,2026-10-01T12:00,,found a black UK plug adapter at Admin Block,What word is written in capital letters on it?,CAUTION
+S028,white Apple adapter,Chargers & cables,Library > First floor,2026-09-04T02:00,white_charger,found a white Apple adapter at Library,What brand is the charger?,Apple
+S029,white square USB charger,Chargers & cables,Library > Ground floor,2026-09-15T07:00,white_charger,found a white square USB charger at Library,Are there any marks on it?,small scratches
+S030,white USB adapter,Chargers & cables,Admin Block > First floor,2026-09-19T04:00,white_charger,found a white USB adapter at Admin Block,What is printed on the side?,10W USB Power Adapter
+S031,small white cube charger,Chargers & cables,Admin Block > Second floor,2026-09-12T22:00,white_charger,found a small white cube charger at Admin Block,What type of pins does it have?,flat US pins
+S032,white cube charger,Chargers & cables,Cauvery Boys Hostel > Ground floor,2026-10-06T23:00,white_charger,found a white cube charger at Cauvery Boys Hostel,What colour is the face around the USB port?,light grey
+S033,white Xiaomi charger,Chargers & cables,Thoda Aur Canteen > Ground floor,2026-09-04T09:00,white_charger,found a white Xiaomi charger at Thoda Aur Canteen,What logo is on it?,mi
+S034,white earbuds case,Earphones & headphones,Library > Ground floor,2026-09-20T09:00,white_earbud_case,found a white earbuds case at Library,What brand is on the label?,Maginon
+S035,white AirPods case,Earphones & headphones,Library > Ground floor,2026-10-04T11:00,white_earbud_case,found a white AirPods case at Library,What brand are the earbuds?,Apple AirPods
+S036,white case with strap,Earphones & headphones,Admin Block > Second floor,2026-09-26T19:00,white_earbud_case,found a white case with strap at Admin Block,What colour is the strap?,grey
+S037,navy earbuds,Earphones & headphones,CSE Dept > Ground floor,2026-10-03T11:00,,found a navy earbuds at CSE Dept,What colour are the ear tips?,black
+S038,black earbuds case,Earphones & headphones,CSE Dept > Ground floor,2026-10-07T00:00,,found a black earbuds case at CSE Dept,What brand is written on the case?,Technics
+S039,blue earbuds case,Earphones & headphones,Library > Ground floor,2026-10-05T21:00,,found a blue earbuds case at Library,What brand is on the case?,JBL
+S040,cream retro headphones,Earphones & headphones,Library > Ground floor,2026-09-09T20:00,,found a cream retro headphones at Library,What colour is the cable?,white
+S041,purple headphones,Earphones & headphones,CSE Dept > Ground floor,2026-10-01T14:00,,found a purple headphones at CSE Dept,What logo is on the ear cup?,skull
+S042,blue kids headphones,Earphones & headphones,Admin Block > Second floor,2026-09-12T20:00,,found a blue kids headphones at Admin Block,What is on the ear cups?,paintings
+S043,white foldable headphones,Earphones & headphones,CSE Dept > Ground floor,2026-10-08T18:00,,found a white foldable headphones at CSE Dept,What colour are the ear pads?,grey
+S044,black Bose headphones,Earphones & headphones,Library > First floor,2026-09-18T08:00,black_headphones,found a black Bose headphones at Library,What brand are they?,Bose
+S045,black open-back headphones,Earphones & headphones,Library > Ground floor,2026-09-05T17:00,black_headphones,found a black open-back headphones at Library,What is on the outside of the cups?,mesh grille
+S046,black studio headphones,Earphones & headphones,Cauvery Boys Hostel > Ground floor,2026-10-10T08:00,black_headphones,found a black studio headphones at Cauvery Boys Hostel,What is the headband made of?,leather
+S047,black headphones braided cable,Earphones & headphones,Admin Block > Second floor,2026-09-21T12:00,black_headphones,found a black headphones braided cable at Admin Block,What kind of cable does it have?,braided
+S048,black on-ear headphones,Earphones & headphones,PE & Sports Dept > Ground floor,2026-10-10T00:00,black_headphones,found a black on-ear headphones at PE & Sports Dept,What shape are the ear cups?,round
+S049,acrylic keychain,Keys & keychains,Admin Block > Ground floor,2026-09-25T16:00,,found a acrylic keychain at Admin Block,What is written on the tag?,Encryption is key
+S050,leather car key fob,Keys & keychains,Krishna Hostel > Ground floor,2026-10-05T02:00,,found a leather car key fob at Krishna Hostel,What car logo is on it?,Alfa Romeo
+S051,wooden sandal keychain,Keys & keychains,CSE Dept > Ground floor,2026-09-26T10:00,,found a wooden sandal keychain at CSE Dept,What shape is the keychain?,flip flop sandal
+S052,Hogwarts crest keychain,Keys & keychains,Library > Ground floor,2026-09-20T21:00,,found a Hogwarts crest keychain at Library,Which crest is on it?,Hogwarts
+S053,brass god medallion keychain,Keys & keychains,CSE Dept > Ground floor,2026-09-14T04:00,,found a brass god medallion keychain at CSE Dept,Which god is on the medallion?,Ganesha
+S054,round souvenir keychain,Keys & keychains,Library > Ground floor,2026-09-11T21:00,,found a round souvenir keychain at Library,Which museum is it from?,Sherlock Holmes Museum
+S055,green Hawaii keychain,Keys & keychains,Admin Block > Second floor,2026-09-30T11:00,,found a green Hawaii keychain at Admin Block,What word is on it?,HAWAII
+S056,black oval keychain,Keys & keychains,Admin Block > Ground floor,2026-09-27T09:00,,found a black oval keychain at Admin Block,Which tour is it from?,reputation stadium tour
+S057,keys with red cloud charm,Keys & keychains,Mingos Canteen > Ground floor,2026-10-09T16:00,,found a keys with red cloud charm at Mingos Canteen,What is the red shape?,cloud
+S058,patterned pouch,Pouches & pencil cases,Library > First floor,2026-09-08T14:00,,found a patterned pouch at Library,What colour is the zip?,black
+S059,orange mesh pencil case,Pouches & pencil cases,Admin Block > Ground floor,2026-09-21T13:00,,found a orange mesh pencil case at Admin Block,What is the front pocket made of?,mesh
+S060,dotted felt pencil case,Pouches & pencil cases,PE & Sports Dept > Ground floor,2026-09-09T16:00,,found a dotted felt pencil case at PE & Sports Dept,What colour is the zip?,black
+S061,clear plastic pouch,Pouches & pencil cases,Thoda Aur Canteen > Ground floor,2026-10-05T17:00,,found a clear plastic pouch at Thoda Aur Canteen,What colour is the zip?,blue
+S062,green fish pouch,Pouches & pencil cases,PE & Sports Dept > Ground floor,2026-10-11T02:00,,found a green fish pouch at PE & Sports Dept,What animal is stitched on it?,fish
+S063,navy STAR pencil case,Pouches & pencil cases,CSE Dept > First floor,2026-09-21T22:00,,found a navy STAR pencil case at CSE Dept,What word is printed on it?,STAR
+S064,beige anime pencil case,Pouches & pencil cases,Thoda Aur Canteen > Ground floor,2026-10-09T09:00,,found a beige anime pencil case at Thoda Aur Canteen,What emblem is on it?,Survey Corps wings
+S065,Canon battery with gold sticker,Others,Admin Block > First floor,2026-09-07T22:00,canon_battery,found a Canon battery with gold sticker at Admin Block,What colour is the small sticker?,gold
+S066,Canon LP-E17 battery,Others,CSE Dept > First floor,2026-10-09T02:00,canon_battery,found a Canon LP-E17 battery at CSE Dept,What model number is printed on it?,LP-E17
+S067,plain Canon battery,Others,Admin Block > Second floor,2026-10-10T09:00,canon_battery,found a plain Canon battery at Admin Block,What is written on the front?,only Canon
+S068,Canon LP-E8 battery,Others,Library > First floor,2026-09-01T15:00,canon_battery,found a Canon LP-E8 battery at Library,What model number is printed on it?,LP-E8
+S069,old Nokia phone,Phones,Admin Block > First floor,2026-09-27T20:00,,found a old Nokia phone at Admin Block,What brand is the phone?,Nokia
+S070,phone in flip case,Phones,Admin Block > Ground floor,2026-09-04T16:00,,found a phone in flip case at Admin Block,What kind of case is it in?,black flip wallet case
+S071,black Blackview phone,Phones,Admin Block > First floor,2026-09-29T20:00,,found a black Blackview phone at Admin Block,What brand is the phone?,Blackview
+S072,round gold glasses,Spectacles,Admin Block > Ground floor,2026-10-09T20:00,thin_metal_glasses,found a round gold glasses at Admin Block,What colour are the temple arms?,brown
+S073,antique pince-nez,Spectacles,CSE Dept > Ground floor,2026-10-02T19:00,thin_metal_glasses,found a antique pince-nez at CSE Dept,What type of glasses are they?,pince-nez without arms
+S074,oval gold glasses,Spectacles,CSE Dept > First floor,2026-09-03T15:00,thin_metal_glasses,found a oval gold glasses at CSE Dept,What colour are the ear pieces?,tortoise brown
+S075,pink umbrella,Umbrellas,Library > Ground floor,2026-09-10T16:00,,found a pink umbrella at Library,What hangs from the handle?,bead chain
+S076,blue umbrella,Umbrellas,CSE Dept > First floor,2026-09-18T00:00,,found a blue umbrella at CSE Dept,What shape is the handle?,round black knob
+S077,white Kingston pen drive,USB drives,PE & Sports Dept > Ground floor,2026-09-27T18:00,usb_drive,found a white Kingston pen drive at PE & Sports Dept,What is the capacity?,32GB
+S078,slim metal USB drive,USB drives,PE & Sports Dept > Ground floor,2026-09-14T18:00,usb_drive,found a slim metal USB drive at PE & Sports Dept,What is it attached to?,ball chain
+S079,silver SanDisk USB-C drive,USB drives,PE & Sports Dept > Ground floor,2026-10-10T11:00,usb_drive,found a silver SanDisk USB-C drive at PE & Sports Dept,What connector does it have?,USB-C
+S080,black SanDisk Cruzer,USB drives,CSE Dept > First floor,2026-09-12T14:00,usb_drive,found a black SanDisk Cruzer at CSE Dept,What is the capacity?,4GB
+S081,bare USB board with chip,USB drives,Admin Block > Ground floor,2026-09-22T23:00,usb_drive,found a bare USB board with chip at Admin Block,What brand is the memory chip?,Dynet
+S082,bare USB board,USB drives,Admin Block > Second floor,2026-09-14T23:00,usb_drive,found a bare USB board at Admin Block,What is on the board?,empty pads no chip
+S083,tiny nano USB drive,USB drives,Admin Block > Ground floor,2026-09-02T22:00,usb_drive,found a tiny nano USB drive at Admin Block,How big is it?,tiny nano size
+S084,black textured wallet,Wallets,Admin Block > Second floor,2026-09-09T03:00,black_wallet,found a black textured wallet at Admin Block,Which card is inside?,driving licence
+S085,black and brown wallet,Wallets,Mingos Canteen > Ground floor,2026-09-26T02:00,black_wallet,found a black and brown wallet at Mingos Canteen,What colour is the corner panel?,brown
+S086,dark wallet with striped tab,Wallets,PE & Sports Dept > Ground floor,2026-09-27T15:00,black_wallet,found a dark wallet with striped tab at PE & Sports Dept,What is on the small tab?,red and green stripe
+S087,plain dark wallet,Wallets,Admin Block > Second floor,2026-09-19T19:00,black_wallet,found a plain dark wallet at Admin Block,Is there any logo?,no logo
+S088,black and blue wallet,Wallets,Library > First floor,2026-09-26T12:00,black_wallet,found a black and blue wallet at Library,What colour is the stripe?,blue
+S089,open black wallet,Wallets,Library > Ground floor,2026-09-01T20:00,black_wallet,found a open black wallet at Library,What is the coin pocket like?,flap with button
+S090,snakeskin wallet,Wallets,Library > Ground floor,2026-09-08T04:00,,found a snakeskin wallet at Library,What pattern is it?,snake skin
+S091,gold automatic watch,Watches,Admin Block > First floor,2026-09-04T02:00,analog_watch,found a gold automatic watch at Admin Block,What is special about the back?,transparent back
+S092,steel black dial watch,Watches,Library > First floor,2026-09-03T00:00,analog_watch,found a steel black dial watch at Library,What brand is the watch?,Montinari
+S093,two-tone Fossil watch,Watches,Library > Ground floor,2026-09-23T00:00,analog_watch,found a two-tone Fossil watch at Library,What brand is the watch?,Fossil
+S094,red strap watch,Watches,Krishna Hostel > Ground floor,2026-09-29T18:00,analog_watch,found a red strap watch at Krishna Hostel,What brand is the watch?,Junghans
+S095,two-tone bracelet watch,Watches,CSE Dept > Ground floor,2026-09-24T06:00,analog_watch,found a two-tone bracelet watch at CSE Dept,What colour are the hands?,gold
+S096,white dial leather watch,Watches,Library > First floor,2026-09-02T12:00,analog_watch,found a white dial leather watch at Library,What colour is the stitching on the strap?,white
+S097,gold coin watch,Watches,Krishna Hostel > Ground floor,2026-09-09T21:00,,found a gold coin watch at Krishna Hostel,What is on the dial?,eagle coin
+S098,black digital watch,Watches,Krishna Hostel > Ground floor,2026-09-05T02:00,,found a black digital watch at Krishna Hostel,What model is it?,F-91W
+S099,black sports watch,Watches,Admin Block > Second floor,2026-10-03T19:00,,found a black sports watch at Admin Block,What brand is the watch?,Junghans

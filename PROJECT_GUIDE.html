@@ -1,0 +1,1053 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SmartFind Project Guide</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Gabarito:wght@600;800&display=swap" rel="stylesheet">
+<style>
+:root {
+  color-scheme: light;
+  --paper: #E9EEF3; --card: #FFFFFF; --ink: #16263A; --muted: #4E5D6D; --line: #CFD8E1;
+  --blue: #1B4F8F; --blue-soft: #DCE6F2; --blue-mid: #9DB3CC;
+  --tag: #FFC531; --tag-soft: #FFF3CC; --tag-deep: #A86E00;
+  --ok: #14775A; --ok-soft: #DDF1E9; --bad: #A8322B; --bad-soft: #F8E1DF;
+  --head: Gabarito, "Segoe UI", system-ui, sans-serif;
+  --body: "Atkinson Hyperlegible", "Segoe UI", system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 20px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.62 var(--body); }
+a { color: var(--blue); }
+a:focus-visible, summary:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; border-radius: 4px; }
+code { font-family: Consolas, "Cascadia Mono", monospace; font-size: .86em; background: var(--blue-soft);
+       padding: .08em .35em; border-radius: 4px; overflow-wrap: anywhere; }
+pre { background: var(--ink); color: #EAF0F6; padding: 14px 16px; border-radius: 10px; overflow-x: auto;
+      font: 14px/1.55 Consolas, "Cascadia Mono", monospace; }
+pre code { background: none; padding: 0; color: inherit; font-size: inherit; }
+strong { font-weight: 700; }
+
+/* ---------- layout ---------- */
+.wrap { max-width: 1160px; margin: 0 auto; padding: 32px 24px 80px; display: grid;
+        grid-template-columns: 220px minmax(0, 1fr); gap: 48px; }
+nav.toc { position: sticky; top: 24px; align-self: start; max-height: calc(100vh - 48px); overflow: auto; }
+nav.toc summary { display: none; }
+nav.toc ol { list-style: none; margin: 0; padding: 0; counter-reset: toc; }
+nav.toc li { counter-increment: toc; }
+nav.toc a { display: grid; grid-template-columns: 26px 1fr; padding: 5px 8px; border-radius: 6px;
+            color: var(--muted); text-decoration: none; font-size: .9rem; line-height: 1.3; }
+nav.toc a::before { content: counter(toc); font-weight: 700; color: var(--blue-mid); }
+nav.toc a:hover { background: var(--card); color: var(--ink); }
+nav.toc a[aria-current="true"] { background: var(--card); color: var(--ink); font-weight: 700; }
+nav.toc a[aria-current="true"]::before { color: var(--tag-deep); }
+.brand { font: 800 1.15rem var(--head); margin: 0 0 14px 8px; display: flex; align-items: center; gap: 8px; }
+.brand i { width: 14px; height: 18px; background: var(--tag); border-radius: 2px 2px 3px 3px;
+           clip-path: polygon(50% 0, 100% 22%, 100% 100%, 0 100%, 0 22%); }
+main { max-width: 800px; min-width: 0; }
+
+/* ---------- hero: the lost-property tag ---------- */
+.hero { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 32px; align-items: center;
+        margin-bottom: 56px; }
+.tag { position: relative; background: var(--tag); padding: 34px 30px 30px 58px; border-radius: 6px 14px 14px 6px;
+       clip-path: polygon(34px 0, 100% 0, 100% 100%, 34px 100%, 0 calc(100% - 34px), 0 34px);
+       transform: rotate(-2.5deg); box-shadow: 0 1px 0 rgba(22,38,58,.08); }
+.tag::before { content: ""; position: absolute; left: 22px; top: 50%; width: 16px; height: 16px; margin-top: -8px;
+               border-radius: 50%; background: var(--paper); box-shadow: inset 0 0 0 3px #E0A91C; }
+.tag h1 { font: 800 clamp(2.4rem, 5.4vw, 3.6rem)/.98 var(--head); margin: 0 0 12px; letter-spacing: -.015em; }
+.tag p { margin: 0; font-size: 1.02rem; line-height: 1.45; max-width: 30ch; }
+.tag .id { display: inline-block; margin-top: 18px; font: 700 .9rem var(--body); border: 2px solid var(--ink);
+           padding: 2px 10px; border-radius: 4px; }
+.fixes { margin: 0; padding: 0; list-style: none; }
+.fixes li { display: grid; grid-template-columns: 1fr; padding: 14px 0; border-top: 1px solid var(--line); }
+.fixes li:last-child { border-bottom: 1px solid var(--line); }
+.fixes .p { color: var(--muted); font-size: .95rem; }
+.fixes .f { font-weight: 700; }
+.fixes .f small { font-weight: 400; color: var(--muted); }
+.lede { font-size: 1.08rem; max-width: 66ch; }
+
+/* ---------- sections ---------- */
+section { margin: 0 0 64px; }
+h2 { font: 800 clamp(1.6rem, 3vw, 2.05rem)/1.15 var(--head); margin: 0 0 16px; display: flex; align-items: center;
+     gap: 14px; letter-spacing: -.01em; }
+h2 .num { flex: none; display: inline-grid; place-items: center; min-width: 46px; height: 34px; padding: 0 8px 0 16px;
+          background: var(--tag); font: 800 1.05rem var(--head); border-radius: 3px 6px 6px 3px; position: relative;
+          clip-path: polygon(10px 0, 100% 0, 100% 100%, 10px 100%, 0 50%); }
+h3 { font: 700 1.22rem/1.3 var(--head); margin: 32px 0 10px; }
+p, ul, ol { max-width: 70ch; }
+li { margin: 4px 0; }
+.card { background: var(--card); border-radius: 12px; padding: 20px 22px; border: 1px solid var(--line); }
+figure { margin: 22px 0 26px; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 18px; }
+figure .scroll { overflow-x: auto; }
+figure svg { display: block; width: 100%; height: auto; min-width: 620px; }
+figcaption { color: var(--muted); font-size: .92rem; margin-top: 10px; max-width: 70ch; }
+.note { background: var(--blue-soft); border-radius: 10px; padding: 14px 16px; margin: 18px 0; max-width: 70ch; }
+.warn { background: var(--bad-soft); border-left: 5px solid var(--bad); border-radius: 6px 10px 10px 6px;
+        padding: 14px 16px; margin: 18px 0; max-width: 70ch; }
+
+/* tables */
+.tbl { overflow-x: auto; margin: 16px 0 22px; border: 1px solid var(--line); border-radius: 12px; background: var(--card); }
+table { border-collapse: collapse; width: 100%; font-size: .95rem; }
+th, td { text-align: left; padding: 9px 14px; vertical-align: top; border-bottom: 1px solid var(--line); }
+tr:last-child td { border-bottom: 0; }
+th { font-weight: 700; background: #F3F6F9; white-space: nowrap; }
+td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+tr.pick td { background: var(--tag-soft); font-weight: 700; }
+td code { white-space: nowrap; }
+
+/* ---------- SVG diagram parts ---------- */
+svg text { font-family: var(--body); fill: var(--ink); font-size: 14px; }
+svg .t { font-weight: 700; }
+svg .s { font-size: 12.5px; fill: var(--muted); }
+svg .big { font: 800 24px var(--head); }
+svg .box { fill: var(--card); stroke: var(--line); stroke-width: 1.5; }
+svg .bx-blue { fill: var(--blue-soft); stroke: var(--blue-mid); stroke-width: 1.5; }
+svg .bx-tag { fill: var(--tag); stroke: #E0A91C; stroke-width: 1.5; }
+svg .bx-ok { fill: var(--ok-soft); stroke: var(--ok); stroke-width: 1.5; }
+svg .bx-bad { fill: var(--bad-soft); stroke: var(--bad); stroke-width: 1.5; }
+svg .wire { fill: none; stroke: #7F93A8; stroke-width: 1.6; }
+svg .lead { fill: none; stroke: var(--blue-mid); stroke-width: 1.2; stroke-dasharray: 3 3; }
+svg .lbl { font-size: 12.5px; font-weight: 700; fill: var(--muted); }
+svg .ah { fill: #7F93A8; }
+
+/* ---------- architecture stack ---------- */
+.arch { display: grid; grid-template-columns: minmax(0, 1fr) 210px; gap: 18px; align-items: start; }
+.stack { list-style: none; margin: 0; padding: 0; max-width: none; }
+.stack li { margin: 0; }
+.layer { background: var(--card); border: 1.5px solid var(--line); border-radius: 10px; padding: 12px 16px;
+         display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 12px; align-items: baseline; }
+.layer b { font: 700 1.08rem var(--head); }
+.layer code { justify-self: end; }
+.layer span { grid-column: 1 / -1; color: var(--muted); font-size: .93rem; }
+.layer.engine { background: var(--blue-soft); border-color: var(--blue-mid); }
+.link { display: flex; align-items: center; gap: 10px; padding: 6px 0 6px 26px; color: var(--muted); font-size: .88rem; }
+.link::before { content: ""; width: 2px; height: 26px; background: #7F93A8; flex: none; }
+.side { background: var(--tag-soft); border: 1.5px dashed #E0A91C; border-radius: 10px; padding: 14px; font-size: .93rem; }
+.side b { display: block; font: 700 1.02rem var(--head); margin-bottom: 6px; }
+.side p { margin: 0 0 8px; }
+
+/* fine-detail pipeline */
+.pipe { list-style: none; padding: 0; margin: 18px 0; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr));
+        gap: 4px; max-width: none; }
+.pipe li { margin: 0; background: var(--blue-soft); padding: 12px 18px 12px 22px; font-size: .86rem; line-height: 1.3;
+           clip-path: polygon(0 0, calc(100% - 12px) 0, 100% 50%, calc(100% - 12px) 100%, 0 100%, 12px 50%); min-height: 96px; }
+.pipe li:first-child { clip-path: polygon(0 0, calc(100% - 12px) 0, 100% 50%, calc(100% - 12px) 100%, 0 100%); padding-left: 14px; border-radius: 8px 0 0 8px; }
+.pipe li:last-child { background: var(--ok-soft); clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%, 12px 50%); border-radius: 0 8px 8px 0; }
+.pipe b { display: block; font-size: .95rem; margin-bottom: 3px; }
+
+/* ---------- bars ---------- */
+.charts { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; margin: 16px 0 22px; }
+.chart { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; }
+.chart h4 { margin: 0 0 2px; font: 700 1rem var(--head); }
+.chart p.sub { margin: 0 0 12px; color: var(--muted); font-size: .86rem; }
+.bar { display: grid; grid-template-columns: 9.5rem minmax(0, 1fr) 3rem; gap: 10px; align-items: center; padding: 5px 4px;
+       font-size: .9rem; border-radius: 6px; }
+.bar:hover { background: #F3F6F9; }
+.bar .track { height: 14px; position: relative; border-bottom: 1px solid var(--line); }
+.bar .fill { position: absolute; left: 0; top: 2px; bottom: 2px; background: var(--blue-mid); border-radius: 0 4px 4px 0; }
+.bar.pick .fill { background: var(--blue); }
+.bar.pick { font-weight: 700; }
+.bar .v { text-align: right; font-variant-numeric: tabular-nums; }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px; margin: 16px 0 22px; }
+.stat { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; }
+.stat .big { font: 800 2.4rem/1 var(--head); display: block; margin: 4px 0 6px; }
+.stat .was { color: var(--muted); font-size: .9rem; }
+
+/* ---------- hierarchy legend ---------- */
+.legend { display: flex; flex-wrap: wrap; gap: 8px 22px; margin-top: 10px; font-size: .9rem; color: var(--muted); }
+.legend span { display: inline-flex; align-items: center; gap: 8px; }
+.legend i { width: 26px; height: 4px; border-radius: 2px; display: inline-block; }
+
+/* ---------- demo timeline ---------- */
+.timeline { list-style: none; padding: 0; margin: 20px 0; max-width: none; counter-reset: step; }
+.timeline > li { position: relative; padding: 0 0 26px 58px; margin: 0; }
+.timeline > li::before { counter-increment: step; content: counter(step); position: absolute; left: 0; top: 0; width: 38px;
+                         height: 38px; border-radius: 50%; background: var(--ink); color: #fff; display: grid; place-items: center;
+                         font: 800 1.05rem var(--head); }
+.timeline > li::after { content: ""; position: absolute; left: 18px; top: 42px; bottom: 4px; width: 2px; background: var(--line); }
+.timeline > li:last-child::after { display: none; }
+.timeline .head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; margin-bottom: 8px; }
+.timeline .head b { font: 700 1.15rem var(--head); }
+.chip { font-size: .8rem; font-weight: 700; padding: 1px 9px; border-radius: 999px; background: var(--card);
+        border: 1px solid var(--line); color: var(--muted); }
+.chip.tab { background: var(--blue-soft); border-color: var(--blue-mid); color: var(--blue); }
+.chip.star { background: var(--tag); border-color: #E0A91C; color: var(--ink); }
+.step-body { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px; }
+.step-body ol, .step-body ul { padding-left: 1.2rem; margin: 6px 0; }
+.surprise { background: var(--tag-soft); border-left: 5px solid var(--tag); border-radius: 4px 8px 8px 4px;
+            padding: 10px 14px; margin: 12px 0 0; }
+.say { margin: 10px 0 0; padding: 0 0 0 14px; border-left: 3px solid var(--blue-mid); font-style: italic; color: #2A3D55; }
+.say::before { content: "Say: "; font-style: normal; font-weight: 700; color: var(--blue); }
+.prep { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin: 14px 0; }
+.prep div { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; font-size: .93rem; }
+.prep b { display: block; font-family: var(--head); }
+
+/* ---------- viva + glossary ---------- */
+details.q { background: var(--card); border: 1px solid var(--line); border-radius: 10px; margin: 8px 0; max-width: 72ch; }
+details.q summary { cursor: pointer; padding: 12px 16px; font-weight: 700; list-style: none; display: flex; gap: 12px; }
+details.q summary::-webkit-details-marker { display: none; }
+details.q summary::before { content: "+"; flex: none; width: 22px; height: 22px; border-radius: 50%; background: var(--tag);
+                            display: grid; place-items: center; font-weight: 800; line-height: 1; }
+details.q[open] summary::before { content: "−"; }
+details.q p { margin: 0; padding: 0 16px 14px 50px; }
+dl.gloss { display: grid; grid-template-columns: 11rem minmax(0, 1fr); gap: 0; background: var(--card);
+           border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+dl.gloss dt, dl.gloss dd { margin: 0; padding: 9px 14px; border-bottom: 1px solid var(--line); }
+dl.gloss dt { font-weight: 700; background: #F3F6F9; }
+dl.gloss dt:last-of-type, dl.gloss dd:last-of-type { border-bottom: 0; }
+.files h3 { margin-top: 26px; }
+
+footer { color: var(--muted); font-size: .9rem; border-top: 1px solid var(--line); padding-top: 18px; }
+
+/* ---------- small screens ---------- */
+@media (max-width: 920px) {
+  .wrap { grid-template-columns: minmax(0, 1fr); gap: 20px; padding: 16px 16px 60px; }
+  nav.toc { position: static; max-height: none; background: var(--card); border: 1px solid var(--line); border-radius: 10px; }
+  nav.toc summary { display: block; padding: 12px 16px; font-weight: 700; cursor: pointer; }
+  nav.toc .brand { display: none; }
+  nav.toc ol { padding: 0 8px 10px; }
+  .hero { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+  .tag { transform: none; }
+  .arch { grid-template-columns: minmax(0, 1fr); }
+  .pipe { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .pipe li, .pipe li:first-child, .pipe li:last-child { clip-path: none; border-radius: 8px; min-height: 0; padding: 10px 14px; }
+  .pipe li + li { margin-top: 18px; position: relative; }
+  .pipe li + li::before { content: "↓"; position: absolute; top: -19px; left: 20px; color: #7F93A8; font-weight: 700; }
+  dl.gloss { grid-template-columns: minmax(0, 1fr); }
+  dl.gloss dd { padding-top: 0; }
+  dl.gloss dt { border-bottom: 0; }
+  .bar { grid-template-columns: 7.4rem minmax(0, 1fr) 2.8rem; }
+}
+@media print {
+  body { background: #fff; font-size: 12pt; }
+  .wrap { display: block; padding: 0; }
+  nav.toc { display: none; }
+  section, figure, .timeline > li { break-inside: avoid; }
+  details.q { break-inside: avoid; }
+  details.q p { display: block; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<nav class="toc" aria-label="Contents">
+  <details open id="tocbox">
+    <summary>Contents</summary>
+    <div class="brand"><i></i>SmartFind guide</div>
+    <ol>
+      <li><a href="#problem">The problem and the idea</a></li>
+      <li><a href="#how">How it works</a></li>
+      <li><a href="#architecture">Architecture</a></li>
+      <li><a href="#models">The AI models</a></li>
+      <li><a href="#lambdarank">LambdaRank</a></li>
+      <li><a href="#hierarchy">Hierarchy and the RVCE map</a></li>
+      <li><a href="#data">Data used</a></li>
+      <li><a href="#results">Results</a></li>
+      <li><a href="#work">Work completed</a></li>
+      <li><a href="#files">Every file</a></li>
+      <li><a href="#run">How to run it</a></li>
+      <li><a href="#demo">Demonstration script</a></li>
+      <li><a href="#limits">Limits and what is left</a></li>
+      <li><a href="#viva">Questions you may be asked</a></li>
+      <li><a href="#glossary">Glossary</a></li>
+    </ol>
+  </details>
+</nav>
+
+<main>
+
+<header class="hero">
+  <div class="tag">
+    <h1>SmartFind AIML</h1>
+    <p>A campus lost and found that matches words to photos, tells look-alikes apart and checks who really owns an item.</p>
+    <span class="id">Complete project guide</span>
+  </div>
+  <ul class="fixes" aria-label="Three problems and how SmartFind solves them">
+    <li><span class="p">Owner and finder use different words</span>
+        <span class="f">Matched by meaning <small>with SigLIP</small></span></li>
+    <li><span class="p">Many items look alike</span>
+        <span class="f">Told apart by fine details <small>with DINOv2 and LightGlue</small></span></li>
+    <li><span class="p">Anyone can say "that's mine"</span>
+        <span class="f">A hidden-detail question <small>checked by spelling and meaning</small></span></li>
+  </ul>
+</header>
+
+<p class="lede">This guide explains the whole project in simple words: what problem it solves, how it works, how the parts talk to each other, what every AI model does, what every file does, the results, the problems found and fixed along the way, how to run it, and what is still left. It can be read on its own, without opening the code.</p>
+
+<!-- 1 -->
+<section id="problem">
+<h2><span class="num">1</span>The problem and the idea</h2>
+<p>On a college campus, people lose things every day: bottles, chargers, ID cards, earphones, calculators. Today this is handled with notice boards, WhatsApp groups or a lost-property cupboard. That fails for three reasons:</p>
+<ol>
+  <li>The owner and the finder describe the same thing in different words ("black Milton bottle" vs "dark steel flask").</li>
+  <li>Many items look alike (six black bottles, five white chargers), so a match by description alone often picks the wrong one.</li>
+  <li>Anyone can claim an item by saying "that's mine".</li>
+</ol>
+<p><strong>SmartFind</strong> fixes these with AI:</p>
+<ul>
+  <li>The <strong>finder</strong> uploads a photo of what they found and where they found it.</li>
+  <li>The <strong>owner</strong> types what they lost (and can add an old photo of it).</li>
+  <li>SmartFind <strong>matches words to photos</strong> by meaning, <strong>tells look-alikes apart</strong> by fine details, <strong>ranks</strong> the results using photo, text, category, location and time, and finally asks the claimant a <strong>hidden-detail question</strong> that only the real owner can answer before handover.</li>
+</ul>
+<p class="note">There is an earlier <strong>DBMS version</strong> of SmartFind (PostgreSQL, in <code>D:\DBMS</code>) that matched by text only. The AIML version adds image understanding and the learning parts, and uses the DBMS version's text matching as the baseline to beat.</p>
+</section>
+
+<!-- 2 -->
+<section id="how">
+<h2><span class="num">2</span>How it works, step by step</h2>
+<p>There are three moments: a finder hands in an item, an owner searches, and the owner claims it.</p>
+
+<h3>2.1 Finder uploads an item</h3>
+<figure>
+  <div class="scroll">
+  <svg viewBox="0 0 760 455" role="img" aria-labelledby="upT">
+    <title id="upT">One upload goes through six AI steps at the same time and is saved as a new item.</title>
+    <defs><marker id="a1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="ah"/></marker></defs>
+    <rect x="8" y="163" width="160" height="130" rx="10" class="bx-tag"/>
+    <text x="88" y="192" text-anchor="middle" class="t">Finder gives</text>
+    <text x="88" y="216" text-anchor="middle">photo</text>
+    <text x="88" y="236" text-anchor="middle">place + time</text>
+    <text x="88" y="256" text-anchor="middle">close-up, question</text>
+    <text x="88" y="276" text-anchor="middle" class="s">(both optional)</text>
+
+    <g class="wire">
+      <path d="M168 228 C209 228 209 37 248 37" marker-end="url(#a1)"/>
+      <path d="M168 228 C209 228 209 112 248 112" marker-end="url(#a1)"/>
+      <path d="M168 228 C209 228 209 187 248 187" marker-end="url(#a1)"/>
+      <path d="M168 228 C209 228 209 262 248 262" marker-end="url(#a1)"/>
+      <path d="M168 228 C209 228 209 337 248 337" marker-end="url(#a1)"/>
+      <path d="M168 228 C209 228 209 412 248 412" marker-end="url(#a1)"/>
+      <path d="M520 37 C560 37 560 228 594 228"/>
+      <path d="M520 112 C560 112 560 228 594 228"/>
+      <path d="M520 187 C560 187 560 228 594 228"/>
+      <path d="M520 262 C560 262 560 228 594 228"/>
+      <path d="M520 337 C560 337 560 228 594 228"/>
+      <path d="M520 412 C560 412 560 228 594 228"/>
+    </g>
+    <path d="M592 222 L600 228 L592 234z" class="ah"/>
+
+    <g>
+      <rect x="250" y="8" width="270" height="58" rx="8" class="bx-blue"/>
+      <text x="266" y="32" class="t">SigLIP</text><text x="266" y="52" class="s">768 numbers: what the photo shows</text>
+      <rect x="250" y="83" width="270" height="58" rx="8" class="bx-blue"/>
+      <text x="266" y="107" class="t">DINOv2</text><text x="266" y="127" class="s">768 numbers: how the photo looks</text>
+      <rect x="250" y="158" width="270" height="58" rx="8" class="box"/>
+      <text x="266" y="182" class="t">Category classifier</text><text x="266" y="202" class="s">guesses e.g. Bags &gt; Backpacks</text>
+      <rect x="250" y="233" width="270" height="58" rx="8" class="box"/>
+      <text x="266" y="257" class="t">SmolVLM</text><text x="266" y="277" class="s">writes a question if none given</text>
+      <rect x="250" y="308" width="270" height="58" rx="8" class="box"/>
+      <text x="266" y="332" class="t">U2-Net + DISK</text><text x="266" y="352" class="s">cut-out, then saves detail points</text>
+      <rect x="250" y="383" width="270" height="58" rx="8" class="box"/>
+      <text x="266" y="407" class="t">Duplicate check</text><text x="266" y="427" class="s">warns if already saved</text>
+    </g>
+
+    <rect x="600" y="163" width="152" height="130" rx="10" class="bx-ok"/>
+    <text x="676" y="192" text-anchor="middle" class="s">Saved as</text>
+    <text x="676" y="222" text-anchor="middle" class="big">F0105</text>
+    <text x="676" y="250" text-anchor="middle" class="s">found.json</text>
+    <text x="676" y="270" text-anchor="middle" class="s">embeddings, photos</text>
+  </svg>
+  </div>
+  <figcaption>Every upload is turned into numbers, a category, an owner question and detail points, so later searches only compare saved numbers.</figcaption>
+</figure>
+<ol>
+  <li>The finder chooses a photo, the place (for example "Library &gt; First floor") and the time. They can also add a close-up of a hidden detail and their own question and answer.</li>
+  <li>The photo is saved three times: a <strong>public copy</strong> (what everyone sees), the <strong>original</strong> (private, used for the fine-detail check) and the <strong>hidden-detail close-up</strong> (private, used for the owner question).</li>
+  <li><strong>SigLIP</strong> turns the photo into a list of 768 numbers (an <em>embedding</em>) that captures what the photo shows. <strong>DINOv2</strong> makes a second embedding that captures how it looks.</li>
+  <li>A small trained network (the <strong>category classifier</strong>) guesses the category, for example "Bags &gt; Backpacks".</li>
+  <li>If the finder did not write an owner question, <strong>SmolVLM</strong> (a small vision-language model) looks at the close-up and writes one, for example "What is written on the sticker?".</li>
+  <li>The background is cut out (<strong>U2-Net</strong>) and up to 1,024 tiny detail points are found (<strong>DISK</strong>) and saved, so later searches are faster.</li>
+  <li>SmartFind warns if this photo looks like an item that is already saved (possible duplicate).</li>
+  <li>The item is saved with an ID like <code>F0105</code>.</li>
+</ol>
+
+<h3>2.2 Owner searches</h3>
+<figure>
+  <div class="scroll">
+  <svg viewBox="0 0 760 352" role="img" aria-labelledby="srT">
+    <title id="srT">A search narrows all found items to a shortlist of 50, orders them with the ranker, and checks the top 10 against the owner's photo.</title>
+    <polygon points="30,7 530,7 494,63 66,63" class="bx-blue"/>
+    <polygon points="75,77 485,77 449,133 111,133" class="bx-blue"/>
+    <polygon points="120,147 440,147 404,203 156,203" class="bx-blue"/>
+    <polygon points="165,217 395,217 359,273 201,273" class="box"/>
+    <polygon points="210,287 350,287 314,343 246,343" class="bx-tag"/>
+    <text x="280" y="41" text-anchor="middle" class="t">All found items (99 in the demo)</text>
+    <text x="280" y="111" text-anchor="middle" class="t">Shortlist of 50</text>
+    <text x="280" y="181" text-anchor="middle" class="t">50 ordered by the ranker</text>
+    <text x="280" y="251" text-anchor="middle" class="t">Top 10 photo-checked</text>
+    <text x="280" y="321" text-anchor="middle" class="t">Results</text>
+    <g class="lead">
+      <path d="M512 35 H552"/><path d="M467 105 H552"/><path d="M422 175 H552"/><path d="M377 245 H552"/><path d="M332 315 H552"/>
+    </g>
+    <text x="560" y="40" class="s">Everything in found.json</text>
+    <text x="560" y="102" class="s">SigLIP compares the description</text>
+    <text x="560" y="118" class="s">with every photo</text>
+    <text x="560" y="160" class="s">Clues: similarity, finder note,</text>
+    <text x="560" y="176" class="s">category, place, time, colour</text>
+    <text x="560" y="192" class="s">→ LightGBM LambdaRank</text>
+    <text x="560" y="230" class="s">Only with an owner photo:</text>
+    <text x="560" y="246" class="s">DINOv2 look + LightGlue points;</text>
+    <text x="560" y="262" class="s">100+ points = same object</text>
+    <text x="560" y="320" class="s">Cards: photo, place, time</text>
+  </svg>
+  </div>
+  <figcaption>The search is a funnel: a fast check on everything, then slower and more careful checks on fewer items.</figcaption>
+</figure>
+<ol>
+  <li>The owner types a description ("blue steel bottle with a dent near the cap"), and can add the category, place, time and an old photo.</li>
+  <li><strong>SigLIP</strong> turns the description into an embedding. Because SigLIP was trained on millions of photo-caption pairs, a sentence and a matching photo get similar numbers even when no word is shared.</li>
+  <li>The 50 photos most similar to the description are <strong>shortlisted</strong>.</li>
+  <li>For each of the 50, SmartFind computes <strong>clues</strong>: text-photo similarity, finder-note similarity (<strong>MiniLM</strong>), category distance, location distance, time gap and colour match.</li>
+  <li>The <strong>ranker (LightGBM LambdaRank)</strong> combines the clues into one score and orders the list.</li>
+  <li>If the owner added a photo, the <strong>DINOv2</strong> look-alike score is added to the ranker's score, and the top 10 get the <strong>fine-detail check</strong> below. Items with 100 or more matching points are "the same physical object" and move to the top.</li>
+  <li>The results are shown as cards with the public photo, place and time.</li>
+</ol>
+<p><strong>The fine-detail check</strong>, step by step:</p>
+<ol class="pipe" aria-label="Fine-detail check">
+  <li><b>Two photos</b>the owner's photo and a found photo</li>
+  <li><b>U2-Net</b>greys out the background, keeps the object</li>
+  <li><b>DISK</b>finds up to 1,024 detail points in each</li>
+  <li><b>LightGlue</b>pairs points between the two photos</li>
+  <li><b>RANSAC</b>keeps pairs that fit one real object</li>
+  <li><b>100 or more</b>"Same object as your photo"</li>
+</ol>
+
+<h3>2.3 Owner claims an item</h3>
+<figure>
+  <div class="scroll">
+  <svg viewBox="0 0 760 560" role="img" aria-labelledby="clT">
+    <title id="clT">The owner check: long answers are rejected; otherwise a spelling score and a meaning score are computed, the better one is kept, guesses are penalised, and the answer passes or is recorded as wrong; three wrong answers lock the item.</title>
+    <defs><marker id="a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="ah"/></marker></defs>
+    <rect x="220" y="8" width="320" height="50" rx="8" class="bx-tag"/>
+    <text x="380" y="29" text-anchor="middle" class="t">Owner presses "This is mine"</text>
+    <text x="380" y="48" text-anchor="middle" class="s">and sees the hidden question</text>
+    <rect x="280" y="84" width="200" height="40" rx="8" class="box"/>
+    <text x="380" y="109" text-anchor="middle">Types an answer</text>
+    <polygon points="380,140 490,180 380,220 270,180" class="box"/>
+    <text x="380" y="176" text-anchor="middle">More than</text>
+    <text x="380" y="194" text-anchor="middle">12 words?</text>
+    <rect x="590" y="160" width="150" height="40" rx="8" class="bx-bad"/>
+    <text x="665" y="185" text-anchor="middle" class="t">Rejected</text>
+    <rect x="50" y="262" width="320" height="70" rx="8" class="bx-blue"/>
+    <text x="210" y="284" text-anchor="middle" class="t">Spelling score</text>
+    <text x="210" y="304" text-anchor="middle" class="s">every key word there, small typos allowed</text>
+    <text x="210" y="322" text-anchor="middle" class="s">"red" alone fails for "white and red"</text>
+    <rect x="390" y="262" width="320" height="70" rx="8" class="bx-blue"/>
+    <text x="550" y="284" text-anchor="middle" class="t">Meaning score (DeBERTa NLI)</text>
+    <text x="550" y="304" text-anchor="middle" class="s">does question + answer say the same</text>
+    <text x="550" y="322" text-anchor="middle" class="s">thing as the stored answer?</text>
+    <rect x="200" y="368" width="360" height="56" rx="8" class="box"/>
+    <text x="380" y="390" text-anchor="middle" class="t">Keep the better score</text>
+    <text x="380" y="410" text-anchor="middle" class="s">halved for each extra guess ("red blue green")</text>
+    <polygon points="380,442 490,480 380,518 270,480" class="box"/>
+    <text x="380" y="476" text-anchor="middle">Score high</text>
+    <text x="380" y="494" text-anchor="middle">enough?</text>
+    <rect x="40" y="460" width="180" height="40" rx="8" class="bx-ok"/>
+    <text x="130" y="485" text-anchor="middle" class="t">Item returned</text>
+    <rect x="550" y="460" width="190" height="40" rx="8" class="box"/>
+    <text x="645" y="485" text-anchor="middle">Wrong answer recorded</text>
+    <rect x="550" y="518" width="190" height="36" rx="8" class="bx-bad"/>
+    <text x="645" y="541" text-anchor="middle" class="t">3rd wrong: item locked</text>
+    <g class="wire">
+      <path d="M380 58 V82" marker-end="url(#a2)"/>
+      <path d="M380 124 V138" marker-end="url(#a2)"/>
+      <path d="M490 180 H588" marker-end="url(#a2)"/>
+      <path d="M380 220 V244 H210 V260" marker-end="url(#a2)"/>
+      <path d="M380 244 H550 V260" marker-end="url(#a2)"/>
+      <path d="M210 332 V350 H550 V332"/>
+      <path d="M380 350 V366" marker-end="url(#a2)"/>
+      <path d="M380 424 V440" marker-end="url(#a2)"/>
+      <path d="M270 480 H222" marker-end="url(#a2)"/>
+      <path d="M490 480 H548" marker-end="url(#a2)"/>
+      <path d="M645 500 V516" marker-end="url(#a2)"/>
+    </g>
+    <text x="535" y="172" text-anchor="middle" class="lbl">yes</text>
+    <text x="390" y="237" class="lbl">no</text>
+    <text x="246" y="472" text-anchor="middle" class="lbl">yes</text>
+    <text x="519" y="472" text-anchor="middle" class="lbl">no</text>
+  </svg>
+  </div>
+  <figcaption>The stored answer stays on the server. The browser only ever sees "matched" or "does not match".</figcaption>
+</figure>
+<ol>
+  <li>The owner presses "This is mine" and sees the hidden question.</li>
+  <li>They type an answer. The <strong>owner check</strong> scores it two ways and keeps the better one:
+    <ul>
+      <li><strong>Spelling:</strong> every key word of the stored answer must be present, with small typos allowed. So "red" alone does not pass for "white and red".</li>
+      <li><strong>Meaning:</strong> a small entailment model (<strong>DeBERTa NLI</strong>) reads question + answer and decides whether it says the same thing as the stored answer. So "kitten sticker on top" passes for "a sticker of a cat on the cap", and "dog sticker" fails.</li>
+    </ul>
+  </li>
+  <li>Answers that list several guesses ("red blue green black") are penalised; answers over 12 words are rejected.</li>
+  <li>A pass marks the item <strong>returned</strong>. A fail is recorded. After 3 wrong answers the item is <strong>locked</strong> and the claimant is told to go to the admin office.</li>
+  <li>The stored answer is never sent to the browser.</li>
+</ol>
+</section>
+
+<!-- 3 -->
+<section id="architecture">
+<h2><span class="num">3</span>Architecture: the parts and how they talk</h2>
+<p>Four layers, each talking only to the one below it.</p>
+<div class="arch">
+  <ol class="stack" aria-label="Layers from the browser down to the saved data">
+    <li><div class="layer"><b>Browser</b><span>What the person sees and clicks.</span></div></li>
+    <li class="link">Streamlit live connection</li>
+    <li><div class="layer"><b>Web page</b><code>ui/app.py · port 8501</code><span>Only screens, no AI. Forwards every action to the API.</span></div></li>
+    <li class="link">HTTP requests: form fields and photos in, JSON out</li>
+    <li><div class="layer"><b>API server (FastAPI)</b><code>api/main.py · port 8000</code><span>Six endpoints (table below). Never sends the stored answer or the private photos.</span></div></li>
+    <li class="link">Plain Python function calls, same program</li>
+    <li><div class="layer engine"><b>SmartFind engine</b><code>smartfind/pipeline.py</code><span>All the AI models live here, loaded once and kept in memory.</span></div></li>
+    <li class="link">Reads and writes files</li>
+    <li><div class="layer"><b>Saved data</b><code>work_stock/app/</code><span>found.json, claims.json, embeddings.npz, images/</span></div></li>
+  </ol>
+  <aside class="side">
+    <b>Training happens offline</b>
+    <p>The experiments (<code>python -m smartfind exp1</code> … <code>exp6</code>) measure each part and train the ranker and the category classifier.</p>
+    <p>The trained files go to <code>work_stock/models/</code>, and the engine loads them at start.</p>
+  </aside>
+</div>
+<div class="tbl"><table>
+  <thead><tr><th>Endpoint</th><th>Used for</th></tr></thead>
+  <tbody>
+    <tr><td><code>GET /taxonomy</code></td><td>Lists of categories and campus places for the dropdowns</td></tr>
+    <tr><td><code>POST /found</code></td><td>Finder uploads an item</td></tr>
+    <tr><td><code>POST /search</code></td><td>Owner searches</td></tr>
+    <tr><td><code>GET /image/{id}</code></td><td>Sends the <strong>public</strong> photo only</td></tr>
+    <tr><td><code>GET /claim/{id}</code></td><td>Sends the hidden question</td></tr>
+    <tr><td><code>POST /claim/{id}</code></td><td>Checks the answer</td></tr>
+  </tbody>
+</table></div>
+<ul>
+  <li>The <strong>engine</strong> loads all models on the API's first request and keeps them in memory. That is why the first action after starting is slow (up to a minute) and later ones are fast.</li>
+  <li><strong>Storage</strong> is plain files by default. The code can also use <strong>PostgreSQL + pgvector</strong> (<code>database.url</code> in the config; table definitions in <code>sql/aiml_extension.sql</code>), built on the DBMS version's schema. That path is written but has not been run yet.</li>
+</ul>
+</section>
+
+<!-- 4 -->
+<section id="models">
+<h2><span class="num">4</span>The AI models and exactly what each does</h2>
+<div class="tbl"><table>
+  <thead><tr><th>Model</th><th>Size</th><th>When</th><th>What it does</th></tr></thead>
+  <tbody>
+    <tr><td><strong>SigLIP</strong> base (Google)</td><td>~800 MB</td><td>every upload and search</td><td>Turns photos and sentences into 768 numbers each, so that a photo and a sentence describing it end up close. This is how words find photos.</td></tr>
+    <tr><td><strong>CLIP</strong> ViT-B/32 (OpenAI)</td><td>~600 MB</td><td>experiments</td><td>The older text-photo model, compared against SigLIP. SigLIP won, so the app uses SigLIP.</td></tr>
+    <tr><td><strong>DINOv2</strong>-small (Meta)</td><td>~90 MB</td><td>uploads; searches with a photo</td><td>Turns a photo into numbers based only on its look (shape, texture, colours). Two photos of the same object score high. Also used for the duplicate warning (similarity 0.85 or more).</td></tr>
+    <tr><td><strong>U2-Net</strong> small</td><td>4.6 MB</td><td>before the fine-detail check</td><td>Finds the main object and greys out the background, so a shared table or blanket cannot count as a match.</td></tr>
+    <tr><td><strong>DISK</strong></td><td>~4 MB</td><td>before the fine-detail check</td><td>Finds up to 1,024 distinctive points (corners, letters, scratches, sticker edges) and describes each.</td></tr>
+    <tr><td><strong>LightGlue</strong></td><td>~45 MB</td><td>searches with a photo (top 10)</td><td>Pairs the points of two photos. A RANSAC geometry test keeps only pairs that fit one real object seen from two angles.</td></tr>
+    <tr><td><strong>MiniLM</strong> (sentence-transformers)</td><td>~90 MB</td><td>searches and claims</td><td>Compares the meaning of short texts: owner description vs finder note, owner answer vs stored answer. Also the text-only baseline (the DBMS version's method).</td></tr>
+    <tr><td><strong>DeBERTa-v3-xsmall NLI</strong></td><td>~280 MB</td><td>claims</td><td>Decides whether one sentence means another (entailment) or contradicts it. Used to accept the same detail said in other words.</td></tr>
+    <tr><td><strong>SmolVLM</strong>-256M</td><td>~500 MB</td><td>uploads without an owner question</td><td>Small vision-language model: reads text on the item, or writes a question and answer about a visible detail. Can also write captions (off in the demo, for speed).</td></tr>
+    <tr><td><strong>Category classifier</strong> (trained here)</td><td>tiny</td><td>every upload</td><td>Small neural network on SigLIP/CLIP + DINOv2 numbers that picks a category. Trained so a near miss (power bank vs charger) costs less than a far miss (jacket).</td></tr>
+    <tr><td><strong>Ranker: LightGBM LambdaRank</strong> (trained here)</td><td>tiny</td><td>every search</td><td>Orders the shortlist using all clues. See section 5.</td></tr>
+    <tr><td>Blur models: YuNet faces, text-region finder, YOLOv8n screens</td><td>small</td><td><strong>off</strong></td><td>Would blur faces, ID cards and screens in public photos. Turned off because the text finder also blurred keypads and labels.</td></tr>
+  </tbody>
+</table></div>
+<p>The <strong>colour clue</strong> is not a separate model: SigLIP compares each photo with "a photo of a red object", "a photo of a blue object" and so on, and stores the colour probabilities.</p>
+</section>
+
+<!-- 5 -->
+<section id="lambdarank">
+<h2><span class="num">5</span>LightGBM LambdaRank in simple words</h2>
+<p><strong>What it must do:</strong> after the shortlist, each item has several clues. Something must turn these into one score and an order.</p>
+<figure>
+  <div class="scroll">
+  <svg viewBox="0 0 760 240" role="img" aria-labelledby="lrT">
+    <title id="lrT">The clues of one item go through many small decision trees; their outputs are added up into one score used to sort the list.</title>
+    <defs><marker id="a3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="ah"/></marker></defs>
+    <rect x="8" y="10" width="210" height="220" rx="10" class="box"/>
+    <text x="24" y="36" class="t">Clues for one item</text>
+    <text x="24" y="60" class="s">text-photo similarity</text>
+    <text x="24" y="82" class="s">its rank, gap to the best</text>
+    <text x="24" y="104" class="s">finder-note similarity</text>
+    <text x="24" y="126" class="s">category distance</text>
+    <text x="24" y="148" class="s">place distance</text>
+    <text x="24" y="170" class="s">time gap</text>
+    <text x="24" y="192" class="s">colour match</text>
+    <path d="M218 120 H234" class="wire" marker-end="url(#a3)"/>
+    <g id="tree1">
+      <g class="wire"><path d="M295 60 L263 110 M295 60 L327 110 M263 110 L251 150 M263 110 L281 150 M327 110 L309 150 M327 110 L339 150"/></g>
+      <circle cx="295" cy="60" r="9" class="bx-blue"/><circle cx="263" cy="110" r="9" class="bx-blue"/><circle cx="327" cy="110" r="9" class="bx-blue"/>
+      <rect x="238" y="150" width="26" height="22" rx="4" class="bx-tag"/><rect x="268" y="150" width="26" height="22" rx="4" class="bx-tag"/>
+      <rect x="296" y="150" width="26" height="22" rx="4" class="bx-tag"/><rect x="326" y="150" width="26" height="22" rx="4" class="bx-tag"/>
+      <text x="251" y="165" text-anchor="middle" class="s">+.4</text><text x="281" y="165" text-anchor="middle" class="s">−.1</text>
+      <text x="309" y="165" text-anchor="middle" class="s">+.2</text><text x="339" y="165" text-anchor="middle" class="s">−.3</text>
+    </g>
+    <use href="#tree1" x="120"/>
+    <use href="#tree1" x="240"/>
+    <text x="355" y="118" text-anchor="middle" class="big">+</text>
+    <text x="475" y="118" text-anchor="middle" class="big">+</text>
+    <text x="295" y="196" text-anchor="middle" class="s">tree 1</text>
+    <text x="415" y="196" text-anchor="middle" class="s">tree 2</text>
+    <text x="535" y="196" text-anchor="middle" class="s">tree 3 …</text>
+    <text x="415" y="222" text-anchor="middle" class="s">each new tree fixes the mistakes of the trees before it</text>
+    <path d="M596 120 H616" class="wire" marker-end="url(#a3)"/>
+    <rect x="620" y="60" width="132" height="120" rx="10" class="bx-ok"/>
+    <text x="686" y="92" text-anchor="middle" class="t">Score</text>
+    <text x="686" y="114" text-anchor="middle" class="s">= sum of all</text>
+    <text x="686" y="131" text-anchor="middle" class="s">the trees</text>
+    <text x="686" y="160" text-anchor="middle" class="s">then sort the list</text>
+  </svg>
+  </div>
+  <figcaption>Each tree asks a few yes/no questions about the clues ("Is the category distance more than 1? Is the time gap over 48 hours?") and gives a small number.</figcaption>
+</figure>
+<p><strong>LightGBM</strong> builds many small <strong>decision trees</strong> one after another. Every new tree is built to fix the mistakes of the previous trees (<em>gradient boosting</em>). An item's score is the sum of all trees.</p>
+<p><strong>LambdaRank</strong> is the training rule. It does not care whether a score is exactly right, only whether the <strong>order</strong> is right, and it cares most about the <strong>top</strong> of the list: putting the right item 1st instead of 3rd matters much more than swapping items 30 and 31. Quality is measured with <strong>NDCG@5</strong> (how good the top 5 are).</p>
+<p><strong>Training:</strong> experiment 4 builds training searches from the item descriptions, where the right item is known, trains on the training split, stops early when the validation split stops improving, and saves <code>work_stock/models/ranker.txt</code>.</p>
+<p class="note"><strong>Honest note:</strong> on the stock demo the ranker stopped after <strong>1 tree</strong>, so it barely improves on SigLIP's similarity alone (right item first 94.8% vs 93.1%). Location, category and time are <strong>simulated</strong> in the demo, so their real value can only be shown with real campus data. If the owner adds a photo, the DINOv2 score is added to the ranker's score with equal weight.</p>
+</section>
+
+<!-- 6 -->
+<section id="hierarchy">
+<h2><span class="num">6</span>Hierarchy (trees) and the RVCE campus map</h2>
+<p>Two things are organised as trees, and the <strong>number of steps between two nodes</strong> (tree distance) is used as a clue and as a training signal. That is the "hierarchy-aware" part of the title.</p>
+<figure>
+  <div class="scroll">
+  <svg viewBox="0 0 760 270" role="img" aria-labelledby="hiT">
+    <title id="hiT">Part of the campus tree. Two floors of the Library are 2 steps apart; a Library floor and a CSE Dept floor are 4 steps apart.</title>
+    <g class="wire">
+      <path d="M380 50 L400 110"/><path d="M380 50 L560 110"/><path d="M380 50 L700 110"/>
+      <path d="M160 150 L160 220"/><path d="M160 150 L220 220"/>
+      <path d="M400 150 L400 220"/><path d="M560 150 L560 220"/><path d="M700 150 L700 220"/>
+    </g>
+    <path d="M160 150 L40 220" stroke="#1B4F8F" stroke-width="4" fill="none"/>
+    <path d="M160 150 L100 220" stroke="#1B4F8F" stroke-width="4" fill="none"/>
+    <path d="M280 220 L160 150 L380 50 L400 110 M400 150 L400 220" stroke="#E0A91C" stroke-width="4" stroke-dasharray="8 5" fill="none"/>
+    <rect x="305" y="10" width="150" height="40" rx="8" class="bx-tag"/>
+    <text x="380" y="35" text-anchor="middle" class="t">RVCE campus</text>
+    <rect x="105" y="110" width="110" height="40" rx="8" class="bx-blue"/><text x="160" y="135" text-anchor="middle" class="t">Library</text>
+    <rect x="345" y="110" width="110" height="40" rx="8" class="bx-blue"/><text x="400" y="135" text-anchor="middle" class="t">CSE Dept</text>
+    <rect x="480" y="110" width="160" height="40" rx="8" class="bx-blue"/><text x="560" y="135" text-anchor="middle" class="t">Thoda Aur Canteen</text>
+    <rect x="650" y="110" width="100" height="40" rx="8" class="bx-blue"/><text x="700" y="135" text-anchor="middle" class="t">Parking</text>
+    <text x="280" y="122" text-anchor="middle" class="s">+ 27 more</text>
+    <text x="280" y="138" text-anchor="middle" class="s">places</text>
+    <g>
+      <rect x="12" y="220" width="56" height="34" rx="6" class="box"/><text x="40" y="242" text-anchor="middle" class="s">Ground</text>
+      <rect x="72" y="220" width="56" height="34" rx="6" class="box"/><text x="100" y="242" text-anchor="middle" class="s">First</text>
+      <rect x="132" y="220" width="56" height="34" rx="6" class="box"/><text x="160" y="242" text-anchor="middle" class="s">Second</text>
+      <rect x="192" y="220" width="56" height="34" rx="6" class="box"/><text x="220" y="242" text-anchor="middle" class="s">Third</text>
+      <rect x="252" y="220" width="56" height="34" rx="6" class="box"/><text x="280" y="242" text-anchor="middle" class="s">Fourth</text>
+      <rect x="350" y="220" width="100" height="34" rx="6" class="box"/><text x="400" y="242" text-anchor="middle" class="s">5 floors</text>
+      <rect x="510" y="220" width="100" height="34" rx="6" class="box"/><text x="560" y="242" text-anchor="middle" class="s">Ground floor</text>
+      <rect x="655" y="220" width="90" height="34" rx="6" class="box"/><text x="700" y="242" text-anchor="middle" class="s">Open area</text>
+    </g>
+  </svg>
+  </div>
+  <div class="legend">
+    <span><i style="background:#1B4F8F"></i>Library First ↔ Library Ground: 2 steps</span>
+    <span><i style="background:#E0A91C"></i>Library Fourth ↔ a CSE Dept floor: 4 steps</span>
+    <span>Same floor: 0 steps</span>
+  </div>
+</figure>
+<ul>
+  <li><strong>Categories</strong> (<code>data/taxonomy/categories.yaml</code>), for example <code>Electronics &gt; Chargers &amp; cables</code>. "Power banks" is 2 steps from "Chargers &amp; cables" (same parent) but 4 steps from "Jackets &amp; hoodies".</li>
+  <li><strong>Campus places</strong> (<code>data/taxonomy/locations.yaml</code>) follow the <strong>RVCE campus map</strong>: campus &gt; place &gt; floor, 31 places and 107 choices.</li>
+</ul>
+<div class="tbl"><table>
+  <thead><tr><th>Kind</th><th>Floors</th><th>Places</th></tr></thead>
+  <tbody>
+    <tr><td>19 buildings</td><td>Ground + 4 floors</td><td>Admin Block, Design Thinking Huddle, Mechanical, Civil, EEE, ECE, CSE, Health Centre, PE &amp; Sports, IEM Auditorium, Kriyakalpa, RV University, Chem Engg &amp; Physics, Telecommunication, Library, ISE and Aerospace, Mathematics, Krishna Hostel, Cauvery Boys Hostel</td></tr>
+    <tr><td>6 single-storey places</td><td>Ground floor</td><td>Thoda Aur Canteen, Mingos Canteen, Kotak Mahindra Bank, Temple, Security Cabin, Green House</td></tr>
+    <tr><td>6 outdoor places</td><td>Open area</td><td>Main Entrance, Parking, Football &amp; Cricket Ground, Biotech Quadrangle, Founder Statue, Gardens</td></tr>
+  </tbody>
+</table></div>
+</section>
+
+<!-- 7 -->
+<section id="data">
+<h2><span class="num">7</span>Data used</h2>
+<div class="tbl"><table>
+  <thead><tr><th>Folder</th><th>What it is</th></tr></thead>
+  <tbody>
+    <tr><td><code>data/stock_demo</code></td><td><strong>Main demo set</strong>: 99 everyday items with real photos from Wikimedia Commons (free licences; authors in <code>CREDITS.csv</code>), 291 photos including slightly changed copies (<code>*_aug.jpg</code>), 2 descriptions per item, a hidden question and answer per item. Places and times were assigned for the demo.</td></tr>
+    <tr><td><code>data/demo</code>, <code>data/demo_large</code></td><td>Synthetic drawings, only to test that the code runs and to time it at full dataset size (150 items, 600 photos). Their numbers are never reported.</td></tr>
+    <tr><td><code>data/raw</code></td><td>Empty template for the <strong>real campus dataset</strong> (one example row each), to be collected. See <code>DATASET.md</code>.</td></tr>
+    <tr><td><code>data/taxonomy</code></td><td>The category tree and the RVCE campus tree.</td></tr>
+  </tbody>
+</table></div>
+<p>The items are split by <strong>item</strong> (70% train, 15% validation, 15% test), so no photo of a test item is ever seen in training.</p>
+</section>
+
+<!-- 8 -->
+<section id="results">
+<h2><span class="num">8</span>Results (stock demo, test split)</h2>
+<p>All numbers are from <code>work_stock/results/</code>. <strong>R@1</strong> is how often the right item comes first. <strong>Look-alike R@1</strong> is the same, counting only items that have look-alikes. The darker bar is the method the app uses.</p>
+
+<h3>Words to photo (exp1)</h3>
+<div class="charts">
+  <div class="chart">
+    <h4>Right item first (R@1)</h4><p class="sub">All test searches</p>
+    <div class="bar" title="Text only, MiniLM: R@1 0.76"><span>Text only (DBMS)</span><span class="track"><span class="fill" style="width:76%"></span></span><span class="v">0.76</span></div>
+    <div class="bar" title="Zero-shot CLIP: R@1 0.79"><span>CLIP</span><span class="track"><span class="fill" style="width:79%"></span></span><span class="v">0.79</span></div>
+    <div class="bar pick" title="Zero-shot SigLIP: R@1 0.93"><span>SigLIP (app)</span><span class="track"><span class="fill" style="width:93%"></span></span><span class="v">0.93</span></div>
+  </div>
+  <div class="chart">
+    <h4>Look-alike R@1</h4><p class="sub">Only items that have look-alikes</p>
+    <div class="bar" title="Text only, MiniLM: look-alike R@1 0.73"><span>Text only (DBMS)</span><span class="track"><span class="fill" style="width:73%"></span></span><span class="v">0.73</span></div>
+    <div class="bar" title="Zero-shot CLIP: look-alike R@1 0.75"><span>CLIP</span><span class="track"><span class="fill" style="width:75%"></span></span><span class="v">0.75</span></div>
+    <div class="bar pick" title="Zero-shot SigLIP: look-alike R@1 0.90"><span>SigLIP (app)</span><span class="track"><span class="fill" style="width:90%"></span></span><span class="v">0.90</span></div>
+  </div>
+</div>
+
+<h3>Photo to photo, telling look-alikes apart (exp3)</h3>
+<p>DINOv2 R@1 is 1.00 on 57 photo queries. On the 7 real second photos, DINOv2 gets 1.00 and DINOv2 + LightGlue gets 1.00. Different objects reach at most 33 matching points; the same object usually several hundred.</p>
+
+<h3>Ranking (exp4)</h3>
+<div class="charts">
+  <div class="chart">
+    <h4>Right item first (R@1)</h4><p class="sub">58 test searches; place, category and time are simulated</p>
+    <div class="bar" title="Cosine only: R@1 0.931"><span>Cosine only</span><span class="track"><span class="fill" style="width:93.1%"></span></span><span class="v">0.931</span></div>
+    <div class="bar pick" title="LambdaRank as the app ranks: R@1 0.948"><span>LambdaRank (app)</span><span class="track"><span class="fill" style="width:94.8%"></span></span><span class="v">0.948</span></div>
+    <div class="bar" title="Hand-set weights: R@1 1.00 with simulated context"><span>Hand-set weights</span><span class="track"><span class="fill" style="width:100%"></span></span><span class="v">1.00</span></div>
+    <div class="bar" title="Logistic regression: R@1 1.00 with simulated context"><span>Logistic regression</span><span class="track"><span class="fill" style="width:100%"></span></span><span class="v">1.00</span></div>
+  </div>
+</div>
+<p>The 1.00 scores rely on the simulated place and time, which are easy to use when they are made up. See the honest note in section 5.</p>
+
+<h3>Category from photo (exp5, 86 test photos)</h3>
+<div class="tbl"><table>
+  <thead><tr><th>Method</th><th class="n">Accuracy</th><th class="n">Hierarchical F1</th></tr></thead>
+  <tbody>
+    <tr><td>Decision tree</td><td class="n">0.34</td><td class="n">0.44</td></tr>
+    <tr><td>Naive Bayes</td><td class="n">0.65</td><td class="n">0.71</td></tr>
+    <tr><td>Zero-shot CLIP</td><td class="n">0.87</td><td class="n">0.89</td></tr>
+    <tr><td>Flat MLP</td><td class="n">0.93</td><td class="n">0.93</td></tr>
+    <tr class="pick"><td>Hierarchy-aware MLP (used by the app)</td><td class="n">0.91</td><td class="n">0.91</td></tr>
+  </tbody>
+</table></div>
+<p>On this small set the flat model was slightly better; the hierarchy-aware one makes milder mistakes in principle, which needs the real dataset to confirm.</p>
+
+<h3>Owner check (exp6, simulated answers)</h3>
+<div class="stats">
+  <div class="stat"><span>Real owners accepted</span><span class="big">97.8%</span><span class="was">The old check: 95.7%</span></div>
+  <div class="stat"><span>Impostors accepted</span><span class="big">0.6%</span><span class="was">The old check: 12.1%</span></div>
+  <div class="stat"><span>Duplicate posts found (F1)</span><span class="big">0.77</span><span class="was">K-means++, K chosen by silhouette; 0.84 if the true K is known</span></div>
+</div>
+
+<h3>Speed on this laptop (i5, 16 GB, no GPU)</h3>
+<div class="tbl"><table>
+  <thead><tr><th>Action</th><th class="n">Time</th></tr></thead>
+  <tbody>
+    <tr><td>Text search</td><td class="n">~2 s</td></tr>
+    <tr><td>Search with a photo</td><td class="n">~7 s</td></tr>
+    <tr><td>Upload</td><td class="n">~4 s</td></tr>
+    <tr><td>First action after starting (models load)</td><td class="n">~35–60 s</td></tr>
+  </tbody>
+</table></div>
+<p>The whole experiment plan on a real-size dataset takes about an hour and stays under 5.2 GB of RAM, so the project is feasible without a GPU (except fine-tuning, which uses the Colab notebook).</p>
+</section>
+
+<!-- 9 -->
+<section id="work">
+<h2><span class="num">9</span>Work completed, in order</h2>
+<ol>
+  <li>Read the handover document and built the full project structure, configuration and command line (<code>python -m smartfind ...</code>).</li>
+  <li>Wrote the dataset loader and validator, the item-level train/validation/test split, and the category and campus trees with tree distance.</li>
+  <li>Built the text-photo encoders (CLIP and SigLIP), the DINOv2 look-alike descriptor, and the embedding cache.</li>
+  <li>Built the fine-detail check (DISK + LightGlue + RANSAC) with a disk cache of detail points.</li>
+  <li>Built the ranking features, the hand-set baseline, logistic regression and LightGBM LambdaRank, with ablations (removing one clue at a time) and feature importance.</li>
+  <li>Built the hierarchy-aware category classifier and its baselines (zero-shot, Naive Bayes, decision tree, flat MLP).</li>
+  <li>Built contrastive fine-tuning with hard negatives (<code>finetune.py</code>) and a Colab notebook for GPU.</li>
+  <li>Built the owner check, the VLM owner-question writer, the 3-strike lock, privacy blurring and duplicate detection.</li>
+  <li>Built the app: engine (<code>pipeline.py</code>), FastAPI server and Streamlit page, local file store and the PostgreSQL + pgvector store.</li>
+  <li>Wrote all six experiments with result tables, a feasibility benchmark and unit tests.</li>
+  <li>Tested on synthetic data, then built the real-photo demo from 99 Wikimedia Commons items.</li>
+  <li>Turned blurring off after it blurred keypads and labels.</li>
+  <li>Redesigned the web page (two panels, result cards, claim dialog, campus colours and fonts).</li>
+  <li>Found and fixed a scoring bug: ties between equal scores were counted in the system's favour, which made the ranker look perfect (1.00). Corrected to 0.948, and the app now breaks ties by text-photo similarity.</li>
+  <li>Found and fixed a false "same object" match: in a test with one bottle photographed in different places, detail points matched the <strong>blanket</strong> behind the bottle. Added the background cut-out; the wrong match fell from 143 points to 15, and the correct no-sticker photo now ranks first. Checked that the stock results did not get worse.</li>
+  <li>Rebuilt the owner check so half answers fail and other words for the same detail pass (impostors accepted fell from 12.1% to 0.6%), and so words repeated from the question ("the tags are white and red") are not treated as extra guesses.</li>
+  <li>Replaced the template campus places with the RVCE map (ground + 4 floors per building), moved all saved items to the new places and retrained the ranker.</li>
+</ol>
+</section>
+
+<!-- 10 -->
+<section id="files" class="files">
+<h2><span class="num">10</span>Every file and what it does</h2>
+<h3>Top level</h3>
+<div class="tbl"><table>
+  <thead><tr><th>File</th><th>What it does</th></tr></thead>
+  <tbody>
+    <tr><td><code>README.md</code></td><td>Technical overview, setup, commands, results tables, design notes.</td></tr>
+    <tr><td><code>PROJECT_GUIDE.md</code></td><td>The text version of this guide (this page is <code>PROJECT_GUIDE.html</code>).</td></tr>
+    <tr><td><code>DATASET.md</code></td><td>How to collect the real campus dataset (columns, photos, rules).</td></tr>
+    <tr><td><code>TODO_FOR_YOU.md</code></td><td>Tasks that need a person: collect data, real answers, report.</td></tr>
+    <tr><td><code>config.yaml</code></td><td>All settings: model names, shortlist size, thresholds, ranker, privacy, database.</td></tr>
+    <tr><td><code>config_stock.yaml</code></td><td>Same settings for the stock demo (SigLIP, same-object threshold 100).</td></tr>
+    <tr><td><code>requirements.txt</code></td><td>Python packages to install.</td></tr>
+    <tr><td><code>.streamlit/config.toml</code></td><td>Web page theme: colours and fonts.</td></tr>
+  </tbody>
+</table></div>
+<h3><code>smartfind/</code>: the engine</h3>
+<div class="tbl"><table>
+  <thead><tr><th>File</th><th>What it does</th></tr></thead>
+  <tbody>
+    <tr><td><code>__init__.py</code></td><td>Package start; sets a download setting needed on this laptop.</td></tr>
+    <tr><td><code>__main__.py</code></td><td>Command line: <code>validate</code>, <code>finetune</code>, <code>exp1</code>–<code>exp6</code>, <code>blur</code>, <code>dedup</code>, <code>all</code>, <code>summary</code>, <code>seed-app</code>.</td></tr>
+    <tr><td><code>config.py</code></td><td>Reads the YAML config and environment variables (<code>SMARTFIND_CONFIG</code>, <code>SMARTFIND_DATA_DIR</code>, <code>SMARTFIND_WORK_DIR</code>).</td></tr>
+    <tr><td><code>taxonomy.py</code></td><td>Category and campus trees: loading, finding a place by name, tree distance.</td></tr>
+    <tr><td><code>dataset.py</code></td><td>Loads <code>items.csv</code>, <code>descriptions.csv</code> and photos, checks them, makes the item-level split.</td></tr>
+    <tr><td><code>encoders.py</code></td><td>SigLIP/CLIP (text and photo embeddings), DINOv2 (look embedding), MiniLM (text), embedding cache.</td></tr>
+    <tr><td><code>cutout.py</code></td><td>U2-Net small: cuts the object out of a photo before the fine-detail check.</td></tr>
+    <tr><td><code>keypoints.py</code></td><td>DISK detail points + LightGlue matching + RANSAC; counts matching points; caches points on disk.</td></tr>
+    <tr><td><code>gallery.py</code></td><td>Holds all found items with their embeddings, captions, categories, places and times for searching.</td></tr>
+    <tr><td><code>features.py</code></td><td>Computes the ranking clues for each (search, item) pair; simulates owner place/time when missing.</td></tr>
+    <tr><td><code>ranker.py</code></td><td>Hand-set scorer, logistic regression and LightGBM LambdaRank; tie-break; save/load.</td></tr>
+    <tr><td><code>classifier.py</code></td><td>Category classifier (hierarchy-aware and flat MLP) and baselines.</td></tr>
+    <tr><td><code>finetune.py</code></td><td>Contrastive fine-tuning of CLIP/SigLIP with hard negatives (needs a GPU; see notebook).</td></tr>
+    <tr><td><code>metrics.py</code></td><td>R@1, R@5, MRR, nDCG@5, hierarchical precision/recall/F1, owner-check rates.</td></tr>
+    <tr><td><code>verify.py</code></td><td>Owner check: spelling match, meaning match (NLI), guess penalties, limits.</td></tr>
+    <tr><td><code>vlm.py</code></td><td>SmolVLM: captions and the owner question from the hidden-detail photo.</td></tr>
+    <tr><td><code>privacy.py</code></td><td>Face, text and screen blurring (currently switched off).</td></tr>
+    <tr><td><code>dedup.py</code></td><td>Duplicate posts: online warning and K-means++ clustering experiment.</td></tr>
+    <tr><td><code>store.py</code></td><td>Saving items and claims: local files, or PostgreSQL + pgvector.</td></tr>
+    <tr><td><code>pipeline.py</code></td><td>The engine itself: upload, search and claim, joining all the parts above.</td></tr>
+    <tr><td><code>experiments.py</code></td><td>The six experiments plus blur and dedup; writes tables to <code>results/</code>.</td></tr>
+  </tbody>
+</table></div>
+<h3>Other folders</h3>
+<div class="tbl"><table>
+  <thead><tr><th>File</th><th>What it does</th></tr></thead>
+  <tbody>
+    <tr><td><code>api/main.py</code></td><td>FastAPI server with the six endpoints.</td></tr>
+    <tr><td><code>ui/app.py</code></td><td>Streamlit web page: "I lost something" and "I found something" panels, results, claim dialog.</td></tr>
+    <tr><td><code>sql/aiml_extension.sql</code></td><td>Extra PostgreSQL tables/columns for embeddings, captions and claims, on top of the DBMS schema.</td></tr>
+    <tr><td><code>tests/test_core.py</code></td><td>12 quick automatic checks (tree distance, metrics, ties, owner check, cut-out).</td></tr>
+    <tr><td><code>scripts/make_demo_data.py</code></td><td>Draws the synthetic demo dataset.</td></tr>
+    <tr><td><code>scripts/fetch_commons.py</code></td><td>Downloads freely licensed photos from Wikimedia Commons with credits.</td></tr>
+    <tr><td><code>scripts/build_stock_demo.py</code></td><td>Builds <code>data/stock_demo</code> from those photos.</td></tr>
+    <tr><td><code>scripts/stock_demo_items.csv</code></td><td>The list of 99 stock items, descriptions and hidden details.</td></tr>
+    <tr><td><code>scripts/benchmark.py</code></td><td>Times every stage and measures RAM on this laptop.</td></tr>
+    <tr><td><code>notebooks/colab_finetune.ipynb</code></td><td>Runs fine-tuning on a free Colab GPU.</td></tr>
+  </tbody>
+</table></div>
+<h3>Generated folders (<code>work_stock/</code>)</h3>
+<div class="tbl"><table>
+  <thead><tr><th>Folder</th><th>What it holds</th></tr></thead>
+  <tbody>
+    <tr><td><code>app/</code></td><td>The live app's saved items (<code>found.json</code>), claims (<code>claims.json</code>), embeddings and photos.</td></tr>
+    <tr><td><code>cache/</code></td><td>Saved embeddings and detail points, so nothing is computed twice.</td></tr>
+    <tr><td><code>models/</code></td><td>Trained ranker and category classifier, face-detector file.</td></tr>
+    <tr><td><code>results/</code></td><td>Every experiment's tables (<code>.md</code>) and raw numbers (<code>.json</code>).</td></tr>
+  </tbody>
+</table></div>
+</section>
+
+<!-- 11 -->
+<section id="run">
+<h2><span class="num">11</span>How to run it</h2>
+<p>First window (the API):</p>
+<pre><code>cd D:\aimlel\smartfind
+$env:SMARTFIND_CONFIG="config_stock.yaml"; $env:SMARTFIND_DATA_DIR="data/stock_demo"
+$env:SMARTFIND_WORK_DIR="work_stock"; $env:SMARTFIND_CAPTIONS="0"
+.venv\Scripts\python -m uvicorn api.main:app --port 8000</code></pre>
+<p>Second window (the web page):</p>
+<pre><code>cd D:\aimlel\smartfind
+.venv\Scripts\streamlit run ui/app.py --server.port 8501</code></pre>
+<p>Then open <a href="http://localhost:8501">http://localhost:8501</a>.</p>
+<p>Run an experiment (same environment variables): <code>.venv\Scripts\python -m smartfind exp1</code>.<br>
+Run the tests: <code>.venv\Scripts\python -m pytest tests -q</code>.</p>
+</section>
+
+<!-- 12 -->
+<section id="demo">
+<h2><span class="num">12</span>Demonstration script (about 12 minutes)</h2>
+<p>Tell a short story (a lost item on campus), let ma'am take part, and show one surprise in every step. Every step below was checked on this laptop with the stock demo data.</p>
+
+<h3>Before ma'am arrives (10 minutes earlier)</h3>
+<div class="prep">
+  <div><b>Free the memory</b>Close Chrome tabs, Steam and other heavy apps. The laptop has 16 GB and the models need about 5 GB.</div>
+  <div><b>Start and warm up</b>Start both windows from section 11, open the page and <strong>do one search with a photo</strong>. The first search takes 35–60 s; after that text searches take ~2 s and photo searches ~7 s.</div>
+  <div><b>Keep photos ready</b><code>data\stock_demo\photos\S002\2.jpg</code> (a second photo of the grey backpack) and one phone photo of a real object.</div>
+  <div><b>Keep these open</b>This guide and <code>work_stock\results\exp1_retrieval.md</code> in another window.</div>
+</div>
+
+<ol class="timeline">
+  <li>
+    <div class="head"><b>The problem</b><span class="chip">30 seconds</span><span class="chip">no screen</span></div>
+    <div class="step-body">
+      <p class="say" style="margin-top:0">When something is lost on campus, the owner and the finder describe it in different words, many things look alike, and anyone can claim an item. SmartFind solves all three with AI.</p>
+    </div>
+  </li>
+  <li>
+    <div class="head"><b>Ma'am hands in an item</b><span class="chip tab">I found something</span><span class="chip">2 minutes</span></div>
+    <div class="step-body">
+      <ol>
+        <li>Ask ma'am for an object from her desk (a pen, a bottle, a pen drive) and take its photo, or use the phone photo you prepared.</li>
+        <li>Upload the photo and choose a place. Show her that the list is the <strong>RVCE map</strong>: Admin Block, CSE Dept, Library, Krishna Hostel, each with ground + 4 floors. Set the time.</li>
+        <li>Under <strong>Owner check</strong>, write a question about something the photo does not show (for example "What is written on the cap?") and its answer.</li>
+        <li>Press <strong>Save found item</strong>.</li>
+      </ol>
+      <div class="surprise"><strong>Surprise:</strong> it shows "Saved as F01xx" and <strong>"Category the AI picked"</strong>, without anyone typing the category.</div>
+      <p class="say">A small network trained on SigLIP and DINOv2 features picks the category from the photo; on the test photos it is right 91% of the time.</p>
+    </div>
+  </li>
+  <li>
+    <div class="head"><b>Ma'am searches in her own words</b><span class="chip tab">I lost something</span><span class="chip">2 minutes</span></div>
+    <div class="step-body">
+      <ol>
+        <li>Ask ma'am to <strong>type the description herself</strong>, any way she likes.</li>
+        <li>Press <strong>Find my item</strong>. Her item should come up as <strong>Closest match</strong>.</li>
+      </ol>
+      <div class="surprise"><strong>Surprise:</strong> she did not use the words the finder used.</div>
+      <p class="say">SigLIP turns the sentence and every photo into 768 numbers, matching meaning, not words. It puts the right photo first 93% of the time, against 76% for the old text-only DBMS version.</p>
+    </div>
+  </li>
+  <li>
+    <div class="head"><b>Words to photo on the demo data</b><span class="chip tab">I lost something</span><span class="chip">1 minute</span></div>
+    <div class="step-body">
+      <p style="margin:0">Type <code>lost my big blue hiking bag with lots of black straps and buckles</code> and search. The blue hiking backpack (Library, Ground floor) comes first.</p>
+    </div>
+  </li>
+  <li>
+    <div class="head"><b>Look-alikes</b><span class="chip tab">I lost something</span><span class="chip">1 minute</span></div>
+    <div class="step-body">
+      <p style="margin:0">Press the example button <strong>black wallet with a blue stripe</strong>.</p>
+      <p class="say">The dataset has six black wallets on purpose.</p>
+      <div class="surprise"><strong>Surprise:</strong> the closest match is the <strong>black and blue wallet</strong>, with the other black wallets below it.</div>
+      <p class="say">On look-alike items it is still right 90% of the time.</p>
+    </div>
+  </li>
+  <li>
+    <div class="head"><b>Where and when</b><span class="chip tab">I lost something</span><span class="chip">1 minute</span></div>
+    <div class="step-body">
+      <p style="margin:0">Open <strong>Add where, when or a photo</strong> and show the place list again.</p>
+      <p class="say">Places are a tree: same floor is 0 steps, another floor of the same building is 2, another building is 4. The ranker, LightGBM LambdaRank, uses that distance, the category distance, the time gap and the colour as clues to order the results.</p>
+    </div>
+  </li>
+  <li>
+    <div class="head"><b>Same physical object from a photo</b><span class="chip tab">I lost something</span><span class="chip">2 minutes</span><span class="chip star">the big moment</span></div>
+    <div class="step-body">
+      <ol>
+        <li>Type <code>grey backpack</code>, open <strong>Add where, when or a photo</strong>, upload <code>data\stock_demo\photos\S002\2.jpg</code> (a different photo of the grey backpack).</li>
+        <li>Press <strong>Find my item</strong>. It takes about 7 seconds: use the time to explain.</li>
+      </ol>
+      <div class="surprise"><strong>Surprise:</strong> the closest match shows green text, <strong>"Same object as your photo (684 points match)"</strong>. The next result has only about 12.</div>
+      <p class="say">DINOv2 compares the overall look; then LightGlue matches tiny points like stitching and logos between the two photos, and a geometry check keeps only matches that fit one real object. Hundreds of matches means the same physical bag, not just a similar one.</p>
+      <p class="say">During testing, a bottle photographed on the same blanket was wrongly called the same object because the points matched the blanket's pattern. So the system now cuts the object out of the background first; the wrong match fell from 143 points to 15.</p>
+    </div>
+  </li>
+  <li>
+    <div class="head"><b>Proving ownership</b><span class="chip tab">Claim dialog</span><span class="chip">2 minutes</span><span class="chip star">end with this</span></div>
+    <div class="step-body">
+      <ol>
+        <li>Search <code>lost my big blue hiking bag with lots of black straps and buckles</code> again and press <strong>This is mine</strong> on the blue backpack.</li>
+        <li>The question shown is "What colour are the tags hanging from the top?"</li>
+      </ol>
+      <div class="tbl" style="margin:10px 0"><table>
+        <thead><tr><th>Type this</th><th>Result</th><th>Why</th></tr></thead>
+        <tbody>
+          <tr><td><code>red white blue green</code></td><td style="color:var(--bad);font-weight:700">Does not match</td><td>Listing guesses is penalised</td></tr>
+          <tr><td><code>red</code></td><td style="color:var(--bad);font-weight:700">Does not match</td><td>Half the answer is not enough</td></tr>
+          <tr><td><code>the tags are white and red</code></td><td style="color:var(--ok);font-weight:700">Answer matched</td><td>Right detail, in a full sentence</td></tr>
+        </tbody>
+      </table></div>
+      <p class="say">The answer is checked by spelling and by meaning: a small language model accepts the same detail in other words, like "kitten sticker" for "cat sticker", but not a different detail. After 3 wrong answers the item locks, and the real answer never leaves the server. On the test set it accepts 97.8% of real owners and 0.6% of impostors.</p>
+      <div class="warn" style="margin-bottom:0"><strong>Careful:</strong> two wrong answers only; a third locks the item. After the correct answer the backpack is marked returned and disappears from searches, so do this step <strong>last</strong>. To rehearse, use the <strong>black and blue wallet</strong> instead (question "What colour is the stripe?", answer <code>blue</code>; <code>navy blue</code> also passes, <code>black</code> fails).</div>
+    </div>
+  </li>
+  <li>
+    <div class="head"><b>How it is built and how well it works</b><span class="chip">1–2 minutes</span></div>
+    <div class="step-body">
+      <p style="margin:0">Show <a href="#architecture">section 3</a> (the four layers) and <a href="#results">section 8</a> (results). Close with the limits (<a href="#limits">section 13</a>): the real campus dataset is the next step, and fine-tuning needs a GPU.</p>
+    </div>
+  </li>
+</ol>
+
+<h3>If something goes wrong</h3>
+<div class="tbl"><table>
+  <thead><tr><th>What you see</th><th>What to do</th></tr></thead>
+  <tbody>
+    <tr><td>"The SmartFind server is not answering"</td><td>The API window was closed. Start it again (section 11) and wait for the first search.</td></tr>
+    <tr><td>A search is slow</td><td>The first one after starting is always slow. Keep talking.</td></tr>
+    <tr><td>The laptop freezes or shows a memory error</td><td>Close Chrome and other apps, then start again.</td></tr>
+  </tbody>
+</table></div>
+</section>
+
+<!-- 13 -->
+<section id="limits">
+<h2><span class="num">13</span>Limits and what is left</h2>
+<ul>
+  <li><strong>Real campus dataset not collected yet.</strong> All numbers are on stock photos with written descriptions and simulated places and times. The real dataset (look-alike groups, descriptions by different classmates, real places and times) is the most important next step (<code>DATASET.md</code>).</li>
+  <li><strong>Fine-tuning (exp2) not run</strong>: it needs a GPU (the Colab notebook is ready).</li>
+  <li><strong>PostgreSQL + pgvector</strong> store written but not run (pgvector is not installed).</li>
+  <li><strong>Owner check</strong> tested on simulated answers only; real owner and impostor answers still need collecting.</li>
+  <li><strong>Clear objects</strong> (water bottles) have few detail points, so they rarely get the "same object" label; they are ranked by look and text instead.</li>
+  <li><strong>Fine details are not "understood"</strong>: the system cannot reason "this one has no sticker"; a small sticker is only a small difference to it.</li>
+  <li><strong>Blurring</strong> is off; it needs a better text detector before it can be turned back on.</li>
+</ul>
+</section>
+
+<!-- 14 -->
+<section id="viva">
+<h2><span class="num">14</span>Questions you may be asked</h2>
+<p>Try answering each one yourself, then open it to check.</p>
+<details class="q"><summary>Why SigLIP and not CLIP?</summary><p>On the same test, SigLIP put the right photo first 93% of the time, CLIP 79%, and text-only matching 76%.</p></details>
+<details class="q"><summary>Why two image models (SigLIP and DINOv2)?</summary><p>SigLIP understands <em>what</em> is in the photo (good for matching words). DINOv2 captures <em>how it looks</em> (good for photo-to-photo and look-alikes).</p></details>
+<details class="q"><summary>Why LightGlue if DINOv2 already compares photos?</summary><p>DINOv2 says "these look similar"; LightGlue checks that the same scratches, letters and sticker edges are in the same arrangement, which is evidence of the <em>same physical object</em>, not just a similar one.</p></details>
+<details class="q"><summary>Why cut out the background?</summary><p>Without it, two photos taken on the same blanket matched on the blanket's pattern, and a wrong item was labelled "same object".</p></details>
+<details class="q"><summary>What does "hierarchy-aware" mean?</summary><p>Categories and places are trees; mistakes are measured in tree steps, so a near miss (same parent) counts less than a far miss. This is used in the classifier's training and as ranking clues.</p></details>
+<details class="q"><summary>What is LambdaRank?</summary><p>A learning-to-rank method: many small decision trees whose training focuses on getting the top of the list in the right order (section 5).</p></details>
+<details class="q"><summary>How do you stop false claims?</summary><p>A hidden question from a private close-up; the answer is checked by spelling and by meaning; guess lists are penalised; 3 wrong answers lock the item; the answer is never sent to the browser.</p></details>
+<details class="q"><summary>How do you know the results are fair?</summary><p>The split is by item, ties count against the system, and look-alike items are reported separately.</p></details>
+<details class="q"><summary>Does it run without a GPU?</summary><p>Yes. Everything runs on the laptop CPU; only fine-tuning uses Colab.</p></details>
+</section>
+
+<!-- 15 -->
+<section id="glossary">
+<h2><span class="num">15</span>Glossary</h2>
+<dl class="gloss">
+  <dt>Embedding</dt><dd>A list of numbers that represents a photo or sentence; similar meaning gives similar numbers.</dd>
+  <dt>Cosine similarity</dt><dd>How close two embeddings are (1 means the same direction).</dd>
+  <dt>Zero-shot</dt><dd>Using a pre-trained model without training it on our data.</dd>
+  <dt>Fine-tuning</dt><dd>Training a pre-trained model a little more on our own data.</dd>
+  <dt>Hard negatives</dt><dd>Look-alike items put together during training so the model learns small differences.</dd>
+  <dt>Keypoints</dt><dd>Small distinctive spots in a photo (corners, letters, scratches).</dd>
+  <dt>Inliers</dt><dd>Keypoint matches that pass the geometry test.</dd>
+  <dt>RANSAC</dt><dd>A method that finds the matches consistent with one real object and drops the rest.</dd>
+  <dt>R@1 / R@5</dt><dd>Share of searches where the right item is in the top 1 / top 5.</dd>
+  <dt>MRR</dt><dd>Average of 1 / (position of the right item).</dd>
+  <dt>nDCG@5</dt><dd>Quality of the top 5, giving more weight to higher positions.</dd>
+  <dt>Hierarchical F1</dt><dd>Classification score that gives partial credit for near-miss categories.</dd>
+  <dt>NLI / entailment</dt><dd>Deciding whether one sentence means (entails) another.</dd>
+  <dt>TAR / FAR</dt><dd>Share of real owners accepted / share of impostors accepted.</dd>
+  <dt>K-means++</dt><dd>Clustering method; used to group duplicate posts.</dd>
+  <dt>Silhouette score</dt><dd>Measures how well-separated clusters are; used to choose K.</dd>
+</dl>
+</section>
+
+<footer>SmartFind AIML project guide. Numbers come from <code>work_stock/results/</code> on the stock demo data.</footer>
+</main>
+</div>
+
+<script>
+// Highlight the section being read in the contents list; collapse the list on phones.
+(function () {
+  var links = Array.prototype.slice.call(document.querySelectorAll('nav.toc a'));
+  var box = document.getElementById('tocbox');
+  var phone = window.matchMedia('(max-width: 920px)');
+  function fit() { if (phone.matches) box.removeAttribute('open'); else box.setAttribute('open', ''); }
+  fit();
+  if (phone.addEventListener) phone.addEventListener('change', fit); else phone.addListener(fit);
+  links.forEach(function (a) {
+    a.addEventListener('click', function () { if (phone.matches) box.removeAttribute('open'); });
+  });
+  if (!('IntersectionObserver' in window)) return;
+  var byId = {};
+  links.forEach(function (a) { byId[a.getAttribute('href').slice(1)] = a; });
+  var obs = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (!e.isIntersecting) return;
+      links.forEach(function (a) { a.removeAttribute('aria-current'); });
+      var a = byId[e.target.id];
+      if (a) a.setAttribute('aria-current', 'true');
+    });
+  }, { rootMargin: '-15% 0px -75% 0px' });
+  document.querySelectorAll('main section[id]').forEach(function (s) { obs.observe(s); });
+})();
+</script>
+</body>
+</html>

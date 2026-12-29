@@ -1,0 +1,47 @@
+{
+ "Zero-shot CLIP (leaf names)": {
+  "accuracy": 0.285,
+  "top_level_acc": 0.6,
+  "hP": 0.4425,
+  "hR": 0.4425,
+  "hF1": 0.4425,
+  "mean_tree_dist": 2.23,
+  "n": 200
+ },
+ "Naive Bayes": {
+  "accuracy": 0.995,
+  "top_level_acc": 0.995,
+  "hP": 0.995,
+  "hR": 0.995,
+  "hF1": 0.995,
+  "mean_tree_dist": 0.02,
+  "n": 200
+ },
+ "Decision tree": {
+  "accuracy": 0.925,
+  "top_level_acc": 0.95,
+  "hP": 0.9375,
+  "hR": 0.9375,
+  "hF1": 0.9375,
+  "mean_tree_dist": 0.25,
+  "n": 200
+ },
+ "Flat MLP (cross-entropy)": {
+  "accuracy": 0.995,
+  "top_level_acc": 0.995,
+  "hP": 0.995,
+  "hR": 0.995,
+  "hF1": 0.995,
+  "mean_tree_dist": 0.02,
+  "n": 200
+ },
+ "Hierarchy-aware MLP": {
+  "accuracy": 0.995,
+  "top_level_acc": 1.0,
+  "hP": 0.9975,
+  "hR": 0.9975,
+  "hF1": 0.9975,
+  "mean_tree_dist": 0.01,
+  "n": 200
+ }
+}

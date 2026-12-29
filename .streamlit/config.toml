@@ -1,0 +1,18 @@
+# SmartFind look: lost-property tag yellow (set in ui/app.py) on a cool noticeboard blue-grey.
+[theme]
+base = "light"
+primaryColor = "#1B4F8F"
+backgroundColor = "#E9EEF3"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#16263A"
+borderColor = "#BCC8D4"
+showWidgetBorder = true
+baseRadius = "8px"
+font = "Atkinson Hyperlegible:https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap"
+headingFont = "Gabarito:https://fonts.googleapis.com/css2?family=Gabarito:wght@600;800&display=swap"
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false

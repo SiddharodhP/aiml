@@ -1,0 +1,61 @@
+# Config for the Wikimedia Commons real-photo demo (data/stock_demo): same as config.yaml but SigLIP
+# retrieves (zero-shot R@1 0.93 vs CLIP 0.79 on these photos). Use: $env:SMARTFIND_CONFIG="config_stock.yaml"
+# SmartFind AIML configuration. Paths are relative to this file's folder.
+
+data_dir: data/raw            # items.csv, descriptions.csv, photos/<item_id>/*.jpg
+taxonomy_dir: data/taxonomy   # categories.yaml, locations.yaml
+work_dir: work                # embeddings, trained models, results (generated)
+
+split:
+  train: 0.70
+  val: 0.15
+  test: 0.15
+  seed: 42
+
+models:
+  # Cross-modal retrieval (objective 1). Both are run in experiment 1.
+  clip: openai/clip-vit-base-patch32
+  siglip: google/siglip-base-patch16-224
+  retrieval_backbone: siglip         # clip | siglip  (used by the app / ranker)
+  # Instance features (objective 2)
+  dinov2: facebook/dinov2-small
+  # Text-only baseline (= DBMS version)
+  text_baseline: sentence-transformers/all-MiniLM-L6-v2
+  # Small VLM for captions and owner questions (runs on CPU, ~500 MB)
+  vlm: HuggingFaceTB/SmolVLM-256M-Instruct
+  # Owner check: does the claimant's answer mean the same as the stored one? (~280 MB, CPU)
+  nli: cross-encoder/nli-deberta-v3-xsmall
+  # Keypoint matcher: disk | superpoint (kornia LightGlue)
+  keypoints: disk
+
+retrieval:
+  shortlist_k: 50          # pgvector / local top-K before ranking
+  rerank_top: 10           # how many candidates get the LightGlue check
+  lightglue_max_kpts: 1024
+  same_object_inliers: 100 # real photos with the object cut out: different objects reached 75 at most; 7 of 18 same-object pairs pass
+
+finetune:
+  epochs: 10
+  batch_size: 32
+  lr: 1.0e-5
+  train_last_n_layers: 2   # light fine-tuning: last N transformer blocks + projections
+  hard_negative_frac: 0.5  # share of each batch filled from look-alike groups
+
+ranker:
+  # When an owner description has no explicit location/time, simulate a realistic guess
+  simulate_owner_location: true
+  location_noise: 0.35     # prob. owner names a sibling room/floor instead of the exact one
+  max_time_gap_hours: 72
+
+verification:
+  accept_threshold: 0.75   # combined fuzzy/semantic answer similarity needed to pass
+
+privacy:
+  blur_faces: false        # blurring off (see config.yaml)
+  blur_text: false
+  blur_screens: false
+
+database:
+  # Leave empty to use the local file store in work/. Example:
+  # postgresql://postgres:YOUR_PASSWORD@localhost:5432/smartfind
+  url: ""

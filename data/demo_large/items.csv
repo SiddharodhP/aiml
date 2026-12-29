@@ -1,0 +1,151 @@
+item_id,title,category,location,found_at,group,finder_note,hidden_question,hidden_answer
+I001,black bottle,Water bottles,Library > Ground floor,2026-09-28T02:00,black_bottle_0,found a black bottle at Library,What word is written on the small sticker?,PORO
+I002,black bottle,Water bottles,CSE Dept > Ground floor,2026-09-22T06:00,black_bottle_0,found a black bottle at CSE Dept,What word is written on the small sticker?,ECHO
+I003,black bottle,Water bottles,Krishna Hostel > Ground floor,2026-09-04T08:00,black_bottle_0,found a black bottle at Krishna Hostel,What word is written on the small sticker?,POZUVE
+I004,black bottle,Water bottles,Library > First floor,2026-09-29T12:00,black_bottle_0,found a black bottle at Library,What word is written on the small sticker?,KANIVE
+I005,black bottle,Water bottles,Krishna Hostel > Ground floor,2026-09-12T03:00,black_bottle_0,found a black bottle at Krishna Hostel,What word is written on the small sticker?,PANDA
+I006,black bottle,Water bottles,CSE Dept > Ground floor,2026-09-10T03:00,black_bottle_0,found a black bottle at CSE Dept,What word is written on the small sticker?,POLO
+I007,white charger,Chargers & cables,Krishna Hostel > Ground floor,2026-09-22T10:00,white_charger_0,found a white charger at Krishna Hostel,What word is written on the small sticker?,FEZUVE
+I008,white charger,Chargers & cables,Krishna Hostel > Ground floor,2026-09-30T13:00,white_charger_0,found a white charger at Krishna Hostel,What word is written on the small sticker?,VIBE
+I009,white charger,Chargers & cables,Library > Ground floor,2026-09-27T16:00,white_charger_0,found a white charger at Library,What word is written on the small sticker?,VENISA
+I010,white charger,Chargers & cables,CSE Dept > Ground floor,2026-09-04T16:00,white_charger_0,found a white charger at CSE Dept,What word is written on the small sticker?,SALOLO
+I011,white charger,Chargers & cables,PE & Sports Dept > Ground floor,2026-09-12T05:00,white_charger_0,found a white charger at PE & Sports Dept,What word is written on the small sticker?,SAKALO
+I012,white earphone case,Earphones & headphones,Thoda Aur Canteen > Ground floor,2026-09-27T21:00,earphone_case_0,found a white earphone case at Thoda Aur Canteen,What word is written on the small sticker?,LOKA
+I013,white earphone case,Earphones & headphones,Library > Ground floor,2026-09-21T22:00,earphone_case_0,found a white earphone case at Library,What word is written on the small sticker?,ROVEVE
+I014,white earphone case,Earphones & headphones,Thoda Aur Canteen > Ground floor,2026-09-30T01:00,earphone_case_0,found a white earphone case at Thoda Aur Canteen,What word is written on the small sticker?,MIVEMI
+I015,white earphone case,Earphones & headphones,CSE Dept > Ground floor,2026-09-30T04:00,earphone_case_0,found a white earphone case at CSE Dept,What word is written on the small sticker?,FEPO
+I016,white earphone case,Earphones & headphones,Thoda Aur Canteen > Ground floor,2026-09-21T04:00,earphone_case_0,found a white earphone case at Thoda Aur Canteen,What word is written on the small sticker?,POZUMI
+I017,blue backpack,Backpacks,Library > First floor,2026-09-24T19:00,blue_backpack_0,found a blue backpack at Library,What word is written on the small sticker?,ZULO
+I018,blue backpack,Backpacks,Library > First floor,2026-09-21T13:00,blue_backpack_0,found a blue backpack at Library,What word is written on the small sticker?,NIDI
+I019,blue backpack,Backpacks,Krishna Hostel > Ground floor,2026-09-04T15:00,blue_backpack_0,found a blue backpack at Krishna Hostel,What word is written on the small sticker?,MIRO
+I020,blue backpack,Backpacks,Thoda Aur Canteen > Ground floor,2026-09-17T21:00,blue_backpack_0,found a blue backpack at Thoda Aur Canteen,What word is written on the small sticker?,POVE
+I021,white ID card,ID cards,Library > First floor,2026-09-26T04:00,,found a white ID card at Library,What word is written on the small sticker?,PIXEL
+I022,white ID card,ID cards,Thoda Aur Canteen > Ground floor,2026-09-16T17:00,,found a white ID card at Thoda Aur Canteen,What word is written on the small sticker?,ZUNILO
+I023,red umbrella,Umbrellas,Thoda Aur Canteen > Ground floor,2026-09-06T04:00,,found a red umbrella at Thoda Aur Canteen,What word is written on the small sticker?,JAZZ
+I024,red umbrella,Umbrellas,CSE Dept > Ground floor,2026-09-22T14:00,,found a red umbrella at CSE Dept,What word is written on the small sticker?,MIT
+I025,grey calculator,Calculators,Library > Ground floor,2026-09-08T03:00,,found a grey calculator at Library,What word is written on the small sticker?,ROCK
+I026,grey calculator,Calculators,Krishna Hostel > Ground floor,2026-09-18T16:00,,found a grey calculator at Krishna Hostel,What word is written on the small sticker?,ROZU
+I027,green bottle,Flasks,Admin Block > First floor,2026-09-19T03:00,,found a green bottle at Admin Block,What word is written on the small sticker?,NIMIDI
+I028,green bottle,Flasks,PE & Sports Dept > Ground floor,2026-09-06T12:00,,found a green bottle at PE & Sports Dept,What word is written on the small sticker?,KANI
+I029,yellow cap,Caps,PE & Sports Dept > Ground floor,2026-09-15T19:00,,found a yellow cap at PE & Sports Dept,What word is written on the small sticker?,CEDAR
+I030,pink wallet,Wallets,CSE Dept > Ground floor,2026-09-01T21:00,,found a pink wallet at CSE Dept,What word is written on the small sticker?,NIZU
+I031,black bottle,Water bottles,PE & Sports Dept > Ground floor,2026-09-04T03:00,black_bottle_1,found a black bottle at PE & Sports Dept,What word is written on the small sticker?,TAFEZU
+I032,black bottle,Water bottles,Library > First floor,2026-09-16T18:00,black_bottle_1,found a black bottle at Library,What word is written on the small sticker?,LOPO
+I033,black bottle,Water bottles,Thoda Aur Canteen > Ground floor,2026-09-03T10:00,black_bottle_1,found a black bottle at Thoda Aur Canteen,What word is written on the small sticker?,TANI
+I034,black bottle,Water bottles,Library > Ground floor,2026-09-29T14:00,black_bottle_1,found a black bottle at Library,What word is written on the small sticker?,KIWI
+I035,black bottle,Water bottles,Admin Block > First floor,2026-09-12T00:00,black_bottle_1,found a black bottle at Admin Block,What word is written on the small sticker?,NINITA
+I036,black bottle,Water bottles,PE & Sports Dept > Ground floor,2026-09-09T11:00,black_bottle_1,found a black bottle at PE & Sports Dept,What word is written on the small sticker?,FEMI
+I037,white charger,Chargers & cables,Admin Block > Second floor,2026-09-02T14:00,white_charger_1,found a white charger at Admin Block,What word is written on the small sticker?,LONI
+I038,white charger,Chargers & cables,CSE Dept > Ground floor,2026-09-04T19:00,white_charger_1,found a white charger at CSE Dept,What word is written on the small sticker?,VEFEVE
+I039,white charger,Chargers & cables,Admin Block > Second floor,2026-09-20T14:00,white_charger_1,found a white charger at Admin Block,What word is written on the small sticker?,FEVE
+I040,white charger,Chargers & cables,Admin Block > First floor,2026-09-28T20:00,white_charger_1,found a white charger at Admin Block,What word is written on the small sticker?,KAROTA
+I041,white charger,Chargers & cables,Library > Ground floor,2026-09-24T20:00,white_charger_1,found a white charger at Library,What word is written on the small sticker?,MITAMI
+I042,white earphone case,Earphones & headphones,Krishna Hostel > Ground floor,2026-09-19T01:00,earphone_case_1,found a white earphone case at Krishna Hostel,What word is written on the small sticker?,SANI
+I043,white earphone case,Earphones & headphones,Thoda Aur Canteen > Ground floor,2026-09-12T06:00,earphone_case_1,found a white earphone case at Thoda Aur Canteen,What word is written on the small sticker?,VEFENI
+I044,white earphone case,Earphones & headphones,Admin Block > Second floor,2026-09-29T08:00,earphone_case_1,found a white earphone case at Admin Block,What word is written on the small sticker?,ROTA
+I045,white earphone case,Earphones & headphones,Krishna Hostel > Ground floor,2026-09-25T03:00,earphone_case_1,found a white earphone case at Krishna Hostel,What word is written on the small sticker?,KAROKA
+I046,white earphone case,Earphones & headphones,Library > First floor,2026-09-08T12:00,earphone_case_1,found a white earphone case at Library,What word is written on the small sticker?,MIFE
+I047,blue backpack,Backpacks,Library > First floor,2026-09-10T05:00,blue_backpack_1,found a blue backpack at Library,What word is written on the small sticker?,SOLAR
+I048,blue backpack,Backpacks,CSE Dept > Ground floor,2026-09-20T16:00,blue_backpack_1,found a blue backpack at CSE Dept,What word is written on the small sticker?,CHESS
+I049,blue backpack,Backpacks,Krishna Hostel > Ground floor,2026-09-19T14:00,blue_backpack_1,found a blue backpack at Krishna Hostel,What word is written on the small sticker?,VELO
+I050,blue backpack,Backpacks,CSE Dept > Ground floor,2026-09-11T18:00,blue_backpack_1,found a blue backpack at CSE Dept,What word is written on the small sticker?,MAPLE
+I051,white ID card,ID cards,PE & Sports Dept > Ground floor,2026-09-25T02:00,,found a white ID card at PE & Sports Dept,What word is written on the small sticker?,FETA
+I052,white ID card,ID cards,CSE Dept > Ground floor,2026-09-17T02:00,,found a white ID card at CSE Dept,What word is written on the small sticker?,POKALO
+I053,red umbrella,Umbrellas,CSE Dept > Ground floor,2026-09-02T05:00,,found a red umbrella at CSE Dept,What word is written on the small sticker?,DITA
+I054,red umbrella,Umbrellas,Admin Block > Second floor,2026-09-23T17:00,,found a red umbrella at Admin Block,What word is written on the small sticker?,RAVEN
+I055,grey calculator,Calculators,Thoda Aur Canteen > Ground floor,2026-09-15T19:00,,found a grey calculator at Thoda Aur Canteen,What word is written on the small sticker?,LOLO
+I056,grey calculator,Calculators,Thoda Aur Canteen > Ground floor,2026-09-25T21:00,,found a grey calculator at Thoda Aur Canteen,What word is written on the small sticker?,SAKA
+I057,green bottle,Flasks,CSE Dept > Ground floor,2026-09-05T07:00,,found a green bottle at CSE Dept,What word is written on the small sticker?,LUNA
+I058,green bottle,Flasks,Admin Block > Second floor,2026-09-18T10:00,,found a green bottle at Admin Block,What word is written on the small sticker?,OMEGA
+I059,yellow cap,Caps,Admin Block > Second floor,2026-09-14T16:00,,found a yellow cap at Admin Block,What word is written on the small sticker?,POPONI
+I060,pink wallet,Wallets,Library > Ground floor,2026-09-19T12:00,,found a pink wallet at Library,What word is written on the small sticker?,PORONI
+I061,black bottle,Water bottles,Krishna Hostel > Ground floor,2026-09-26T10:00,black_bottle_2,found a black bottle at Krishna Hostel,What word is written on the small sticker?,SAZU
+I062,black bottle,Water bottles,Library > First floor,2026-09-18T01:00,black_bottle_2,found a black bottle at Library,What word is written on the small sticker?,VESA
+I063,black bottle,Water bottles,Krishna Hostel > Ground floor,2026-09-11T23:00,black_bottle_2,found a black bottle at Krishna Hostel,What word is written on the small sticker?,TAPO
+I064,black bottle,Water bottles,Admin Block > First floor,2026-09-07T20:00,black_bottle_2,found a black bottle at Admin Block,What word is written on the small sticker?,CORAL
+I065,black bottle,Water bottles,Library > First floor,2026-10-01T06:00,black_bottle_2,found a black bottle at Library,What word is written on the small sticker?,ORBIT
+I066,black bottle,Water bottles,Krishna Hostel > Ground floor,2026-09-05T00:00,black_bottle_2,found a black bottle at Krishna Hostel,What word is written on the small sticker?,NOVA
+I067,white charger,Chargers & cables,Library > Ground floor,2026-09-01T10:00,white_charger_2,found a white charger at Library,What word is written on the small sticker?,FERO
+I068,white charger,Chargers & cables,Library > Ground floor,2026-09-28T21:00,white_charger_2,found a white charger at Library,What word is written on the small sticker?,KAKA
+I069,white charger,Chargers & cables,Thoda Aur Canteen > Ground floor,2026-09-23T21:00,white_charger_2,found a white charger at Thoda Aur Canteen,What word is written on the small sticker?,KASALO
+I070,white charger,Chargers & cables,Library > First floor,2026-09-05T14:00,white_charger_2,found a white charger at Library,What word is written on the small sticker?,KAROLO
+I071,white charger,Chargers & cables,CSE Dept > Ground floor,2026-09-17T22:00,white_charger_2,found a white charger at CSE Dept,What word is written on the small sticker?,POPO
+I072,white earphone case,Earphones & headphones,Library > Ground floor,2026-09-01T19:00,earphone_case_2,found a white earphone case at Library,What word is written on the small sticker?,DIDI
+I073,white earphone case,Earphones & headphones,Krishna Hostel > Ground floor,2026-09-13T06:00,earphone_case_2,found a white earphone case at Krishna Hostel,What word is written on the small sticker?,TIGER
+I074,white earphone case,Earphones & headphones,CSE Dept > Ground floor,2026-09-21T15:00,earphone_case_2,found a white earphone case at CSE Dept,What word is written on the small sticker?,KAFE
+I075,white earphone case,Earphones & headphones,CSE Dept > Ground floor,2026-09-02T14:00,earphone_case_2,found a white earphone case at CSE Dept,What word is written on the small sticker?,HONEY
+I076,white earphone case,Earphones & headphones,Thoda Aur Canteen > Ground floor,2026-09-03T17:00,earphone_case_2,found a white earphone case at Thoda Aur Canteen,What word is written on the small sticker?,FETANI
+I077,blue backpack,Backpacks,Krishna Hostel > Ground floor,2026-09-30T03:00,blue_backpack_2,found a blue backpack at Krishna Hostel,What word is written on the small sticker?,LOZU
+I078,blue backpack,Backpacks,Library > First floor,2026-09-12T08:00,blue_backpack_2,found a blue backpack at Library,What word is written on the small sticker?,POMIPO
+I079,blue backpack,Backpacks,Admin Block > Second floor,2026-09-17T04:00,blue_backpack_2,found a blue backpack at Admin Block,What word is written on the small sticker?,NASA
+I080,blue backpack,Backpacks,Library > Ground floor,2026-10-01T01:00,blue_backpack_2,found a blue backpack at Library,What word is written on the small sticker?,POZUTA
+I081,white ID card,ID cards,Admin Block > Second floor,2026-09-16T20:00,,found a white ID card at Admin Block,What word is written on the small sticker?,TAKAMI
+I082,white ID card,ID cards,CSE Dept > Ground floor,2026-09-01T15:00,,found a white ID card at CSE Dept,What word is written on the small sticker?,PODIMI
+I083,red umbrella,Umbrellas,Library > First floor,2026-09-10T03:00,,found a red umbrella at Library,What word is written on the small sticker?,KAFEMI
+I084,red umbrella,Umbrellas,Thoda Aur Canteen > Ground floor,2026-09-09T15:00,,found a red umbrella at Thoda Aur Canteen,What word is written on the small sticker?,POLOLO
+I085,grey calculator,Calculators,CSE Dept > Ground floor,2026-09-12T16:00,,found a grey calculator at CSE Dept,What word is written on the small sticker?,NIVELO
+I086,grey calculator,Calculators,Krishna Hostel > Ground floor,2026-09-27T09:00,,found a grey calculator at Krishna Hostel,What word is written on the small sticker?,MIKA
+I087,green bottle,Flasks,Krishna Hostel > Ground floor,2026-09-19T04:00,,found a green bottle at Krishna Hostel,What word is written on the small sticker?,NIZUFE
+I088,green bottle,Flasks,Admin Block > First floor,2026-09-18T03:00,,found a green bottle at Admin Block,What word is written on the small sticker?,STORM
+I089,yellow cap,Caps,Library > Ground floor,2026-09-26T19:00,,found a yellow cap at Library,What word is written on the small sticker?,NIKA
+I090,pink wallet,Wallets,Library > Ground floor,2026-09-03T22:00,,found a pink wallet at Library,What word is written on the small sticker?,TATA
+I091,black bottle,Water bottles,Krishna Hostel > Ground floor,2026-09-14T18:00,black_bottle_3,found a black bottle at Krishna Hostel,What word is written on the small sticker?,AMBER
+I092,black bottle,Water bottles,Admin Block > First floor,2026-09-15T10:00,black_bottle_3,found a black bottle at Admin Block,What word is written on the small sticker?,DIPOPO
+I093,black bottle,Water bottles,Krishna Hostel > Ground floor,2026-09-02T17:00,black_bottle_3,found a black bottle at Krishna Hostel,What word is written on the small sticker?,NIMI
+I094,black bottle,Water bottles,Admin Block > Second floor,2026-09-17T07:00,black_bottle_3,found a black bottle at Admin Block,What word is written on the small sticker?,MIZUDI
+I095,black bottle,Water bottles,Admin Block > First floor,2026-09-06T00:00,black_bottle_3,found a black bottle at Admin Block,What word is written on the small sticker?,ROFESA
+I096,black bottle,Water bottles,Thoda Aur Canteen > Ground floor,2026-09-04T19:00,black_bottle_3,found a black bottle at Thoda Aur Canteen,What word is written on the small sticker?,LOTA
+I097,white charger,Chargers & cables,Library > First floor,2026-09-25T07:00,white_charger_3,found a white charger at Library,What word is written on the small sticker?,FEVELO
+I098,white charger,Chargers & cables,PE & Sports Dept > Ground floor,2026-09-14T13:00,white_charger_3,found a white charger at PE & Sports Dept,What word is written on the small sticker?,ZUMIPO
+I099,white charger,Chargers & cables,Library > Ground floor,2026-09-21T13:00,white_charger_3,found a white charger at Library,What word is written on the small sticker?,DELTA
+I100,white charger,Chargers & cables,Krishna Hostel > Ground floor,2026-09-09T14:00,white_charger_3,found a white charger at Krishna Hostel,What word is written on the small sticker?,POSA
+I101,white charger,Chargers & cables,Krishna Hostel > Ground floor,2026-09-02T16:00,white_charger_3,found a white charger at Krishna Hostel,What word is written on the small sticker?,SATA
+I102,white earphone case,Earphones & headphones,CSE Dept > Ground floor,2026-09-28T01:00,earphone_case_3,found a white earphone case at CSE Dept,What word is written on the small sticker?,MIMI
+I103,white earphone case,Earphones & headphones,Admin Block > Second floor,2026-09-02T20:00,earphone_case_3,found a white earphone case at Admin Block,What word is written on the small sticker?,MIZU
+I104,white earphone case,Earphones & headphones,Library > Ground floor,2026-09-12T08:00,earphone_case_3,found a white earphone case at Library,What word is written on the small sticker?,DIROSA
+I105,white earphone case,Earphones & headphones,Library > First floor,2026-09-27T05:00,earphone_case_3,found a white earphone case at Library,What word is written on the small sticker?,VETARO
+I106,white earphone case,Earphones & headphones,Thoda Aur Canteen > Ground floor,2026-09-15T16:00,earphone_case_3,found a white earphone case at Thoda Aur Canteen,What word is written on the small sticker?,RONISA
+I107,blue backpack,Backpacks,Thoda Aur Canteen > Ground floor,2026-09-30T19:00,blue_backpack_3,found a blue backpack at Thoda Aur Canteen,What word is written on the small sticker?,DILODI
+I108,blue backpack,Backpacks,Thoda Aur Canteen > Ground floor,2026-09-01T12:00,blue_backpack_3,found a blue backpack at Thoda Aur Canteen,What word is written on the small sticker?,VEPOSA
+I109,blue backpack,Backpacks,Library > First floor,2026-09-02T09:00,blue_backpack_3,found a blue backpack at Library,What word is written on the small sticker?,VESAPO
+I110,blue backpack,Backpacks,Krishna Hostel > Ground floor,2026-09-21T05:00,blue_backpack_3,found a blue backpack at Krishna Hostel,What word is written on the small sticker?,ZUFE
+I111,white ID card,ID cards,Admin Block > Second floor,2026-09-22T10:00,,found a white ID card at Admin Block,What word is written on the small sticker?,MIVERO
+I112,white ID card,ID cards,Admin Block > First floor,2026-09-01T17:00,,found a white ID card at Admin Block,What word is written on the small sticker?,BLAZE
+I113,red umbrella,Umbrellas,Admin Block > First floor,2026-09-27T06:00,,found a red umbrella at Admin Block,What word is written on the small sticker?,SASA
+I114,red umbrella,Umbrellas,PE & Sports Dept > Ground floor,2026-09-21T00:00,,found a red umbrella at PE & Sports Dept,What word is written on the small sticker?,MANGO
+I115,grey calculator,Calculators,Library > First floor,2026-09-23T05:00,,found a grey calculator at Library,What word is written on the small sticker?,ROFELO
+I116,grey calculator,Calculators,Admin Block > First floor,2026-09-11T22:00,,found a grey calculator at Admin Block,What word is written on the small sticker?,LOPOKA
+I117,green bottle,Flasks,Library > Ground floor,2026-09-21T22:00,,found a green bottle at Library,What word is written on the small sticker?,ROPO
+I118,green bottle,Flasks,PE & Sports Dept > Ground floor,2026-09-08T05:00,,found a green bottle at PE & Sports Dept,What word is written on the small sticker?,POTA
+I119,yellow cap,Caps,Library > First floor,2026-09-12T16:00,,found a yellow cap at Library,What word is written on the small sticker?,NIFEKA
+I120,pink wallet,Wallets,CSE Dept > Ground floor,2026-09-05T11:00,,found a pink wallet at CSE Dept,What word is written on the small sticker?,ZUZUZU
+I121,black bottle,Water bottles,Krishna Hostel > Ground floor,2026-09-08T18:00,black_bottle_4,found a black bottle at Krishna Hostel,What word is written on the small sticker?,VEFEKA
+I122,black bottle,Water bottles,Admin Block > Second floor,2026-09-21T00:00,black_bottle_4,found a black bottle at Admin Block,What word is written on the small sticker?,NISA
+I123,black bottle,Water bottles,CSE Dept > Ground floor,2026-09-24T08:00,black_bottle_4,found a black bottle at CSE Dept,What word is written on the small sticker?,SASAVE
+I124,black bottle,Water bottles,Library > First floor,2026-09-13T21:00,black_bottle_4,found a black bottle at Library,What word is written on the small sticker?,SANILO
+I125,black bottle,Water bottles,Thoda Aur Canteen > Ground floor,2026-09-17T06:00,black_bottle_4,found a black bottle at Thoda Aur Canteen,What word is written on the small sticker?,ROMILO
+I126,black bottle,Water bottles,Thoda Aur Canteen > Ground floor,2026-09-09T20:00,black_bottle_4,found a black bottle at Thoda Aur Canteen,What word is written on the small sticker?,MIZUPO
+I127,white charger,Chargers & cables,Admin Block > First floor,2026-09-11T20:00,white_charger_4,found a white charger at Admin Block,What word is written on the small sticker?,LOTAKA
+I128,white charger,Chargers & cables,Thoda Aur Canteen > Ground floor,2026-09-26T01:00,white_charger_4,found a white charger at Thoda Aur Canteen,What word is written on the small sticker?,SAVENI
+I129,white charger,Chargers & cables,Library > First floor,2026-09-18T06:00,white_charger_4,found a white charger at Library,What word is written on the small sticker?,POFE
+I130,white charger,Chargers & cables,CSE Dept > Ground floor,2026-09-29T02:00,white_charger_4,found a white charger at CSE Dept,What word is written on the small sticker?,DIVEMI
+I131,white charger,Chargers & cables,Krishna Hostel > Ground floor,2026-09-02T22:00,white_charger_4,found a white charger at Krishna Hostel,What word is written on the small sticker?,DISAPO
+I132,white earphone case,Earphones & headphones,Krishna Hostel > Ground floor,2026-09-11T05:00,earphone_case_4,found a white earphone case at Krishna Hostel,What word is written on the small sticker?,DISADI
+I133,white earphone case,Earphones & headphones,Library > Ground floor,2026-09-13T21:00,earphone_case_4,found a white earphone case at Library,What word is written on the small sticker?,OPAL
+I134,white earphone case,Earphones & headphones,Library > Ground floor,2026-09-09T11:00,earphone_case_4,found a white earphone case at Library,What word is written on the small sticker?,FROST
+I135,white earphone case,Earphones & headphones,CSE Dept > Ground floor,2026-09-04T13:00,earphone_case_4,found a white earphone case at CSE Dept,What word is written on the small sticker?,SAVE
+I136,white earphone case,Earphones & headphones,Admin Block > First floor,2026-09-20T12:00,earphone_case_4,found a white earphone case at Admin Block,What word is written on the small sticker?,TAZU
+I137,blue backpack,Backpacks,Library > Ground floor,2026-09-05T21:00,blue_backpack_4,found a blue backpack at Library,What word is written on the small sticker?,KATA
+I138,blue backpack,Backpacks,PE & Sports Dept > Ground floor,2026-09-10T15:00,blue_backpack_4,found a blue backpack at PE & Sports Dept,What word is written on the small sticker?,ZURO
+I139,blue backpack,Backpacks,PE & Sports Dept > Ground floor,2026-09-07T09:00,blue_backpack_4,found a blue backpack at PE & Sports Dept,What word is written on the small sticker?,TALO
+I140,blue backpack,Backpacks,Thoda Aur Canteen > Ground floor,2026-09-03T00:00,blue_backpack_4,found a blue backpack at Thoda Aur Canteen,What word is written on the small sticker?,NIFEVE
+I141,white ID card,ID cards,CSE Dept > Ground floor,2026-09-01T20:00,,found a white ID card at CSE Dept,What word is written on the small sticker?,ZEN
+I142,white ID card,ID cards,PE & Sports Dept > Ground floor,2026-09-09T06:00,,found a white ID card at PE & Sports Dept,What word is written on the small sticker?,SALO
+I143,red umbrella,Umbrellas,Library > First floor,2026-09-10T01:00,,found a red umbrella at Library,What word is written on the small sticker?,DIVELO
+I144,red umbrella,Umbrellas,Krishna Hostel > Ground floor,2026-09-04T01:00,,found a red umbrella at Krishna Hostel,What word is written on the small sticker?,MILO
+I145,grey calculator,Calculators,Admin Block > Second floor,2026-09-29T16:00,,found a grey calculator at Admin Block,What word is written on the small sticker?,BOLT
+I146,grey calculator,Calculators,Library > First floor,2026-09-29T05:00,,found a grey calculator at Library,What word is written on the small sticker?,ZUKADI
+I147,green bottle,Flasks,Thoda Aur Canteen > Ground floor,2026-09-18T20:00,,found a green bottle at Thoda Aur Canteen,What word is written on the small sticker?,NIRO
+I148,green bottle,Flasks,Thoda Aur Canteen > Ground floor,2026-09-19T04:00,,found a green bottle at Thoda Aur Canteen,What word is written on the small sticker?,LOROLO
+I149,yellow cap,Caps,PE & Sports Dept > Ground floor,2026-09-19T01:00,,found a yellow cap at PE & Sports Dept,What word is written on the small sticker?,POKA
+I150,pink wallet,Wallets,PE & Sports Dept > Ground floor,2026-09-28T20:00,,found a pink wallet at PE & Sports Dept,What word is written on the small sticker?,VEPO

@@ -1,0 +1,27 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Large or rebuildable run outputs (models are downloaded, caches are rebuilt by the pipeline)
+work_demo/*
+!work_demo/results/
+!work_demo/split.json
+work_large/*
+!work_large/results/
+!work_large/split.json
+work_stock/*
+!work_stock/results/
+!work_stock/models/
+!work_stock/split.json
+work/
+
+# Runtime app store (found posts and uploaded photos; rebuilt with `python -m smartfind seed-app`)
+**/app/images/
+**/app/*.json
+**/app/*.npz
+
+# Paper build leftovers
+paper/node_modules/
+~$*

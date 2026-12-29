@@ -1,0 +1,272 @@
+﻿.venv\Scripts\python.exe : Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to 
+enable higher rate limits and faster downloads.
+At line:1 char:437
++ ... S="ignore"; .venv\Scripts\python.exe -u scripts\benchmark.py *> work_ ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Warning: You ar...ster downloads.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 103/103 [00:00<00:00, 11441.03it/s]
+[1mBertModel LOAD REPORT[0m from: sentence-transformers/all-MiniLM-L6-v2
+Key                     | Status     |  | 
+------------------------+------------+--+-
+embeddings.position_ids | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 398/398 [00:00<00:00, 34756.05it/s]
+[1mCLIPModel LOAD REPORT[0m from: openai/clip-vit-base-patch32
+Key                                  | Status     |  | 
+-------------------------------------+------------+--+-
+text_model.embeddings.position_ids   | UNEXPECTED |  | 
+vision_model.embeddings.position_ids | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+
+Loading weights:   0%|          | 0/408 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 408/408 [00:00<00:00, 9019.39it/s]
+# exp1_retrieval
+
+> Fine-tuned CLIP: not trained yet (run `python -m smartfind finetune --backbone clip`), skipped.
+> Fine-tuned SigLIP: not trained yet (run `python -m smartfind finetune --backbone siglip`), skipped.
+> Gallery = 50 test items (finder photo = first photo); queries = their owner descriptions.
+
+## Text -> photo retrieval (test split)
+
+|                          |   R@1 |   R@5 |   MRR |   nDCG@5 |   look-alike R@1 |   look-alike MRR |   within-group R@1 |   queries |
+|:-------------------------|------:|------:|------:|---------:|-----------------:|-----------------:|-------------------:|----------:|
+| Text-only (DBMS, MiniLM) | 0.507 | 0.747 | 0.623 |    0.628 |            0.458 |            0.572 |              0.675 |   150.000 |
+| Zero-shot CLIP           | 0.360 | 0.627 | 0.495 |    0.501 |            0.275 |            0.414 |              0.675 |   150.000 |
+| Zero-shot SigLIP         | 0.687 | 0.840 | 0.761 |    0.769 |            0.642 |            0.719 |              0.825 |   150.000 |
+
+{'stage': 'exp1 retrieval (MiniLM, CLIP, SigLIP: embeds all test photos)', 'minutes': 0.59, 'peak_RAM_GB': 1.19, 'note': ''}
+
+Loading weights:   0%|          | 0/223 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 223/223 [00:00<00:00, 9414.21it/s]
+# exp3_instance
+
+> Queries = the owner's other photos of each test item (150); gallery = finder photos.
+> LightGlue re-ranks the top 10 by DINOv2; 6.44 s per query on this machine.
+> Use the inlier table to set retrieval.same_object_inliers in config.yaml.
+
+## Photo query -> finder photo (test split)
+
+|                                   |   R@1 |   R@5 |   MRR |   nDCG@5 |   look-alike R@1 |   look-alike MRR |   within-group R@1 |   queries |
+|:----------------------------------|------:|------:|------:|---------:|-----------------:|-----------------:|-------------------:|----------:|
+| CLIP image-image (retrieval only) | 0.387 | 0.820 | 0.558 |    0.611 |            0.317 |            0.503 |              0.725 |   150.000 |
+| + DINOv2                          | 0.327 | 0.713 | 0.504 |    0.528 |            0.225 |            0.415 |              0.558 |   150.000 |
+| + DINOv2 + LightGlue re-rank      | 0.847 | 0.973 | 0.902 |    0.918 |            0.808 |            0.877 |              0.917 |   150.000 |
+
+## LightGlue inlier counts (top candidates)
+
+|       |   same object |   different object |
+|:------|--------------:|-------------------:|
+| count |       147.000 |           1353.000 |
+| mean  |       127.170 |             48.749 |
+| std   |        64.889 |             25.772 |
+| min   |        36.000 |              1.000 |
+| 25%   |        79.000 |             31.000 |
+| 50%   |       106.000 |             44.000 |
+| 75%   |       168.000 |             62.000 |
+| max   |       379.000 |            180.000 |
+
+{'stage': 'exp3 DINOv2 + LightGlue', 'minutes': 16.13, 'peak_RAM_GB': 2.39, 'note': ''}
+# exp_dedup
+
+> Pair precision/recall: a pair of posts is a duplicate if both show the same item.
+
+## Duplicate finder posts (test items, 2 posts each)
+
+|                                  |   pair_precision |   pair_recall |   pair_F1 |   ARI |
+|:---------------------------------|-----------------:|--------------:|----------:|------:|
+| K-means++ (K by silhouette = 28) |            0.085 |         0.400 |     0.140 | 0.126 |
+| K-means++ (oracle K = 50)        |            0.094 |         0.260 |     0.138 | 0.125 |
+
+{'stage': 'dedup (K-means)', 'minutes': 0.48, 'peak_RAM_GB': 2.4, 'note': ''}
+# exp5_classifier
+
+> Features: frozen CLIP image embedding + DINOv2 descriptor. 'mean_tree_dist' = average edges between predicted and true category (lower = near-miss errors).
+> The hierarchy-aware model is saved and used by the app to label finder photos.
+
+## Category classifier (test photos)
+
+|                             |   accuracy |   top_level_acc |    hP |    hR |   hF1 |   mean_tree_dist |       n |
+|:----------------------------|-----------:|----------------:|------:|------:|------:|-----------------:|--------:|
+| Zero-shot CLIP (leaf names) |      0.285 |           0.600 | 0.443 | 0.443 | 0.443 |            2.230 | 200.000 |
+| Naive Bayes                 |      0.995 |           0.995 | 0.995 | 0.995 | 0.995 |            0.020 | 200.000 |
+| Decision tree               |      0.925 |           0.950 | 0.938 | 0.938 | 0.938 |            0.250 | 200.000 |
+| Flat MLP (cross-entropy)    |      0.995 |           0.995 | 0.995 | 0.995 | 0.995 |            0.020 | 200.000 |
+| Hierarchy-aware MLP         |      0.995 |           1.000 | 0.998 | 0.998 | 0.998 |            0.010 | 200.000 |
+
+{'stage': 'exp5 classifier (embeds all photos)', 'minutes': 1.38, 'peak_RAM_GB': 2.85, 'note': ''}
+# exp4_ranking
+
+> Ranker trained on the train split.
+> Owner location: from descriptions.csv if given, else simulated with noise 0.35.
+> Latency per query on CPU (encode + features + LambdaRank, 50 candidates): 0.056 s.
+
+## Ranking methods (test split)
+
+|                         |   R@1 |   R@5 |   MRR |   nDCG@5 |   n_queries |
+|:------------------------|------:|------:|------:|---------:|------------:|
+| Cosine only             | 0.360 | 0.627 | 0.495 |    0.501 |     150.000 |
+| Hand-set weights (DBMS) | 0.747 | 0.993 | 0.862 |    0.895 |     150.000 |
+| Logistic regression     | 0.747 | 1.000 | 0.866 |    0.901 |     150.000 |
+| LambdaRank              | 1.000 | 1.000 | 1.000 |    1.000 |     150.000 |
+
+## Feature ablation
+
+|                           |   R@1 |   R@5 |   MRR |   nDCG@5 |
+|:--------------------------|------:|------:|------:|---------:|
+| LambdaRank (all features) | 1.000 | 1.000 | 1.000 |    1.000 |
+| LambdaRank - location     | 0.893 | 1.000 | 0.939 |    0.954 |
+| LambdaRank - category     | 0.947 | 1.000 | 0.961 |    0.971 |
+| LambdaRank - time         | 0.853 | 0.987 | 0.911 |    0.929 |
+| LambdaRank - colour       | 0.973 | 1.000 | 0.987 |    0.990 |
+
+## LambdaRank feature importance (gain share)
+
+|                |   gain |
+|:---------------|-------:|
+| text_image_sim |  0.001 |
+| tis_gap        |  0.001 |
+| tis_rank       |  0.000 |
+| category_dist  |  0.648 |
+| location_dist  |  0.056 |
+| time_gap_h     |  0.293 |
+| colour_match   |  0.000 |
+
+{'stage': 'exp4 ranking (no captions)', 'minutes': 0.2, 'peak_RAM_GB': 2.85, 'note': ''}
+# exp6_verification
+
+> SIMULATED: no impostor_answers.csv. Owners = stored answer with small slips; impostors = answers of look-alike items, generic guesses, and 'stuffed' answers listing several guesses including the right one. Collect real answers before the viva.
+
+## Owner check at configured threshold
+
+|                            |   value |
+|:---------------------------|--------:|
+| threshold                  |   0.750 |
+| TAR (real owners accepted) |   0.973 |
+| FAR (impostors accepted)   |   0.000 |
+| n_owner                    |  75.000 |
+| n_impostor                 | 295.000 |
+
+## Threshold sweep
+
+|       |   TAR (real owners accepted) |   FAR (impostors accepted) |
+|------:|-----------------------------:|---------------------------:|
+| 0.500 |                        0.973 |                      0.024 |
+| 0.550 |                        0.973 |                      0.007 |
+| 0.600 |                        0.973 |                      0.000 |
+| 0.650 |                        0.973 |                      0.000 |
+| 0.700 |                        0.973 |                      0.000 |
+| 0.750 |                        0.973 |                      0.000 |
+| 0.800 |                        0.973 |                      0.000 |
+| 0.850 |                        0.973 |                      0.000 |
+| 0.900 |                        0.973 |                      0.000 |
+| 0.950 |                        0.973 |                      0.000 |
+
+{'stage': 'exp6 verification', 'minutes': 0.12, 'peak_RAM_GB': 2.85, 'note': ''}
+
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 398/398 [00:00<00:00, 16214.04it/s]
+[1mCLIPModel LOAD REPORT[0m from: openai/clip-vit-base-patch32
+Key                                  | Status     |  | 
+-------------------------------------+------------+--+-
+text_model.embeddings.position_ids   | UNEXPECTED |  | 
+vision_model.embeddings.position_ids | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+fine-tuning openai/clip-vit-base-patch32: 71 trainable tensors, hard negatives=True
+  epoch 0 (zero-shot) val {'R@1': 0.49333333333333335, 'R@5': 0.88, 'R@10': 0.96, 'MRR': 0.6385873015873017, 'nDCG@5': 0.687196269642025, 'n_queries': 75}
+  epoch 1 loss 2.2451 val {'R@1': 0.5466666666666666, 'R@5': 0.96, 'R@10': 1.0, 'MRR': 0.7113862433862433, 'nDCG@5': 0.7695504160533013, 'n_queries': 75}
+
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]
+Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.64it/s]
+Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.64it/s]
+  epoch 2 loss 1.9017 val {'R@1': 0.5333333333333333, 'R@5': 0.96, 'R@10': 1.0, 'MRR': 0.713126984126984, 'nDCG@5': 0.7710280829468805, 'n_queries': 75}
+
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]
+Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.37it/s]
+Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.37it/s]
+  epoch 3 loss 1.9445 val {'R@1': 0.6, 'R@5': 0.96, 'R@10': 1.0, 'MRR': 0.7497936507936508, 'nDCG@5': 0.7981999135783341, 'n_queries': 75}
+
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]
+Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.49it/s]
+Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.49it/s]
+  epoch 4 loss 1.8720 val {'R@1': 0.64, 'R@5': 0.96, 'R@10': 1.0, 'MRR': 0.772015873015873, 'nDCG@5': 0.8147084534830953, 'n_queries': 75}
+
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]
+Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.70it/s]
+Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.70it/s]
+  epoch 5 loss 1.5508 val {'R@1': 0.6666666666666666, 'R@5': 0.96, 'R@10': 1.0, 'MRR': 0.7864603174603174, 'nDCG@5': 0.8254746392802111, 'n_queries': 75}
+
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]
+Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.43it/s]
+Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.43it/s]
+  epoch 6 loss 1.4583 val {'R@1': 0.68, 'R@5': 0.9733333333333334, 'R@10': 1.0, 'MRR': 0.797126984126984, 'nDCG@5': 0.8385708718027978, 'n_queries': 75}
+
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]
+Writing model shards: 100%|██████████| 1/1 [00:01<00:00,  1.24s/it]
+Writing model shards: 100%|██████████| 1/1 [00:01<00:00,  1.24s/it]
+  epoch 7 loss 1.5078 val {'R@1': 0.68, 'R@5': 0.9866666666666667, 'R@10': 1.0, 'MRR': 0.8025714285714286, 'nDCG@5': 0.8472203693278305, 'n_queries': 75}
+
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]
+Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.56it/s]
+Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.56it/s]
+  epoch 8 loss 1.5061 val {'R@1': 0.6933333333333334, 'R@5': 0.9866666666666667, 'R@10': 1.0, 'MRR': 0.8095555555555556, 'nDCG@5': 0.8521413059468779, 'n_queries': 75}
+
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]
+Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.47it/s]
+Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.47it/s]
+  epoch 9 loss 1.6075 val {'R@1': 0.6933333333333334, 'R@5': 0.9866666666666667, 'R@10': 1.0, 'MRR': 0.8117777777777777, 'nDCG@5': 0.8538870359944972, 'n_queries': 75}
+
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]
+Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.52it/s]
+Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.52it/s]
+  epoch 10 loss 1.4680 val {'R@1': 0.7066666666666667, 'R@5': 0.9866666666666667, 'R@10': 1.0, 'MRR': 0.8202222222222222, 'nDCG@5': 0.8603166018504173, 'n_queries': 75}
+
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]
+Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.54it/s]
+Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.54it/s]
+{'stage': 'fine-tune CLIP, 10 epochs, hard negatives', 'minutes': 3.36, 'peak_RAM_GB': 3.69, 'note': ''}
+
+Loading weights:   0%|          | 0/408 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 408/408 [00:00<00:00, 8248.50it/s]
+fine-tuning google/siglip-base-patch16-224: 83 trainable tensors, hard negatives=True
+  epoch 0 (zero-shot) val {'R@1': 0.76, 'R@5': 0.9466666666666667, 'R@10': 0.9733333333333334, 'MRR': 0.8337676767676767, 'nDCG@5': 0.8574332007903888, 'n_queries': 75}
+  epoch 1 loss 4.4757 val {'R@1': 0.76, 'R@5': 0.9466666666666667, 'R@10': 0.9866666666666667, 'MRR': 0.8374668534080298, 'nDCG@5': 0.8597632475158595, 'n_queries': 75}
+
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]
+Writing model shards: 100%|██████████| 1/1 [00:01<00:00,  1.62s/it]
+Writing model shards: 100%|██████████| 1/1 [00:01<00:00,  1.62s/it]
+{'stage': 'fine-tune SigLIP, 1 epoch (x10 for a full run)', 'minutes': 1.65, 'peak_RAM_GB': 5.23, 'note': ''}
+
+Loading weights:   0%|          | 0/471 [00:00<?, ?it/s]
+Loading weights:   4%|▎         | 17/471 [00:00<00:03, 141.49it/s]
+Loading weights:  28%|██▊       | 131/471 [00:00<00:00, 674.75it/s]
+Loading weights:  74%|███████▎  | 347/471 [00:00<00:00, 1313.97it/s]
+Loading weights: 100%|██████████| 471/471 [00:00<00:00, 1228.53it/s]
+{'stage': 'VLM caption x5 (per finder photo, cached once)', 'minutes': 0.28, 'peak_RAM_GB': 4.03, 'note': ''}
+# Feasibility benchmark
+
+Machine: 10 cores / 12 threads, 15.5 GB RAM, CPU only.
+Dataset: 150 items, 600 photos, 450 descriptions; split {'train': 75, 'val': 25, 'test': 50}.
+
+| stage | minutes | peak RAM (GB) |
+|---|---:|---:|
+| exp1 retrieval (MiniLM, CLIP, SigLIP: embeds all test photos) | 0.59 | 1.19 |
+| exp3 DINOv2 + LightGlue | 16.13 | 2.39 |
+| dedup (K-means) | 0.48 | 2.4 |
+| exp5 classifier (embeds all photos) | 1.38 | 2.85 |
+| exp4 ranking (no captions) | 0.2 | 2.85 |
+| exp6 verification | 0.12 | 2.85 |
+| fine-tune CLIP, 10 epochs, hard negatives | 3.36 | 3.69 |
+| fine-tune SigLIP, 1 epoch (x10 for a full run) | 1.65 | 5.23 |
+| VLM caption x5 (per finder photo, cached once) | 0.28 | 4.03 |

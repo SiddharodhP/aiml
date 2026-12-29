@@ -1,0 +1,30 @@
+﻿# Python 3.10+  (tested with 3.13, CPU-only torch 2.11)
+torch>=2.2
+torchvision           # required by transformers image processors
+transformers>=4.45
+sentence-transformers>=3.0
+huggingface_hub
+numpy
+pillow
+scikit-learn
+lightgbm
+opencv-python
+kornia>=0.7.3          # DISK + LightGlue
+onnxruntime            # object cut-out before the fine-detail check
+pandas
+tabulate
+pyyaml
+rapidfuzz
+fastapi
+uvicorn
+python-multipart
+streamlit
+requests
+matplotlib
+# PostgreSQL + pgvector store (optional)
+psycopg[binary]
+pgvector
+# Phone/laptop screen blurring (optional, AGPL licence)
+# ultralytics
+sentencepiece         # SigLIP tokenizer
+protobuf

@@ -1,0 +1,100 @@
+src,extra,category,group,title,hidden_question,hidden_answer,desc1,desc2
+backpack_02,,Backpacks,,blue hiking backpack,What colour are the tags hanging from the top?,white and red,blue trekking rucksack with black straps and a padded waist belt,lost my big blue hiking bag with lots of black straps and buckles
+backpack_03,backpack_05,Backpacks,,grey anti-theft backpack,What colour is the clip on the top handle?,yellow,grey anti theft backpack with a speckled fabric look and no visible zips,grey laptop backpack with a black handle on top and a bottle pocket on the side
+backpack_10,,Backpacks,,red and grey backpack,What colour are the zip pullers?,white,red backpack with dark grey side panels and a padded front pocket,red and grey school bag with two zips
+backpack_11,,Backpacks,,blue sling bag,What colour is the shoulder strap?,grey,bright blue sling bag with one grey strap that goes across the body,blue one shoulder cross body backpack with a silver zip
+black_backpack_01,,Backpacks,dark_backpack,black slim backpack,What brand logo is on the front?,Arcteryx,black Arcteryx daypack with a criss-cross bungee cord on the front,plain black slim backpack with cord lacing on the front
+black_backpack_02,,Backpacks,dark_backpack,dark blue backpack,What brand is the front label?,Eastpak,dark navy Eastpak backpack with a tan bottom and a front pocket,dark blue school bag with a beige patch on the front and a beige base
+black_backpack_03,,Backpacks,dark_backpack,grey and brown backpack,What brand name is on the bottom part?,Quechua,dark grey hiking backpack with a brown bottom section and orange zip pulls,grey and brown bag with a tan diamond patch on the front
+black_backpack_04,,Backpacks,dark_backpack,dark grey backpack,What colour is the padding on the back?,orange with dots,dark grey backpack whose back panel and straps are orange with small dots,black grey bag with tan coloured padded straps and orange buckles
+black_backpack_07,black_backpack_09;black_backpack_11;black_backpack_08,Backpacks,dark_backpack,black buckled backpack,What brand name is printed on the front pocket?,YOUMIAN,black waterproof backpack with many buckles and a carabiner hooked on the strap,black matte backpack with a YOUMIAN logo and black clips
+black_bottle_01,,Water bottles,,clear plastic bottle,What colour is the flip cap on the lid?,blue,transparent plastic water bottle with a black lid and blue cap,clear tritan bottle with a dark screw lid
+water_bottle_00,,Water bottles,,black steel bottle,What colour is the lid?,silver steel,matte black insulated steel bottle with a silver metal cap,small black flask bottle with a metal lid
+water_bottle_01,,Water bottles,,black sports bottle,What word is on the round sticker?,NIKSUN,black metal sports bottle with a loop cap and a round yellow sticker,black aluminium bottle with a yellow logo on it
+water_bottle_02,,Water bottles,,blue steel bottle,What colour is the lid?,grey,tall blue steel water bottle with a grey lid that has a handle,blue vacuum flask bottle
+water_bottle_06,water_bottle_07;water_bottle_08;water_bottle_09;water_bottle_10,Flasks,,old cloth-covered canteen,What is the cover made of?,corduroy cloth,old flat army canteen with a brown corduroy cloth cover and a metal spout,vintage round water flask covered in tan ribbed fabric
+calculator_00,,Calculators,scientific_calculator,grey scientific calculator,What brand is the calculator?,Sharp,grey Sharp scientific calculator with a solar panel and DAL written on top,grey scientific calculator with a two line display and a yellow 2ndF key
+calculator_01,calculator_04;calculator_05,Calculators,scientific_calculator,black calculator with orange sides,What colour is the ON key?,red,black scientific calculator with orange rubber sides and a slide-on black cover,cheap black calculator with orange edges and a red ON button
+calculator_02,,Calculators,scientific_calculator,dark blue scientific calculator,What brand is the calculator?,Casio,dark navy Casio fx scientific calculator with a round silver replay button,casio scientific calculator dark blue with natural display
+calculator_11,,Calculators,scientific_calculator,silver vintage calculator,What model name is written on top?,fx-100,old silver Casio college calculator with black keys and an orange AC button,vintage casio scientific calculator with a silver body
+cap_01,,Caps,,plaid cap,What flag is embroidered on the side?,American flag,plaid blue and red cap with a navy brim and Polo Sport writing,checked tartan baseball cap with a dark blue peak
+cap_06,,Caps,,light blue cap,Is there any logo on it?,no logo,plain light blue baseball cap with no logo,sky blue cotton cap
+cap_11,,Caps,,white logo cap,What logo is on the front?,LibreOffice,white cap with a green LibreOffice logo,white baseball cap with a software logo and an ODF badge
+cap_02,,Caps,dark_cap,plain grey cap,Is there any logo on it?,no logo,plain dark grey navy baseball cap with no print,slate grey cap with a curved brim and small eyelets
+cap_03,,Caps,dark_cap,black cap with orange letters,What word is written on the side?,paracord,black cap with big orange letters RD on the front and orange under the brim,black baseball cap with orange embroidery
+cap_05,,Caps,dark_cap,black slogan cap,What slogan is written on it?,Know the Unknown,black cap with a red question mark and a white figure logo,black cap with a slogan written in white and red
+cap_09,cap_10,Caps,dark_cap,yellow and black cap,What is stuck on the brim?,white paper label,yellow cap with a black brim and Chinese characters with a round black logo,yellow and black cap with a white sticker on the peak
+charger_00,,Chargers & cables,,black adapter with cable,What kind of plug is at the end of the cable?,round barrel pin,small black square power adapter with a long thin black cable,black wall charger with an attached wire and round pin
+charger_02,,Chargers & cables,,black UK plug adapter,What word is written in capital letters on it?,CAUTION,black UK three pin adapter with a coiled cable,black british 3 pin plug charger
+charger_01,,Chargers & cables,white_charger,white Apple adapter,What brand is the charger?,Apple,white Apple iPad charger with two round pins,white square usb power adapter with a european plug
+charger_03,,Chargers & cables,white_charger,white square USB charger,Are there any marks on it?,small scratches,white square usb charger with european pins and one usb port,white apple style adapter that is slightly scratched
+charger_04,,Chargers & cables,white_charger,white USB adapter,What is printed on the side?,10W USB Power Adapter,white usb adapter with grey printed text and symbols on the side,white charger block with CE marks and two pins
+charger_05,,Chargers & cables,white_charger,small white cube charger,What type of pins does it have?,flat US pins,tiny white usb cube charger with two flat pins,small white iphone charger cube
+charger_06,,Chargers & cables,white_charger,white cube charger,What colour is the face around the USB port?,light grey,small white cube charger with US flat pins and a grey port face,white 5W phone charger
+charger_07,,Chargers & cables,white_charger,white Xiaomi charger,What logo is on it?,mi,white Xiaomi phone charger with a mi logo and EU pins,white rectangular fast charger
+earbuds_00,,Earphones & headphones,white_earbud_case,white earbuds case,What brand is on the label?,Maginon,white rounded earbuds case with a sticker label on the back,white wireless earphones case with an oval shape
+earbuds_03,,Earphones & headphones,white_earbud_case,white AirPods case,What brand are the earbuds?,Apple AirPods,white AirPods in an open charging case,apple earbuds white case
+earbuds_04,,Earphones & headphones,white_earbud_case,white case with strap,What colour is the strap?,grey,white earbuds case with a grey wrist strap attached,white airpods pro style case on a lanyard
+earbuds_02,,Earphones & headphones,,navy earbuds,What colour are the ear tips?,black,dark navy blue shiny wireless earbuds with a matching case,blue metallic earbuds
+earbuds_05,,Earphones & headphones,,black earbuds case,What brand is written on the case?,Technics,black pill shaped earbuds case with silver Technics text,black earphone case
+headphones_11,,Earphones & headphones,,blue earbuds case,What brand is on the case?,JBL,blue JBL earbuds case with a silver strip and black and blue buds,royal blue wireless earbuds charging case
+headphones_01,,Earphones & headphones,,cream retro headphones,What colour is the cable?,white,retro over-ear headphones with cream cups black pads and metal sliders,beige and black headphones with a white wire
+headphones_03,,Earphones & headphones,,purple headphones,What logo is on the ear cup?,skull,purple on-ear headphones with a purple cable,dark purple wired headphones with a skull logo
+headphones_05,,Earphones & headphones,,blue kids headphones,What is on the ear cups?,paintings,light blue kids headphones with painted pictures on the ear cups and a taped headband,sky blue headphones and one cup has the Starry Night painting
+headphones_06,,Earphones & headphones,,white foldable headphones,What colour are the ear pads?,grey,white foldable headphones with grey cushions,white wireless on-ear headphones
+headphones_00,,Earphones & headphones,black_headphones,black Bose headphones,What brand are they?,Bose,black Bose noise cancelling headphones with a zip case,black over ear headphones with grey Bose writing and a black hard case
+headphones_04,,Earphones & headphones,black_headphones,black open-back headphones,What is on the outside of the cups?,mesh grille,black open back gaming headphones with a mesh grille on the cups,big black headphones with holes on the outside
+headphones_08,,Earphones & headphones,black_headphones,black studio headphones,What is the headband made of?,leather,black over-ear headphones with a leather headband,black studio headphones
+headphones_09,,Earphones & headphones,black_headphones,black headphones braided cable,What kind of cable does it have?,braided,black headphones with a braided grey cable,black wired headphones with a fabric cable
+headphones_10,,Earphones & headphones,black_headphones,black on-ear headphones,What shape are the ear cups?,round,black on-ear headphones with small round cups,simple black folding headphones
+keys_00,,Keys & keychains,,acrylic keychain,What is written on the tag?,Encryption is key,clear acrylic keychain with an orange card inside,keyring with an orange tag with a lock picture
+keys_01,,Keys & keychains,,leather car key fob,What car logo is on it?,Alfa Romeo,black leather car key fob with a round blue Alfa Romeo badge,leather keychain with a car logo
+keys_02,,Keys & keychains,,wooden sandal keychain,What shape is the keychain?,flip flop sandal,small wooden flip flop keychain with a straw strap,keyring shaped like a slipper
+keys_04,,Keys & keychains,,Hogwarts crest keychain,Which crest is on it?,Hogwarts,metal Harry Potter Hogwarts crest keychain with coloured enamel,keyring with a four house shield
+keys_05,,Keys & keychains,,brass god medallion keychain,Which god is on the medallion?,Ganesha,round brass keychain with a gold Ganesh idol and one silver key,golden god medallion keyring with a black ring
+keys_07,,Keys & keychains,,round souvenir keychain,Which museum is it from?,Sherlock Holmes Museum,small round silver and blue souvenir keychain from London,round coin keyring with a blue rim
+keys_09,,Keys & keychains,,green Hawaii keychain,What word is on it?,HAWAII,rectangular green keychain with a big H and Hawaii,dark green university keychain
+keys_10,,Keys & keychains,,black oval keychain,Which tour is it from?,reputation stadium tour,oval black Taylor Swift reputation keychain,black and silver singer keyring
+keys_11,,Keys & keychains,,keys with red cloud charm,What is the red shape?,cloud,bunch of keys with a red cloud Naruto keychain and a kunai charm,keys with an anime keychain
+pencil_case_01,,Pouches & pencil cases,,patterned pouch,What colour is the zip?,black,black and white patterned zip pouch,small pencil pouch with a diamond pattern
+pencil_case_02,,Pouches & pencil cases,,orange mesh pencil case,What is the front pocket made of?,mesh,large orange and black pencil case with a mesh front pocket,orange grey double zip pencil box
+pencil_case_03,,Pouches & pencil cases,,dotted felt pencil case,What colour is the zip?,black,grey felt triangle pencil case with colourful polka dots,dotted grey pencil pouch
+pencil_case_05,,Pouches & pencil cases,,clear plastic pouch,What colour is the zip?,blue,transparent plastic zip pouch with a blue zip,clear exam pouch
+pencil_case_06,,Pouches & pencil cases,,green fish pouch,What animal is stitched on it?,fish,green cloth pouch with a red embroidered fish,teal pencil bag with a hand stitched fish
+pencil_case_09,,Pouches & pencil cases,,navy STAR pencil case,What word is printed on it?,STAR,navy and red pencil case with STAR printed in big letters and stripes,blue and red pouch
+pencil_case_10,,Pouches & pencil cases,,beige anime pencil case,What emblem is on it?,Survey Corps wings,beige pencil pouch with Survey Corps text and a wings logo,khaki anime pencil case
+power_bank_04,,Others,canon_battery,Canon battery with gold sticker,What colour is the small sticker?,gold,black Canon camera battery with a small gold hologram sticker,black canon battery pack
+power_bank_05,power_bank_09,Others,canon_battery,Canon LP-E17 battery,What model number is printed on it?,LP-E17,black Canon LP-E17 camera battery 1040mAh,small black canon camera battery
+power_bank_10,,Others,canon_battery,plain Canon battery,What is written on the front?,only Canon,black rounded Canon battery with only Canon written on it,dark grey Canon spare battery
+power_bank_11,,Others,canon_battery,Canon LP-E8 battery,What model number is printed on it?,LP-E8,Canon LP-E8 battery with a white warning label,camera battery with a white sticker
+smartphone_07,,Phones,,old Nokia phone,What brand is the phone?,Nokia,old dark blue Nokia keypad phone with silver keys,nokia button phone
+smartphone_08,smartphone_10,Phones,,phone in flip case,What kind of case is it in?,black flip wallet case,black android phone in a black leather flip wallet cover with card slots,smartphone with a book style black case
+smartphone_11,,Phones,,black Blackview phone,What brand is the phone?,Blackview,black Blackview android phone with a ridged back and dual camera,black rugged looking phone
+spectacles_08,,Spectacles,thin_metal_glasses,round gold glasses,What colour are the temple arms?,brown,thin gold round metal glasses with dark brown temple arms,round wire spectacles
+spectacles_09,,Spectacles,thin_metal_glasses,antique pince-nez,What type of glasses are they?,pince-nez without arms,old round glasses without arms that clip on the nose,antique pince nez spectacles
+spectacles_10,,Spectacles,thin_metal_glasses,oval gold glasses,What colour are the ear pieces?,tortoise brown,small oval gold metal glasses with tortoise shell ear pieces,gold oval spectacles
+umbrella_01,,Umbrellas,,pink umbrella,What hangs from the handle?,bead chain,small pink umbrella with tiny dots and an orange edge and a bead chain,pink folding umbrella
+umbrella_02,,Umbrellas,,blue umbrella,What shape is the handle?,round black knob,blue umbrella with a black round handle,royal blue folding umbrella
+usb_drive_01,,USB drives,usb_drive,white Kingston pen drive,What is the capacity?,32GB,white Kingston DataTraveler pen drive with a red loop,white and red usb stick
+usb_drive_03,,USB drives,usb_drive,slim metal USB drive,What is it attached to?,ball chain,slim silver metal usb drive on a ball chain,flat metal pendrive
+usb_drive_04,,USB drives,usb_drive,silver SanDisk USB-C drive,What connector does it have?,USB-C,silver SanDisk dual drive with a USB C connector,small metal sandisk pendrive
+usb_drive_05,,USB drives,usb_drive,black SanDisk Cruzer,What is the capacity?,4GB,black SanDisk Cruzer sliding pen drive,black usb stick with a white slider
+usb_drive_06,usb_drive_11,USB drives,usb_drive,bare USB board with chip,What brand is the memory chip?,Dynet,usb drive without casing showing a green circuit board with a black chip,broken pendrive that is just the board
+usb_drive_08,usb_drive_09,USB drives,usb_drive,bare USB board,What is on the board?,empty pads no chip,green usb circuit board with a metal plug and empty pads and no case,naked usb board
+usb_drive_07,usb_drive_10,USB drives,usb_drive,tiny nano USB drive,How big is it?,tiny nano size,tiny nano usb drive that is just the metal connector,very small usb plug drive
+wallet_00,wallet_01,Wallets,black_wallet,black textured wallet,Which card is inside?,driving licence,black textured leather bifold wallet with a brown inside and a driving licence in it,black pebbled leather wallet
+wallet_02,,Wallets,black_wallet,black and brown wallet,What colour is the corner panel?,brown,black leather wallet with a brown L shaped strip on the edge,black and brown vertical wallet
+wallet_05,,Wallets,black_wallet,dark wallet with striped tab,What is on the small tab?,red and green stripe,dark leather wallet with a little red and green striped tab,black bifold wallet with a button
+wallet_06,,Wallets,black_wallet,plain dark wallet,Is there any logo?,no logo,plain dark brown leather bifold wallet with no logo,simple black wallet
+wallet_07,,Wallets,black_wallet,black and blue wallet,What colour is the stripe?,blue,black wallet with a blue band along one side and a metal badge,black and blue leather wallet
+wallet_08,,Wallets,black_wallet,open black wallet,What is the coin pocket like?,flap with button,black leather wallet with a coin pocket flap,black wallet with many card slots
+wallet_04,,Wallets,,snakeskin wallet,What pattern is it?,snake skin,python snake skin pattern wallet in white and grey,snakeskin bifold wallet
+watch_00,,Watches,analog_watch,gold automatic watch,What is special about the back?,transparent back,gold automatic watch with a brown leather strap and a see through back,gold mens watch with a leather band
+watch_01,,Watches,analog_watch,steel black dial watch,What brand is the watch?,Montinari,silver steel watch with a black dial and roman numerals,steel chain watch with a black face
+watch_02,,Watches,analog_watch,two-tone Fossil watch,What brand is the watch?,Fossil,two tone gold and silver Fossil chronograph with a white dial,gold and silver steel watch
+watch_04,,Watches,analog_watch,red strap watch,What brand is the watch?,Junghans,white dial watch with a gold rim and a red leather strap,radio controlled watch with a red band
+watch_07,watch_10,Watches,analog_watch,two-tone bracelet watch,What colour are the hands?,gold,two tone silver and gold bracelet watch with a sunburst grey dial,ladies steel and gold watch
+watch_11,,Watches,analog_watch,white dial leather watch,What colour is the stitching on the strap?,white,silver watch with a white multi dial face and a black leather strap,steel watch with a white dial and black strap
+watch_05,,Watches,,gold coin watch,What is on the dial?,eagle coin,gold coin watch with an eagle on the face and a dark blue leather strap,watch made from a gold coin
+watch_06,,Watches,,black digital watch,What model is it?,F-91W,black Casio digital watch F-91W,classic black casio digital watch with a resin strap
+watch_09,,Watches,,black sports watch,What brand is the watch?,Junghans,big silver and black sports watch with a black dial and rubber strap,chunky black dial watch

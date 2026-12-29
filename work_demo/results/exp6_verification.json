@@ -1,0 +1,81 @@
+{
+ "at_threshold": {
+  "threshold": 0.75,
+  "TAR (real owners accepted)": 0.9285714285714286,
+  "FAR (impostors accepted)": 0.0,
+  "n_owner": 14,
+  "n_impostor": 58
+ },
+ "sweep": {
+  "0.50": {
+   "threshold": 0.5,
+   "TAR (real owners accepted)": 1.0,
+   "FAR (impostors accepted)": 0.05172413793103448,
+   "n_owner": 14,
+   "n_impostor": 58
+  },
+  "0.55": {
+   "threshold": 0.55,
+   "TAR (real owners accepted)": 0.9285714285714286,
+   "FAR (impostors accepted)": 0.0,
+   "n_owner": 14,
+   "n_impostor": 58
+  },
+  "0.60": {
+   "threshold": 0.6000000000000001,
+   "TAR (real owners accepted)": 0.9285714285714286,
+   "FAR (impostors accepted)": 0.0,
+   "n_owner": 14,
+   "n_impostor": 58
+  },
+  "0.65": {
+   "threshold": 0.6500000000000001,
+   "TAR (real owners accepted)": 0.9285714285714286,
+   "FAR (impostors accepted)": 0.0,
+   "n_owner": 14,
+   "n_impostor": 58
+  },
+  "0.70": {
+   "threshold": 0.7000000000000002,
+   "TAR (real owners accepted)": 0.9285714285714286,
+   "FAR (impostors accepted)": 0.0,
+   "n_owner": 14,
+   "n_impostor": 58
+  },
+  "0.75": {
+   "threshold": 0.7500000000000002,
+   "TAR (real owners accepted)": 0.9285714285714286,
+   "FAR (impostors accepted)": 0.0,
+   "n_owner": 14,
+   "n_impostor": 58
+  },
+  "0.80": {
+   "threshold": 0.8000000000000003,
+   "TAR (real owners accepted)": 0.9285714285714286,
+   "FAR (impostors accepted)": 0.0,
+   "n_owner": 14,
+   "n_impostor": 58
+  },
+  "0.85": {
+   "threshold": 0.8500000000000003,
+   "TAR (real owners accepted)": 0.9285714285714286,
+   "FAR (impostors accepted)": 0.0,
+   "n_owner": 14,
+   "n_impostor": 58
+  },
+  "0.90": {
+   "threshold": 0.9000000000000004,
+   "TAR (real owners accepted)": 0.9285714285714286,
+   "FAR (impostors accepted)": 0.0,
+   "n_owner": 14,
+   "n_impostor": 58
+  },
+  "0.95": {
+   "threshold": 0.9500000000000004,
+   "TAR (real owners accepted)": 0.9285714285714286,
+   "FAR (impostors accepted)": 0.0,
+   "n_owner": 14,
+   "n_impostor": 58
+  }
+ }
+}

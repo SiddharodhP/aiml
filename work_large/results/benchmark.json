@@ -1,0 +1,56 @@
+[
+ {
+  "stage": "exp1 retrieval (MiniLM, CLIP, SigLIP: embeds all test photos)",
+  "minutes": 0.59,
+  "peak_RAM_GB": 1.19,
+  "note": ""
+ },
+ {
+  "stage": "exp3 DINOv2 + LightGlue",
+  "minutes": 16.13,
+  "peak_RAM_GB": 2.39,
+  "note": ""
+ },
+ {
+  "stage": "dedup (K-means)",
+  "minutes": 0.48,
+  "peak_RAM_GB": 2.4,
+  "note": ""
+ },
+ {
+  "stage": "exp5 classifier (embeds all photos)",
+  "minutes": 1.38,
+  "peak_RAM_GB": 2.85,
+  "note": ""
+ },
+ {
+  "stage": "exp4 ranking (no captions)",
+  "minutes": 0.2,
+  "peak_RAM_GB": 2.85,
+  "note": ""
+ },
+ {
+  "stage": "exp6 verification",
+  "minutes": 0.12,
+  "peak_RAM_GB": 2.85,
+  "note": ""
+ },
+ {
+  "stage": "fine-tune CLIP, 10 epochs, hard negatives",
+  "minutes": 3.36,
+  "peak_RAM_GB": 3.69,
+  "note": ""
+ },
+ {
+  "stage": "fine-tune SigLIP, 1 epoch (x10 for a full run)",
+  "minutes": 1.65,
+  "peak_RAM_GB": 5.23,
+  "note": ""
+ },
+ {
+  "stage": "VLM caption x5 (per finder photo, cached once)",
+  "minutes": 0.28,
+  "peak_RAM_GB": 4.03,
+  "note": ""
+ }
+]

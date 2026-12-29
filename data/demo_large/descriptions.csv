@@ -1,0 +1,451 @@
+item_id,author,description
+I001,A,black bottle with a white sticker that says PORO
+I001,B,"I lost my bottle, it is black and has a PORO label on it, near the library"
+I001,C,black coloured bottle with small scratch and a sticker
+I002,A,black bottle with a white sticker that says ECHO
+I002,B,"I lost my bottle, it is black and has a ECHO label on it, near the cse block"
+I002,C,black coloured bottle with small scratch and a sticker
+I003,A,black bottle with a white sticker that says POZUVE
+I003,B,"I lost my bottle, it is black and has a POZUVE label on it, near the hostel"
+I003,C,black coloured bottle with small scratch and a sticker
+I004,A,black bottle with a white sticker that says KANIVE
+I004,B,"I lost my bottle, it is black and has a KANIVE label on it, near the library"
+I004,C,black coloured bottle with small scratch and a sticker
+I005,A,black bottle with a white sticker that says PANDA
+I005,B,"I lost my bottle, it is black and has a PANDA label on it, near the hostel"
+I005,C,black coloured bottle with small scratch and a sticker
+I006,A,black bottle with a white sticker that says POLO
+I006,B,"I lost my bottle, it is black and has a POLO label on it, near the cse block"
+I006,C,black coloured bottle with small scratch and a sticker
+I007,A,white charger with a white sticker that says FEZUVE
+I007,B,"I lost my charger, it is white and has a FEZUVE label on it, near the hostel"
+I007,C,white coloured charger with small scratch and a sticker
+I008,A,white charger with a white sticker that says VIBE
+I008,B,"I lost my charger, it is white and has a VIBE label on it, near the hostel"
+I008,C,white coloured charger with small scratch and a sticker
+I009,A,white charger with a white sticker that says VENISA
+I009,B,"I lost my charger, it is white and has a VENISA label on it, near the library"
+I009,C,white coloured charger with small scratch and a sticker
+I010,A,white charger with a white sticker that says SALOLO
+I010,B,"I lost my charger, it is white and has a SALOLO label on it, near the cse block"
+I010,C,white coloured charger with small scratch and a sticker
+I011,A,white charger with a white sticker that says SAKALO
+I011,B,"I lost my charger, it is white and has a SAKALO label on it, near the sports complex"
+I011,C,white coloured charger with small scratch and a sticker
+I012,A,white earphone case with a white sticker that says LOKA
+I012,B,"I lost my earphone case, it is white and has a LOKA label on it, near the canteen"
+I012,C,white coloured earphone case with small scratch and a sticker
+I013,A,white earphone case with a white sticker that says ROVEVE
+I013,B,"I lost my earphone case, it is white and has a ROVEVE label on it, near the library"
+I013,C,white coloured earphone case with small scratch and a sticker
+I014,A,white earphone case with a white sticker that says MIVEMI
+I014,B,"I lost my earphone case, it is white and has a MIVEMI label on it, near the canteen"
+I014,C,white coloured earphone case with small scratch and a sticker
+I015,A,white earphone case with a white sticker that says FEPO
+I015,B,"I lost my earphone case, it is white and has a FEPO label on it, near the cse block"
+I015,C,white coloured earphone case with small scratch and a sticker
+I016,A,white earphone case with a white sticker that says POZUMI
+I016,B,"I lost my earphone case, it is white and has a POZUMI label on it, near the canteen"
+I016,C,white coloured earphone case with small scratch and a sticker
+I017,A,blue backpack with a white sticker that says ZULO
+I017,B,"I lost my backpack, it is blue and has a ZULO label on it, near the library"
+I017,C,blue coloured backpack with small scratch and a sticker
+I018,A,blue backpack with a white sticker that says NIDI
+I018,B,"I lost my backpack, it is blue and has a NIDI label on it, near the library"
+I018,C,blue coloured backpack with small scratch and a sticker
+I019,A,blue backpack with a white sticker that says MIRO
+I019,B,"I lost my backpack, it is blue and has a MIRO label on it, near the hostel"
+I019,C,blue coloured backpack with small scratch and a sticker
+I020,A,blue backpack with a white sticker that says POVE
+I020,B,"I lost my backpack, it is blue and has a POVE label on it, near the canteen"
+I020,C,blue coloured backpack with small scratch and a sticker
+I021,A,white ID card with a white sticker that says PIXEL
+I021,B,"I lost my ID card, it is white and has a PIXEL label on it, near the library"
+I021,C,white coloured ID card with small scratch and a sticker
+I022,A,white ID card with a white sticker that says ZUNILO
+I022,B,"I lost my ID card, it is white and has a ZUNILO label on it, near the canteen"
+I022,C,white coloured ID card with small scratch and a sticker
+I023,A,red umbrella with a white sticker that says JAZZ
+I023,B,"I lost my umbrella, it is red and has a JAZZ label on it, near the canteen"
+I023,C,red coloured umbrella with small scratch and a sticker
+I024,A,red umbrella with a white sticker that says MIT
+I024,B,"I lost my umbrella, it is red and has a MIT label on it, near the cse block"
+I024,C,red coloured umbrella with small scratch and a sticker
+I025,A,grey calculator with a white sticker that says ROCK
+I025,B,"I lost my calculator, it is grey and has a ROCK label on it, near the library"
+I025,C,grey coloured calculator with small scratch and a sticker
+I026,A,grey calculator with a white sticker that says ROZU
+I026,B,"I lost my calculator, it is grey and has a ROZU label on it, near the hostel"
+I026,C,grey coloured calculator with small scratch and a sticker
+I027,A,green bottle with a white sticker that says NIMIDI
+I027,B,"I lost my bottle, it is green and has a NIMIDI label on it, near the main block"
+I027,C,green coloured bottle with small scratch and a sticker
+I028,A,green bottle with a white sticker that says KANI
+I028,B,"I lost my bottle, it is green and has a KANI label on it, near the sports complex"
+I028,C,green coloured bottle with small scratch and a sticker
+I029,A,yellow cap with a white sticker that says CEDAR
+I029,B,"I lost my cap, it is yellow and has a CEDAR label on it, near the sports complex"
+I029,C,yellow coloured cap with small scratch and a sticker
+I030,A,pink wallet with a white sticker that says NIZU
+I030,B,"I lost my wallet, it is pink and has a NIZU label on it, near the cse block"
+I030,C,pink coloured wallet with small scratch and a sticker
+I031,A,black bottle with a white sticker that says TAFEZU
+I031,B,"I lost my bottle, it is black and has a TAFEZU label on it, near the sports complex"
+I031,C,black coloured bottle with small scratch and a sticker
+I032,A,black bottle with a white sticker that says LOPO
+I032,B,"I lost my bottle, it is black and has a LOPO label on it, near the library"
+I032,C,black coloured bottle with small scratch and a sticker
+I033,A,black bottle with a white sticker that says TANI
+I033,B,"I lost my bottle, it is black and has a TANI label on it, near the canteen"
+I033,C,black coloured bottle with small scratch and a sticker
+I034,A,black bottle with a white sticker that says KIWI
+I034,B,"I lost my bottle, it is black and has a KIWI label on it, near the library"
+I034,C,black coloured bottle with small scratch and a sticker
+I035,A,black bottle with a white sticker that says NINITA
+I035,B,"I lost my bottle, it is black and has a NINITA label on it, near the main block"
+I035,C,black coloured bottle with small scratch and a sticker
+I036,A,black bottle with a white sticker that says FEMI
+I036,B,"I lost my bottle, it is black and has a FEMI label on it, near the sports complex"
+I036,C,black coloured bottle with small scratch and a sticker
+I037,A,white charger with a white sticker that says LONI
+I037,B,"I lost my charger, it is white and has a LONI label on it, near the main block"
+I037,C,white coloured charger with small scratch and a sticker
+I038,A,white charger with a white sticker that says VEFEVE
+I038,B,"I lost my charger, it is white and has a VEFEVE label on it, near the cse block"
+I038,C,white coloured charger with small scratch and a sticker
+I039,A,white charger with a white sticker that says FEVE
+I039,B,"I lost my charger, it is white and has a FEVE label on it, near the main block"
+I039,C,white coloured charger with small scratch and a sticker
+I040,A,white charger with a white sticker that says KAROTA
+I040,B,"I lost my charger, it is white and has a KAROTA label on it, near the main block"
+I040,C,white coloured charger with small scratch and a sticker
+I041,A,white charger with a white sticker that says MITAMI
+I041,B,"I lost my charger, it is white and has a MITAMI label on it, near the library"
+I041,C,white coloured charger with small scratch and a sticker
+I042,A,white earphone case with a white sticker that says SANI
+I042,B,"I lost my earphone case, it is white and has a SANI label on it, near the hostel"
+I042,C,white coloured earphone case with small scratch and a sticker
+I043,A,white earphone case with a white sticker that says VEFENI
+I043,B,"I lost my earphone case, it is white and has a VEFENI label on it, near the canteen"
+I043,C,white coloured earphone case with small scratch and a sticker
+I044,A,white earphone case with a white sticker that says ROTA
+I044,B,"I lost my earphone case, it is white and has a ROTA label on it, near the main block"
+I044,C,white coloured earphone case with small scratch and a sticker
+I045,A,white earphone case with a white sticker that says KAROKA
+I045,B,"I lost my earphone case, it is white and has a KAROKA label on it, near the hostel"
+I045,C,white coloured earphone case with small scratch and a sticker
+I046,A,white earphone case with a white sticker that says MIFE
+I046,B,"I lost my earphone case, it is white and has a MIFE label on it, near the library"
+I046,C,white coloured earphone case with small scratch and a sticker
+I047,A,blue backpack with a white sticker that says SOLAR
+I047,B,"I lost my backpack, it is blue and has a SOLAR label on it, near the library"
+I047,C,blue coloured backpack with small scratch and a sticker
+I048,A,blue backpack with a white sticker that says CHESS
+I048,B,"I lost my backpack, it is blue and has a CHESS label on it, near the cse block"
+I048,C,blue coloured backpack with small scratch and a sticker
+I049,A,blue backpack with a white sticker that says VELO
+I049,B,"I lost my backpack, it is blue and has a VELO label on it, near the hostel"
+I049,C,blue coloured backpack with small scratch and a sticker
+I050,A,blue backpack with a white sticker that says MAPLE
+I050,B,"I lost my backpack, it is blue and has a MAPLE label on it, near the cse block"
+I050,C,blue coloured backpack with small scratch and a sticker
+I051,A,white ID card with a white sticker that says FETA
+I051,B,"I lost my ID card, it is white and has a FETA label on it, near the sports complex"
+I051,C,white coloured ID card with small scratch and a sticker
+I052,A,white ID card with a white sticker that says POKALO
+I052,B,"I lost my ID card, it is white and has a POKALO label on it, near the cse block"
+I052,C,white coloured ID card with small scratch and a sticker
+I053,A,red umbrella with a white sticker that says DITA
+I053,B,"I lost my umbrella, it is red and has a DITA label on it, near the cse block"
+I053,C,red coloured umbrella with small scratch and a sticker
+I054,A,red umbrella with a white sticker that says RAVEN
+I054,B,"I lost my umbrella, it is red and has a RAVEN label on it, near the main block"
+I054,C,red coloured umbrella with small scratch and a sticker
+I055,A,grey calculator with a white sticker that says LOLO
+I055,B,"I lost my calculator, it is grey and has a LOLO label on it, near the canteen"
+I055,C,grey coloured calculator with small scratch and a sticker
+I056,A,grey calculator with a white sticker that says SAKA
+I056,B,"I lost my calculator, it is grey and has a SAKA label on it, near the canteen"
+I056,C,grey coloured calculator with small scratch and a sticker
+I057,A,green bottle with a white sticker that says LUNA
+I057,B,"I lost my bottle, it is green and has a LUNA label on it, near the cse block"
+I057,C,green coloured bottle with small scratch and a sticker
+I058,A,green bottle with a white sticker that says OMEGA
+I058,B,"I lost my bottle, it is green and has a OMEGA label on it, near the main block"
+I058,C,green coloured bottle with small scratch and a sticker
+I059,A,yellow cap with a white sticker that says POPONI
+I059,B,"I lost my cap, it is yellow and has a POPONI label on it, near the main block"
+I059,C,yellow coloured cap with small scratch and a sticker
+I060,A,pink wallet with a white sticker that says PORONI
+I060,B,"I lost my wallet, it is pink and has a PORONI label on it, near the library"
+I060,C,pink coloured wallet with small scratch and a sticker
+I061,A,black bottle with a white sticker that says SAZU
+I061,B,"I lost my bottle, it is black and has a SAZU label on it, near the hostel"
+I061,C,black coloured bottle with small scratch and a sticker
+I062,A,black bottle with a white sticker that says VESA
+I062,B,"I lost my bottle, it is black and has a VESA label on it, near the library"
+I062,C,black coloured bottle with small scratch and a sticker
+I063,A,black bottle with a white sticker that says TAPO
+I063,B,"I lost my bottle, it is black and has a TAPO label on it, near the hostel"
+I063,C,black coloured bottle with small scratch and a sticker
+I064,A,black bottle with a white sticker that says CORAL
+I064,B,"I lost my bottle, it is black and has a CORAL label on it, near the main block"
+I064,C,black coloured bottle with small scratch and a sticker
+I065,A,black bottle with a white sticker that says ORBIT
+I065,B,"I lost my bottle, it is black and has a ORBIT label on it, near the library"
+I065,C,black coloured bottle with small scratch and a sticker
+I066,A,black bottle with a white sticker that says NOVA
+I066,B,"I lost my bottle, it is black and has a NOVA label on it, near the hostel"
+I066,C,black coloured bottle with small scratch and a sticker
+I067,A,white charger with a white sticker that says FERO
+I067,B,"I lost my charger, it is white and has a FERO label on it, near the library"
+I067,C,white coloured charger with small scratch and a sticker
+I068,A,white charger with a white sticker that says KAKA
+I068,B,"I lost my charger, it is white and has a KAKA label on it, near the library"
+I068,C,white coloured charger with small scratch and a sticker
+I069,A,white charger with a white sticker that says KASALO
+I069,B,"I lost my charger, it is white and has a KASALO label on it, near the canteen"
+I069,C,white coloured charger with small scratch and a sticker
+I070,A,white charger with a white sticker that says KAROLO
+I070,B,"I lost my charger, it is white and has a KAROLO label on it, near the library"
+I070,C,white coloured charger with small scratch and a sticker
+I071,A,white charger with a white sticker that says POPO
+I071,B,"I lost my charger, it is white and has a POPO label on it, near the cse block"
+I071,C,white coloured charger with small scratch and a sticker
+I072,A,white earphone case with a white sticker that says DIDI
+I072,B,"I lost my earphone case, it is white and has a DIDI label on it, near the library"
+I072,C,white coloured earphone case with small scratch and a sticker
+I073,A,white earphone case with a white sticker that says TIGER
+I073,B,"I lost my earphone case, it is white and has a TIGER label on it, near the hostel"
+I073,C,white coloured earphone case with small scratch and a sticker
+I074,A,white earphone case with a white sticker that says KAFE
+I074,B,"I lost my earphone case, it is white and has a KAFE label on it, near the cse block"
+I074,C,white coloured earphone case with small scratch and a sticker
+I075,A,white earphone case with a white sticker that says HONEY
+I075,B,"I lost my earphone case, it is white and has a HONEY label on it, near the cse block"
+I075,C,white coloured earphone case with small scratch and a sticker
+I076,A,white earphone case with a white sticker that says FETANI
+I076,B,"I lost my earphone case, it is white and has a FETANI label on it, near the canteen"
+I076,C,white coloured earphone case with small scratch and a sticker
+I077,A,blue backpack with a white sticker that says LOZU
+I077,B,"I lost my backpack, it is blue and has a LOZU label on it, near the hostel"
+I077,C,blue coloured backpack with small scratch and a sticker
+I078,A,blue backpack with a white sticker that says POMIPO
+I078,B,"I lost my backpack, it is blue and has a POMIPO label on it, near the library"
+I078,C,blue coloured backpack with small scratch and a sticker
+I079,A,blue backpack with a white sticker that says NASA
+I079,B,"I lost my backpack, it is blue and has a NASA label on it, near the main block"
+I079,C,blue coloured backpack with small scratch and a sticker
+I080,A,blue backpack with a white sticker that says POZUTA
+I080,B,"I lost my backpack, it is blue and has a POZUTA label on it, near the library"
+I080,C,blue coloured backpack with small scratch and a sticker
+I081,A,white ID card with a white sticker that says TAKAMI
+I081,B,"I lost my ID card, it is white and has a TAKAMI label on it, near the main block"
+I081,C,white coloured ID card with small scratch and a sticker
+I082,A,white ID card with a white sticker that says PODIMI
+I082,B,"I lost my ID card, it is white and has a PODIMI label on it, near the cse block"
+I082,C,white coloured ID card with small scratch and a sticker
+I083,A,red umbrella with a white sticker that says KAFEMI
+I083,B,"I lost my umbrella, it is red and has a KAFEMI label on it, near the library"
+I083,C,red coloured umbrella with small scratch and a sticker
+I084,A,red umbrella with a white sticker that says POLOLO
+I084,B,"I lost my umbrella, it is red and has a POLOLO label on it, near the canteen"
+I084,C,red coloured umbrella with small scratch and a sticker
+I085,A,grey calculator with a white sticker that says NIVELO
+I085,B,"I lost my calculator, it is grey and has a NIVELO label on it, near the cse block"
+I085,C,grey coloured calculator with small scratch and a sticker
+I086,A,grey calculator with a white sticker that says MIKA
+I086,B,"I lost my calculator, it is grey and has a MIKA label on it, near the hostel"
+I086,C,grey coloured calculator with small scratch and a sticker
+I087,A,green bottle with a white sticker that says NIZUFE
+I087,B,"I lost my bottle, it is green and has a NIZUFE label on it, near the hostel"
+I087,C,green coloured bottle with small scratch and a sticker
+I088,A,green bottle with a white sticker that says STORM
+I088,B,"I lost my bottle, it is green and has a STORM label on it, near the main block"
+I088,C,green coloured bottle with small scratch and a sticker
+I089,A,yellow cap with a white sticker that says NIKA
+I089,B,"I lost my cap, it is yellow and has a NIKA label on it, near the library"
+I089,C,yellow coloured cap with small scratch and a sticker
+I090,A,pink wallet with a white sticker that says TATA
+I090,B,"I lost my wallet, it is pink and has a TATA label on it, near the library"
+I090,C,pink coloured wallet with small scratch and a sticker
+I091,A,black bottle with a white sticker that says AMBER
+I091,B,"I lost my bottle, it is black and has a AMBER label on it, near the hostel"
+I091,C,black coloured bottle with small scratch and a sticker
+I092,A,black bottle with a white sticker that says DIPOPO
+I092,B,"I lost my bottle, it is black and has a DIPOPO label on it, near the main block"
+I092,C,black coloured bottle with small scratch and a sticker
+I093,A,black bottle with a white sticker that says NIMI
+I093,B,"I lost my bottle, it is black and has a NIMI label on it, near the hostel"
+I093,C,black coloured bottle with small scratch and a sticker
+I094,A,black bottle with a white sticker that says MIZUDI
+I094,B,"I lost my bottle, it is black and has a MIZUDI label on it, near the main block"
+I094,C,black coloured bottle with small scratch and a sticker
+I095,A,black bottle with a white sticker that says ROFESA
+I095,B,"I lost my bottle, it is black and has a ROFESA label on it, near the main block"
+I095,C,black coloured bottle with small scratch and a sticker
+I096,A,black bottle with a white sticker that says LOTA
+I096,B,"I lost my bottle, it is black and has a LOTA label on it, near the canteen"
+I096,C,black coloured bottle with small scratch and a sticker
+I097,A,white charger with a white sticker that says FEVELO
+I097,B,"I lost my charger, it is white and has a FEVELO label on it, near the library"
+I097,C,white coloured charger with small scratch and a sticker
+I098,A,white charger with a white sticker that says ZUMIPO
+I098,B,"I lost my charger, it is white and has a ZUMIPO label on it, near the sports complex"
+I098,C,white coloured charger with small scratch and a sticker
+I099,A,white charger with a white sticker that says DELTA
+I099,B,"I lost my charger, it is white and has a DELTA label on it, near the library"
+I099,C,white coloured charger with small scratch and a sticker
+I100,A,white charger with a white sticker that says POSA
+I100,B,"I lost my charger, it is white and has a POSA label on it, near the hostel"
+I100,C,white coloured charger with small scratch and a sticker
+I101,A,white charger with a white sticker that says SATA
+I101,B,"I lost my charger, it is white and has a SATA label on it, near the hostel"
+I101,C,white coloured charger with small scratch and a sticker
+I102,A,white earphone case with a white sticker that says MIMI
+I102,B,"I lost my earphone case, it is white and has a MIMI label on it, near the cse block"
+I102,C,white coloured earphone case with small scratch and a sticker
+I103,A,white earphone case with a white sticker that says MIZU
+I103,B,"I lost my earphone case, it is white and has a MIZU label on it, near the main block"
+I103,C,white coloured earphone case with small scratch and a sticker
+I104,A,white earphone case with a white sticker that says DIROSA
+I104,B,"I lost my earphone case, it is white and has a DIROSA label on it, near the library"
+I104,C,white coloured earphone case with small scratch and a sticker
+I105,A,white earphone case with a white sticker that says VETARO
+I105,B,"I lost my earphone case, it is white and has a VETARO label on it, near the library"
+I105,C,white coloured earphone case with small scratch and a sticker
+I106,A,white earphone case with a white sticker that says RONISA
+I106,B,"I lost my earphone case, it is white and has a RONISA label on it, near the canteen"
+I106,C,white coloured earphone case with small scratch and a sticker
+I107,A,blue backpack with a white sticker that says DILODI
+I107,B,"I lost my backpack, it is blue and has a DILODI label on it, near the canteen"
+I107,C,blue coloured backpack with small scratch and a sticker
+I108,A,blue backpack with a white sticker that says VEPOSA
+I108,B,"I lost my backpack, it is blue and has a VEPOSA label on it, near the canteen"
+I108,C,blue coloured backpack with small scratch and a sticker
+I109,A,blue backpack with a white sticker that says VESAPO
+I109,B,"I lost my backpack, it is blue and has a VESAPO label on it, near the library"
+I109,C,blue coloured backpack with small scratch and a sticker
+I110,A,blue backpack with a white sticker that says ZUFE
+I110,B,"I lost my backpack, it is blue and has a ZUFE label on it, near the hostel"
+I110,C,blue coloured backpack with small scratch and a sticker
+I111,A,white ID card with a white sticker that says MIVERO
+I111,B,"I lost my ID card, it is white and has a MIVERO label on it, near the main block"
+I111,C,white coloured ID card with small scratch and a sticker
+I112,A,white ID card with a white sticker that says BLAZE
+I112,B,"I lost my ID card, it is white and has a BLAZE label on it, near the main block"
+I112,C,white coloured ID card with small scratch and a sticker
+I113,A,red umbrella with a white sticker that says SASA
+I113,B,"I lost my umbrella, it is red and has a SASA label on it, near the main block"
+I113,C,red coloured umbrella with small scratch and a sticker
+I114,A,red umbrella with a white sticker that says MANGO
+I114,B,"I lost my umbrella, it is red and has a MANGO label on it, near the sports complex"
+I114,C,red coloured umbrella with small scratch and a sticker
+I115,A,grey calculator with a white sticker that says ROFELO
+I115,B,"I lost my calculator, it is grey and has a ROFELO label on it, near the library"
+I115,C,grey coloured calculator with small scratch and a sticker
+I116,A,grey calculator with a white sticker that says LOPOKA
+I116,B,"I lost my calculator, it is grey and has a LOPOKA label on it, near the main block"
+I116,C,grey coloured calculator with small scratch and a sticker
+I117,A,green bottle with a white sticker that says ROPO
+I117,B,"I lost my bottle, it is green and has a ROPO label on it, near the library"
+I117,C,green coloured bottle with small scratch and a sticker
+I118,A,green bottle with a white sticker that says POTA
+I118,B,"I lost my bottle, it is green and has a POTA label on it, near the sports complex"
+I118,C,green coloured bottle with small scratch and a sticker
+I119,A,yellow cap with a white sticker that says NIFEKA
+I119,B,"I lost my cap, it is yellow and has a NIFEKA label on it, near the library"
+I119,C,yellow coloured cap with small scratch and a sticker
+I120,A,pink wallet with a white sticker that says ZUZUZU
+I120,B,"I lost my wallet, it is pink and has a ZUZUZU label on it, near the cse block"
+I120,C,pink coloured wallet with small scratch and a sticker
+I121,A,black bottle with a white sticker that says VEFEKA
+I121,B,"I lost my bottle, it is black and has a VEFEKA label on it, near the hostel"
+I121,C,black coloured bottle with small scratch and a sticker
+I122,A,black bottle with a white sticker that says NISA
+I122,B,"I lost my bottle, it is black and has a NISA label on it, near the main block"
+I122,C,black coloured bottle with small scratch and a sticker
+I123,A,black bottle with a white sticker that says SASAVE
+I123,B,"I lost my bottle, it is black and has a SASAVE label on it, near the cse block"
+I123,C,black coloured bottle with small scratch and a sticker
+I124,A,black bottle with a white sticker that says SANILO
+I124,B,"I lost my bottle, it is black and has a SANILO label on it, near the library"
+I124,C,black coloured bottle with small scratch and a sticker
+I125,A,black bottle with a white sticker that says ROMILO
+I125,B,"I lost my bottle, it is black and has a ROMILO label on it, near the canteen"
+I125,C,black coloured bottle with small scratch and a sticker
+I126,A,black bottle with a white sticker that says MIZUPO
+I126,B,"I lost my bottle, it is black and has a MIZUPO label on it, near the canteen"
+I126,C,black coloured bottle with small scratch and a sticker
+I127,A,white charger with a white sticker that says LOTAKA
+I127,B,"I lost my charger, it is white and has a LOTAKA label on it, near the main block"
+I127,C,white coloured charger with small scratch and a sticker
+I128,A,white charger with a white sticker that says SAVENI
+I128,B,"I lost my charger, it is white and has a SAVENI label on it, near the canteen"
+I128,C,white coloured charger with small scratch and a sticker
+I129,A,white charger with a white sticker that says POFE
+I129,B,"I lost my charger, it is white and has a POFE label on it, near the library"
+I129,C,white coloured charger with small scratch and a sticker
+I130,A,white charger with a white sticker that says DIVEMI
+I130,B,"I lost my charger, it is white and has a DIVEMI label on it, near the cse block"
+I130,C,white coloured charger with small scratch and a sticker
+I131,A,white charger with a white sticker that says DISAPO
+I131,B,"I lost my charger, it is white and has a DISAPO label on it, near the hostel"
+I131,C,white coloured charger with small scratch and a sticker
+I132,A,white earphone case with a white sticker that says DISADI
+I132,B,"I lost my earphone case, it is white and has a DISADI label on it, near the hostel"
+I132,C,white coloured earphone case with small scratch and a sticker
+I133,A,white earphone case with a white sticker that says OPAL
+I133,B,"I lost my earphone case, it is white and has a OPAL label on it, near the library"
+I133,C,white coloured earphone case with small scratch and a sticker
+I134,A,white earphone case with a white sticker that says FROST
+I134,B,"I lost my earphone case, it is white and has a FROST label on it, near the library"
+I134,C,white coloured earphone case with small scratch and a sticker
+I135,A,white earphone case with a white sticker that says SAVE
+I135,B,"I lost my earphone case, it is white and has a SAVE label on it, near the cse block"
+I135,C,white coloured earphone case with small scratch and a sticker
+I136,A,white earphone case with a white sticker that says TAZU
+I136,B,"I lost my earphone case, it is white and has a TAZU label on it, near the main block"
+I136,C,white coloured earphone case with small scratch and a sticker
+I137,A,blue backpack with a white sticker that says KATA
+I137,B,"I lost my backpack, it is blue and has a KATA label on it, near the library"
+I137,C,blue coloured backpack with small scratch and a sticker
+I138,A,blue backpack with a white sticker that says ZURO
+I138,B,"I lost my backpack, it is blue and has a ZURO label on it, near the sports complex"
+I138,C,blue coloured backpack with small scratch and a sticker
+I139,A,blue backpack with a white sticker that says TALO
+I139,B,"I lost my backpack, it is blue and has a TALO label on it, near the sports complex"
+I139,C,blue coloured backpack with small scratch and a sticker
+I140,A,blue backpack with a white sticker that says NIFEVE
+I140,B,"I lost my backpack, it is blue and has a NIFEVE label on it, near the canteen"
+I140,C,blue coloured backpack with small scratch and a sticker
+I141,A,white ID card with a white sticker that says ZEN
+I141,B,"I lost my ID card, it is white and has a ZEN label on it, near the cse block"
+I141,C,white coloured ID card with small scratch and a sticker
+I142,A,white ID card with a white sticker that says SALO
+I142,B,"I lost my ID card, it is white and has a SALO label on it, near the sports complex"
+I142,C,white coloured ID card with small scratch and a sticker
+I143,A,red umbrella with a white sticker that says DIVELO
+I143,B,"I lost my umbrella, it is red and has a DIVELO label on it, near the library"
+I143,C,red coloured umbrella with small scratch and a sticker
+I144,A,red umbrella with a white sticker that says MILO
+I144,B,"I lost my umbrella, it is red and has a MILO label on it, near the hostel"
+I144,C,red coloured umbrella with small scratch and a sticker
+I145,A,grey calculator with a white sticker that says BOLT
+I145,B,"I lost my calculator, it is grey and has a BOLT label on it, near the main block"
+I145,C,grey coloured calculator with small scratch and a sticker
+I146,A,grey calculator with a white sticker that says ZUKADI
+I146,B,"I lost my calculator, it is grey and has a ZUKADI label on it, near the library"
+I146,C,grey coloured calculator with small scratch and a sticker
+I147,A,green bottle with a white sticker that says NIRO
+I147,B,"I lost my bottle, it is green and has a NIRO label on it, near the canteen"
+I147,C,green coloured bottle with small scratch and a sticker
+I148,A,green bottle with a white sticker that says LOROLO
+I148,B,"I lost my bottle, it is green and has a LOROLO label on it, near the canteen"
+I148,C,green coloured bottle with small scratch and a sticker
+I149,A,yellow cap with a white sticker that says POKA
+I149,B,"I lost my cap, it is yellow and has a POKA label on it, near the sports complex"
+I149,C,yellow coloured cap with small scratch and a sticker
+I150,A,pink wallet with a white sticker that says VEPO
+I150,B,"I lost my wallet, it is pink and has a VEPO label on it, near the sports complex"
+I150,C,pink coloured wallet with small scratch and a sticker
