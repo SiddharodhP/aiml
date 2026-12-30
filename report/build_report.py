@@ -361,7 +361,7 @@ for i in range(60, 100):
     r = d.Paragraphs(i).Range
     if r.Text.startswith("We are indebted to our Faculty"):
         r.MoveEnd(1, -1)
-        r.Text = (f"We are indebted to our guide, {C.GUIDE[0]}, {C.GUIDE[1]}, Department of Computer Science and "
+        r.Text = (f"We are indebted to our lab faculty and guide, {C.GUIDE[0]}, {C.GUIDE[1]}, Department of Computer Science and "
                   "Engineering, RV College of Engineering, for the wholehearted support, suggestions and invaluable advice "
                   "given throughout our project work and in the preparation of this report.")
         r.Font.Bold = False; r.Font.Italic = False
