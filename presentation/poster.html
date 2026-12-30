@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>SmartFind poster</title>
+<style>
+  @page { size: 1191pt 1684pt; margin: 0; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body { width: 1191pt; height: 1684pt; background: #4472C4; font-family: "Bookman Old Style", serif; color: #1C1C1C;
+         -webkit-print-color-adjust: exact; print-color-adjust: exact; overflow: hidden; }
+  .head { position: absolute; left: 8pt; top: 6pt; width: 1175pt; height: 140pt; background: #fff; border: 1pt solid #2F5597; }
+  .head img { position: absolute; left: 14pt; top: 6pt; width: 128pt; }
+  .head .college { position: absolute; left: 0; right: 0; top: 18pt; text-align: center; font: bold 25pt "Segoe UI", sans-serif; color: #002060; }
+  .head .title { position: absolute; left: 150pt; right: 20pt; top: 56pt; text-align: center; font: bold 20.5pt "Segoe UI", sans-serif; color: #843C0C; }
+  .head .names { position: absolute; left: 150pt; width: 650pt; top: 92pt; text-align: center; font: 19pt "Times New Roman", serif; color: #002060; line-height: 1.2; }
+  .head .motto { position: absolute; right: 12pt; top: 12pt; font: italic 16pt "Segoe UI", sans-serif; color: #3B2A7A; }
+  .head .course { position: absolute; right: 12pt; top: 113pt; font: bold 16.5pt "Segoe UI", sans-serif; color: #843C0C; }
+  .col { position: absolute; top: 154pt; height: 1522pt; background: #fff; border-radius: 16pt; padding: 14pt 10pt 10pt; }
+  .col { display: flex; flex-direction: column; justify-content: space-between; }
+  .col section { margin: 0; }
+  .left { left: 10pt; width: 586pt; }
+  .right { left: 604pt; width: 578pt; }
+  h2 { margin: 0 0 8pt; background: #FFC000; border: 1pt solid #7F6000; text-align: center;
+       font: bold 19.5pt "Comic Sans MS", cursive; color: #002060; padding: 1pt 0 2pt; }
+  p.body { margin: 0 4pt 4pt; font-size: 17.5pt; line-height: 1.38; text-align: justify; }
+  b.k { color: #002060; }
+  ul.obj { margin: 0 4pt 14pt; padding-left: 20pt; font-size: 16.5pt; line-height: 1.33; }
+  ul.obj li { margin-bottom: 5pt; }
+  ul.obj li::marker { color: #002060; }
+  .life { font: bold 15.5pt "Bookman Old Style", serif; color: #002060; margin: 0 6pt 6pt; }
+  .step { position: relative; margin: 0 8pt 0 26pt; border: 1pt solid #9AA3AF; border-radius: 9pt; padding: 7pt 10pt 7pt 46pt; min-height: 62pt; }
+  .step .n { position: absolute; left: -20pt; top: 50%; transform: translateY(-50%); width: 40pt; height: 40pt; border-radius: 50%;
+             background: #002060; color: #FFC000; font: bold 20pt Calibri, sans-serif; text-align: center; line-height: 40pt; }
+  .step .t { font: bold 15.5pt Calibri, sans-serif; color: #002060; }
+  .step .d { font: 14.2pt Calibri, sans-serif; color: #222; line-height: 1.22; margin-top: 1pt; }
+  .step .tag { position: absolute; right: 8pt; top: 7pt; font: bold 10.5pt Calibri, sans-serif; color: #fff; padding: 1pt 8pt; border-radius: 3pt; }
+  .arrow { text-align: center; font: bold 15pt Calibri, sans-serif; color: #002060; line-height: 18pt; height: 18pt; margin-left: 18pt; }
+  .s-app { background: #EDEDED; } .s-model { background: #FFF2CC; } .s-ml { background: #DEEBF7; } .s-nlp { background: #E2F0D9; }
+  .t-app { background: #7F7F7F; } .t-model { background: #B98B00; } .t-ml { background: #2F75B5; } .t-nlp { background: #548235; }
+  .note { font: 12.8pt Calibri, sans-serif; color: #444; text-align: center; margin-top: 6pt; }
+  .intro-line { font: 14pt Calibri, sans-serif; color: #222; margin: 0 4pt 6pt; }
+  table.impl { width: 100%; border-collapse: collapse; font: 13.6pt Calibri, sans-serif; margin-bottom: 14pt; }
+  table.impl th { background: #002060; color: #FFC000; text-align: left; padding: 4pt 6pt; }
+  table.impl td { border: 1pt solid #999; padding: 3.5pt 6pt; }
+  table.impl td:nth-child(1) { font-weight: bold; color: #002060; }
+  table.impl td:nth-child(2) { font-weight: bold; color: #002060; }
+  .ly1 { background: #FFF2CC; } .ly2 { background: #DEEBF7; } .ly3 { background: #E2F0D9; } .ly4 { background: #EDEDED; }
+  .tiles { display: flex; gap: 8pt; margin: 2pt 0 8pt; }
+  .tile { flex: 1; background: #002060; border-radius: 9pt; text-align: center; padding: 6pt 4pt 6pt; }
+  .tile .v { font: bold 26pt Calibri, sans-serif; color: #FFC000; }
+  .tile .l { font: 12pt Calibri, sans-serif; color: #fff; line-height: 1.15; }
+  .fig { text-align: center; }
+  .fig img { width: 100%; }
+  .cap { font: 12.5pt Calibri, sans-serif; color: #333; text-align: center; margin: 2pt 0 8pt; }
+  .cap b { color: #002060; }
+  .figrow { display: flex; gap: 6pt; }
+  .figrow > div { flex: 1; }
+  .figrow .sub { font: bold 12pt Calibri, sans-serif; color: #222; text-align: left; margin-bottom: 1pt; }
+  ul.res { margin: 0 4pt 4pt; padding-left: 18pt; font-size: 15.8pt; line-height: 1.3; }
+  ul.res li { margin-bottom: 4pt; }
+  ul.res li::marker { color: #002060; }
+  .refs { font: 12.6pt Calibri, sans-serif; color: #222; line-height: 1.22; margin: 0 4pt; }
+  .refs div { margin-bottom: 3pt; }
+</style>
+</head>
+<body>
+<div class="head">
+  <img src="assets/poster_5.png" alt="RV College of Engineering logo">
+  <div class="motto">Go, change the world</div>
+  <div class="college">RV College of Engineering, Bengaluru – 560059.</div>
+  <div class="title">Title: SmartFind: Hierarchy-Aware Multimodal Lost-and-Found for a College Campus</div>
+  <div class="names">Siddharodh Punneshetty | Shreyas S V | Srujan Nayak<br>1RV24CS272 | 1RV24CS268 | 1RV24CS289</div>
+  <div class="course">Course: AI and Machine Learning (IS353IA)</div>
+</div>
+
+<div class="col left">
+  <section>
+  <h2>Introduction</h2>
+  <p class="body">Every day, students lose bottles, chargers, earphones and ID cards on campus. The finder posts a photo in a group or hands it to an office, and the owner has to search through many look-alike items. <b class="k">SmartFind</b> is an AI lost-and-found system: a finder uploads a photo, an owner <b class="k">describes the item in their own words</b>, and SmartFind finds it, tells look-alikes apart, and checks that the claimant really owns it.</p>
+
+  </section>
+  <section>
+  <h2>Problem Definition</h2>
+  <p class="body">Existing campus systems put the notice board online and use keyword search, so “black Milton bottle” never finds “dark steel flask”. Many items look alike, and anyone can claim one by saying “it is mine”. Users need a system that <b>matches words to photos by meaning, separates look-alike items, and checks ownership</b> before handover, while running on an ordinary laptop.</p>
+
+  </section>
+  <section>
+  <h2>Objectives</h2>
+  <ul class="obj">
+    <li><b>Match by meaning:</b> find the owner’s item from a free-text description of a finder’s photo.</li>
+    <li><b>Tell look-alikes apart:</b> confirm the same physical object from a second photo.</li>
+    <li><b>Use the campus:</b> rank with category and place trees, and label every photo’s category.</li>
+    <li><b>Safe handover:</b> accept real owners, reject people who guess.</li>
+  </ul>
+
+  </section>
+  <section>
+  <h2>Methodology</h2>
+  <div class="life">From a lost item to a verified handover:</div>
+  <div class="step s-app"><div class="n">1</div><span class="tag t-app">Web app</span>
+    <div class="t">Report and describe</div>
+    <div class="d">A finder uploads a photo with the place and time; an owner types a description and may add a photo.</div></div>
+  <div class="arrow">🡇</div>
+  <div class="step s-model"><div class="n">2</div><span class="tag t-model">Model</span>
+    <div class="t">Turn words and photos into vectors</div>
+    <div class="d">SigLIP gives 768-number vectors for text and photos; DINOv2 describes how a photo looks.</div></div>
+  <div class="arrow">🡇</div>
+  <div class="step s-model"><div class="n">3</div><span class="tag t-model">Model</span>
+    <div class="t">Shortlist by meaning</div>
+    <div class="d">Cosine similarity between the description and every found photo keeps the 50 closest items.</div></div>
+  <div class="arrow">🡇</div>
+  <div class="step s-ml"><div class="n">4</div><span class="tag t-ml">ML</span>
+    <div class="t">Rank with campus knowledge</div>
+    <div class="d">LightGBM LambdaRank orders the shortlist with 7 clues, including steps in the category and RVCE campus trees.</div></div>
+  <div class="arrow">🡇</div>
+  <div class="step s-model"><div class="n">5</div><span class="tag t-model">Vision</span>
+    <div class="t">Same object?</div>
+    <div class="d">U2-Net cuts out the object; DISK + LightGlue keypoints and a MAGSAC check mark ≥ 100 inliers as the same object.</div></div>
+  <div class="arrow">🡇</div>
+  <div class="step s-ml"><div class="n">6</div><span class="tag t-ml">ML</span>
+    <div class="t">Label the category</div>
+    <div class="d">A small neural network, trained with tree-distance soft targets, labels each found photo (39 categories).</div></div>
+  <div class="arrow">🡇</div>
+  <div class="step s-nlp"><div class="n">7</div><span class="tag t-nlp">NLP</span>
+    <div class="t">Verify the owner</div>
+    <div class="d">A hidden-detail question is scored by spelling, MiniLM similarity and a DeBERTa NLI model; 3 tries, then locked.</div></div>
+  <div class="note">The hidden answer and the original photo never leave the server; only a public copy is shown.</div>
+  </section>
+
+</div>
+
+<div class="col right">
+  <section>
+  <h2>Implementation Details</h2>
+  <div class="intro-line">Built with Python 3.13 and PyTorch; runs on a laptop CPU, no GPU needed.</div>
+  <table class="impl">
+    <tr><th>Layer</th><th>Model / tool</th><th>Role in the system</th></tr>
+    <tr class="ly1"><td>Model</td><td>SigLIP base</td><td style="background:#fff">Matches descriptions to photos</td></tr>
+    <tr class="ly1"><td>Model</td><td>DINOv2-small + GeM</td><td style="background:#fff">Compares how two photos look</td></tr>
+    <tr class="ly1"><td>Vision</td><td>U2-Net · DISK · LightGlue</td><td style="background:#fff">Cut-out, keypoints, same-object check</td></tr>
+    <tr class="ly2"><td>ML</td><td>LightGBM LambdaRank</td><td style="background:#fff">Orders the shortlist with 7 clues</td></tr>
+    <tr class="ly2"><td>ML</td><td>PyTorch MLP</td><td style="background:#fff">Hierarchy-aware category labels</td></tr>
+    <tr class="ly3"><td>NLP</td><td>MiniLM · DeBERTa NLI</td><td style="background:#fff">Checks the claimant’s answer</td></tr>
+    <tr class="ly4"><td>App</td><td>FastAPI · Streamlit</td><td style="background:#fff">API server and web page</td></tr>
+    <tr class="ly4"><td>Data</td><td>JSON · PostgreSQL + pgvector</td><td style="background:#fff">Found items, claims, embeddings</td></tr>
+  </table>
+
+  </section>
+  <section>
+  <h2>Results and Discussions</h2>
+  <div class="tiles">
+    <div class="tile"><div class="v">0.931</div><div class="l">text-to-photo R@1<br>(text only: 0.759)</div></div>
+    <div class="tile"><div class="v">1.000</div><div class="l">photo search R@1<br>with DINOv2</div></div>
+    <div class="tile"><div class="v">90.7%</div><div class="l">category accuracy<br>(Naive Bayes: 65.1%)</div></div>
+    <div class="tile"><div class="v">0.6%</div><div class="l">impostors accepted<br>(fuzzy check: 12.1%)</div></div>
+  </div>
+  <div class="fig"><img src="../report/figures/fig6_3_inliers.png" alt="Keypoint inliers for same and different objects"></div>
+  <div class="cap"><b>Fig. 1</b> Verified keypoint matches: same object median 445, different objects never above 33.</div>
+  <div class="figrow">
+    <div><div class="sub">(a) Text-to-photo Recall@1</div><img src="../report/figures/fig6_2_retrieval.png" style="width:100%" alt="Retrieval Recall@1"></div>
+    <div><div class="sub">(b) Category classifiers</div><img src="../report/figures/fig6_5_classifier.png" style="width:100%" alt="Classifier accuracy"></div>
+  </div>
+  <div class="cap"><b>Fig. 2</b> Test split of 29 unseen items: (a) 58 owner descriptions, (b) 86 photos.</div>
+  <ul class="res">
+    <li><b>Look-alikes:</b> SigLIP finds the right item first 90.0% of the time on look-alike groups, against 72.5% for text-only matching.</li>
+    <li><b>Same object:</b> a threshold of 100 inliers sits well inside the gap, so the label is reliable when given.</li>
+    <li><b>Owner check:</b> 97.8% of owners accepted; key-word coverage and the NLI model cut false accepts twenty times.</li>
+  </ul>
+
+  </section>
+  <section>
+  <h2>Conclusions</h2>
+  <ul class="res">
+    <li><b>Meaning beats keywords:</b> owners find items in their own words, about 2 s per text search on a laptop.</li>
+    <li><b>Safe handover:</b> a hidden-detail question replaces manual approval.</li>
+    <li><b>Next:</b> a real campus dataset, real owner answers, and fine-tuning SigLIP on a GPU.</li>
+  </ul>
+
+  </section>
+  <section>
+  <h2>References</h2>
+  <div class="refs">
+    <div>[1] X. Zhai et al., “Sigmoid loss for language image pre-training,” in Proc. IEEE/CVF ICCV, 2023.</div>
+    <div>[2] M. Oquab et al., “DINOv2: Learning robust visual features without supervision,” TMLR, 2024.</div>
+    <div>[3] P. Lindenberger et al., “LightGlue: Local feature matching at light speed,” in Proc. IEEE/CVF ICCV, 2023.</div>
+    <div>[4] G. Ke et al., “LightGBM: A highly efficient gradient boosting decision tree,” in Proc. NeurIPS, 2017.</div>
+  </div>
+  </section>
+
+</div>
+</body>
+</html>
